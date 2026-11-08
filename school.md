@@ -103,6 +103,19 @@
 ---
 
 
+### [中南极光网安实验室](http://wechat.doonsec.com/wechat_echarts/?biz=MzI4NjYxNDk3Mg==)
+
+[:chart_with_upwards_trend:【1/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI4NjYxNDk3Mg==)
+
+[:camera_flash:【2026-11-07T22:53:43】](https://mp.weixin.qq.com/s?__biz=MzI4NjYxNDk3Mg==&mid=2247484478&idx=1&sn=8069005ac69de04972a11a320ff8a0ee&scene=27#wechat_redirect)
+
+中南极光网安Lab欢迎你的到来~Lets&#39;s hack something!
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_e613df22a0fc" alt="" />
+
+---
+
+
 ### [谛听ditecting](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3MzQyOTU0Nw==)
 
 [:chart_with_upwards_trend:【0/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3MzQyOTU0Nw==)
@@ -606,19 +619,6 @@ Covteam工作室，成立于2005年。是以西华大学在校本科生研究生
 致力于分享白帽网络安全技术，培养网络安全人才，维护网络安全！
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_15c32fd7d860" alt="" />
-
----
-
-
-### [中南极光网安实验室](http://wechat.doonsec.com/wechat_echarts/?biz=MzI4NjYxNDk3Mg==)
-
-[:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI4NjYxNDk3Mg==)
-
-[:camera_flash:【未知】](http://wechat.doonsec.com&scene=27#wechat_redirect)
-
-中南极光网安Lab欢迎你的到来~Lets&#39;s hack something!
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_e613df22a0fc" alt="" />
 
 ---
 
