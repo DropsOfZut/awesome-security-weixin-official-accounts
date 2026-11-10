@@ -1,22 +1,9 @@
 
-### [谈思实验室](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzOTc2OTAxMg==)
-
-[:chart_with_upwards_trend:【0/58/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzOTc2OTAxMg==)
-
-[:camera_flash:【2026-11-08T17:42:49】](https://mp.weixin.qq.com/s?__biz=MzIzOTc2OTAxMg==&mid=2247582252&idx=2&sn=d8991e731a0199abd571fa2408263a0b&scene=27#wechat_redirect)
-
-深入专注智能汽车网络安全与数据安全技术，专属汽车网络安全圈的头部学习交流平台和社区。平台定期会通过线上线下等形式进行一手干货内容输出，并依托丰富产业及专家资源，深化上下游供需对接，逐步壮大我国汽车安全文化及产业生态圈。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_6446c19b4595" alt="" />
-
----
-
-
 ### [Khan安全团队](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwMjQ2NTQ4Mg==)
 
-[:chart_with_upwards_trend:【1/55/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwMjQ2NTQ4Mg==)
+[:chart_with_upwards_trend:【1/56/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwMjQ2NTQ4Mg==)
 
-[:camera_flash:【2026-11-08T13:06:17】](https://mp.weixin.qq.com/s?__biz=MzAwMjQ2NTQ4Mg==&mid=2247510964&idx=2&sn=71d85c302b60c998673254f83348e014&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-09T12:43:41】](https://mp.weixin.qq.com/s?__biz=MzAwMjQ2NTQ4Mg==&mid=2247510977&idx=1&sn=4e84059bb4c23ecde3925807e009e8e8&scene=27#wechat_redirect)
 
 安全不是一个人，我们来自五湖四海。研究方向Web内网渗透，免杀技术，红蓝攻防对抗，CTF。
 
@@ -25,9 +12,22 @@
 ---
 
 
+### [谈思实验室](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzOTc2OTAxMg==)
+
+[:chart_with_upwards_trend:【0/56/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzOTc2OTAxMg==)
+
+[:camera_flash:【2026-11-08T17:42:49】](https://mp.weixin.qq.com/s?__biz=MzIzOTc2OTAxMg==&mid=2247582252&idx=3&sn=e8c13e478895eeb4f8984ab4adcff4f5&scene=27#wechat_redirect)
+
+深入专注智能汽车网络安全与数据安全技术，专属汽车网络安全圈的头部学习交流平台和社区。平台定期会通过线上线下等形式进行一手干货内容输出，并依托丰富产业及专家资源，深化上下游供需对接，逐步壮大我国汽车安全文化及产业生态圈。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_6446c19b4595" alt="" />
+
+---
+
+
 ### [内生安全联盟](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4MDU0NTQ4Mw==)
 
-[:chart_with_upwards_trend:【0/46/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4MDU0NTQ4Mw==)
+[:chart_with_upwards_trend:【0/44/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4MDU0NTQ4Mw==)
 
 [:camera_flash:【2026-11-08T11:00:00】](https://mp.weixin.qq.com/s?__biz=Mzg4MDU0NTQ4Mw==&mid=2247541263&idx=2&sn=2ee2e3f3023fe9780003bc5e39e6f1a5&scene=27#wechat_redirect)
 
@@ -68,7 +68,7 @@
 
 [:chart_with_upwards_trend:【23/23/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI5ODQyMTM2Ng==)
 
-[:camera_flash:【2026-11-07T13:25:15】](https://mp.weixin.qq.com/s?__biz=MzI5ODQyMTM2Ng==&mid=2247486397&idx=1&sn=a44571c5726e84f969847b94c983192f&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-09T11:19:20】](https://mp.weixin.qq.com/s?__biz=MzI5ODQyMTM2Ng==&mid=2247486421&idx=1&sn=6961dbe59190bf4c698bf506fca8c332&scene=27#wechat_redirect)
 
 书山有路勤为径，学海无涯苦作舟，共勉！
 
@@ -81,7 +81,7 @@
 
 [:chart_with_upwards_trend:【16/17/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk4ODQ5NzM2Mw==)
 
-[:camera_flash:【2026-11-06T15:26:23】](https://mp.weixin.qq.com/s?__biz=Mzk4ODQ5NzM2Mw==&mid=2247488305&idx=1&sn=3aa6c151a3b90e2d57d34ade7134d708&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-09T09:26:21】](https://mp.weixin.qq.com/s?__biz=Mzk4ODQ5NzM2Mw==&mid=2247488314&idx=1&sn=3745ca4795d027891eaab4aa6a3daae2&scene=27#wechat_redirect)
 
 广测集团出品，专注网络安全认证（如EN18031）及解决方案，护航企业出海合规。
 
@@ -105,26 +105,13 @@
 
 ### [弥天安全实验室](http://wechat.doonsec.com/wechat_echarts/?biz=MzU2NDgzOTQzNw==)
 
-[:chart_with_upwards_trend:【9/10/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU2NDgzOTQzNw==)
+[:chart_with_upwards_trend:【8/9/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU2NDgzOTQzNw==)
 
 [:camera_flash:【2026-11-08T13:29:13】](https://mp.weixin.qq.com/s?__biz=MzU2NDgzOTQzNw==&mid=2247504807&idx=1&sn=2fe75c5dca740bc4243b5ae6421a50ff&scene=27#wechat_redirect)
 
 学海浩茫，予以风动，必降弥天之润！
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_41292c8e5379" alt="" />
-
----
-
-
-### [天御攻防实验室](http://wechat.doonsec.com/wechat_echarts/?biz=MzU0MzgyMzM2Nw==)
-
-[:chart_with_upwards_trend:【8/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU0MzgyMzM2Nw==)
-
-[:camera_flash:【2026-11-07T11:22:58】](https://mp.weixin.qq.com/s?__biz=MzU0MzgyMzM2Nw==&mid=2247487329&idx=1&sn=c0f4dd53d251b160ef4370da7aefa12c&scene=27#wechat_redirect)
-
-天御智库： 信息战、网络战、全球高级威胁研究与分析、国际关系研究智库 | 天御攻防实验室：威胁狩猎、威胁情报
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_5206deb3cebc" alt="" />
 
 ---
 
@@ -138,6 +125,19 @@
 腾讯云鼎实验室官方微信公众号
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_5e5468928767" alt="" />
+
+---
+
+
+### [天御攻防实验室](http://wechat.doonsec.com/wechat_echarts/?biz=MzU0MzgyMzM2Nw==)
+
+[:chart_with_upwards_trend:【7/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU0MzgyMzM2Nw==)
+
+[:camera_flash:【2026-11-07T11:22:58】](https://mp.weixin.qq.com/s?__biz=MzU0MzgyMzM2Nw==&mid=2247487329&idx=1&sn=c0f4dd53d251b160ef4370da7aefa12c&scene=27#wechat_redirect)
+
+天御智库： 信息战、网络战、全球高级威胁研究与分析、国际关系研究智库 | 天御攻防实验室：威胁狩猎、威胁情报
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_5206deb3cebc" alt="" />
 
 ---
 
@@ -515,19 +515,6 @@ Torchwood火炬木攻防实验室公众号
 首批公安部重点实验室之一，主要研究方向包括电子数据取证、网络犯罪侦查、信息系统安全管理，开展网络空间安全的重大理论问题、科技前沿问题和公安部重大需求问题研究。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_9d32f5468ac5" alt="" />
-
----
-
-
-### [鸿鹄空间安全实验室](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4MzU2Mzc1Mw==)
-
-[:chart_with_upwards_trend:【0/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4MzU2Mzc1Mw==)
-
-[:camera_flash:【2026-10-10T10:23:01】](https://mp.weixin.qq.com/s?__biz=Mzg4MzU2Mzc1Mw==&mid=2247485648&idx=1&sn=febcd1a91f7aa003ada604d1012976f0&scene=27#wechat_redirect)
-
-鸿鹄终有凌云志，潜龙岂无踏天心。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_5a62268ac42a" alt="" />
 
 ---
 
@@ -2114,6 +2101,19 @@ SK安全实验室专注于web安全、移动安全、代码审计、漏洞分析
 专注全球网络安全，传播网安知识，维护网安环境。致力于打造网安头部平台。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_06b147bc90bd" alt="" />
+
+---
+
+
+### [鸿鹄空间安全实验室](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4MzU2Mzc1Mw==)
+
+[:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4MzU2Mzc1Mw==)
+
+[:camera_flash:【未知】](http://wechat.doonsec.com&scene=27#wechat_redirect)
+
+鸿鹄终有凌云志，潜龙岂无踏天心。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_5a62268ac42a" alt="" />
 
 ---
 

@@ -1,9 +1,9 @@
 
 ### [奇安信CERT](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5NDgxODU1MQ==)
 
-[:chart_with_upwards_trend:【0/21/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5NDgxODU1MQ==)
+[:chart_with_upwards_trend:【0/22/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5NDgxODU1MQ==)
 
-[:camera_flash:【2026-11-06T09:31:59】](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508041&idx=1&sn=298ed9e842bc1bb98241c38a3c69b57d&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-09T11:39:52】](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508061&idx=1&sn=06b92c69f294a5093707f705d65dc73b&scene=27#wechat_redirect)
 
 为企业级用户提供高危漏洞、重大安全事件安全风险通告和相关产品解决方案。
 
@@ -77,19 +77,6 @@
 ---
 
 
-### [CNNVD安全动态](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxODY1OTM5OQ==)
-
-[:chart_with_upwards_trend:【7/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxODY1OTM5OQ==)
-
-[:camera_flash:【2026-11-04T22:04:32】](https://mp.weixin.qq.com/s?__biz=MzAxODY1OTM5OQ==&mid=2651465730&idx=1&sn=a529e3bbd6f57b97f82d53e2112a747a&scene=27#wechat_redirect)
-
-国家信息安全漏洞库（CNNVD）是中国信息安全测评中心为切实履行漏洞分析和风险评估的职能，负责建设运维的国家信息安全漏洞库，为我国信息安全保障提供基础服务。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_c8ed6c0fce02" alt="" />
-
----
-
-
 ### [绿盟科技CERT](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MjE3ODkxNg==)
 
 [:chart_with_upwards_trend:【0/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MjE3ODkxNg==)
@@ -99,6 +86,19 @@
 绿盟科技CERT针对高危漏洞与安全事件进行快速响应，提供可落地的解决方案，协助用户提升应对威胁的能力。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_ab56f0f84265" alt="" />
+
+---
+
+
+### [CNNVD安全动态](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxODY1OTM5OQ==)
+
+[:chart_with_upwards_trend:【6/6/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxODY1OTM5OQ==)
+
+[:camera_flash:【2026-11-04T22:04:32】](https://mp.weixin.qq.com/s?__biz=MzAxODY1OTM5OQ==&mid=2651465730&idx=1&sn=a529e3bbd6f57b97f82d53e2112a747a&scene=27#wechat_redirect)
+
+国家信息安全漏洞库（CNNVD）是中国信息安全测评中心为切实履行漏洞分析和风险评估的职能，负责建设运维的国家信息安全漏洞库，为我国信息安全保障提供基础服务。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_c8ed6c0fce02" alt="" />
 
 ---
 
@@ -118,7 +118,7 @@
 
 ### [奇安信病毒响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzI5Mzg5MDM3NQ==)
 
-[:chart_with_upwards_trend:【0/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI5Mzg5MDM3NQ==)
+[:chart_with_upwards_trend:【0/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI5Mzg5MDM3NQ==)
 
 [:camera_flash:【2026-11-06T15:42:13】](https://mp.weixin.qq.com/s?__biz=MzI5Mzg5MDM3NQ==&mid=2247498657&idx=1&sn=a95ef08197eb5e5a46e5d950a4d5114b&scene=27#wechat_redirect)
 
@@ -255,19 +255,6 @@ OPPO安全中心（OSRC）官方公众号。OSRC是致力于保障OPPO用户、�
 联合行业力量，构建网络安全实时监测数据的海量数据库，形成集威胁实时分析、研判、溯源、处置为一体的解决体系。平台为用户开放威胁信息共享，提供信息查询和订阅服务，实现互通有无、相存相依、良性共生的网络安全威胁共享生态圈。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_bed93c51b75b" alt="" />
-
----
-
-
-### [爱奇艺安全应急响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzI0OTIwMjE2NA==)
-
-[:chart_with_upwards_trend:【0/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI0OTIwMjE2NA==)
-
-[:camera_flash:【2026-10-10T17:52:51】](https://mp.weixin.qq.com/s?__biz=MzI0OTIwMjE2NA==&mid=2247486052&idx=1&sn=a5be916a9001752ccff38a34e9ea931e&scene=27#wechat_redirect)
-
-爱奇艺安全应急响应中心(security.iqiyi.com)，简称71SRC，是爱奇艺致力于保障爱奇艺各业务线的信息安全，促进安全专家的合作交流，而建立的漏洞收集及安全应急响应平台。欢迎提交各类产品和业务线相关安全漏洞。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_004f8c8bb89e" alt="" />
 
 ---
 
@@ -1295,6 +1282,19 @@ Agora安全应急响应中心
 发布相关活动信息、公告等。欢迎大家根据最新测试范围提交旗下业务安全漏洞或威胁情报信息。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_55e5e92321d9" alt="" />
+
+---
+
+
+### [爱奇艺安全应急响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzI0OTIwMjE2NA==)
+
+[:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI0OTIwMjE2NA==)
+
+[:camera_flash:【未知】](http://wechat.doonsec.com&scene=27#wechat_redirect)
+
+爱奇艺安全应急响应中心(security.iqiyi.com)，简称71SRC，是爱奇艺致力于保障爱奇艺各业务线的信息安全，促进安全专家的合作交流，而建立的漏洞收集及安全应急响应平台。欢迎提交各类产品和业务线相关安全漏洞。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_004f8c8bb89e" alt="" />
 
 ---
 
