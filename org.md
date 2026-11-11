@@ -1,9 +1,9 @@
 
 ### [安恒信息](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5NTE0MjQyMg==)
 
-[:chart_with_upwards_trend:【0/53/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5NTE0MjQyMg==)
+[:chart_with_upwards_trend:【0/54/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5NTE0MjQyMg==)
 
-[:camera_flash:【2026-11-09T09:06:38】](https://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653777&idx=1&sn=a19db565242f64c36a03ebe69a4f5631&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-10T09:12:07】](https://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653795&idx=1&sn=073e1781e0a4501eecd4bacc352d576d&scene=27#wechat_redirect)
 
 杭州安恒信息技术股份有限公司（DBAPPSecurity），科创板：688023，全球网络安全创新500强。以自主可控的专利技术，提供Web应用安全、数据库安全、网站安全监测产品与服务、态势感知大数据中心及智慧城市云安全运营整体解决方案。
 
@@ -14,9 +14,9 @@
 
 ### [奇安信集团](http://wechat.doonsec.com/wechat_echarts/?biz=MzU0NDk0NTAwMw==)
 
-[:chart_with_upwards_trend:【0/38/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU0NDk0NTAwMw==)
+[:chart_with_upwards_trend:【0/43/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU0NDk0NTAwMw==)
 
-[:camera_flash:【2026-11-07T09:30:00】](https://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633798&idx=1&sn=e390ae674e552d1e1e2dbed01bb29fc9&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-10T18:41:04】](https://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633818&idx=1&sn=b6a0cb2280bc4c1580badba1d479a7d4&scene=27#wechat_redirect)
 
 新一代网络安全领军者。
 
@@ -27,9 +27,9 @@
 
 ### [苏说安全](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg5OTg5OTI1NQ==)
 
-[:chart_with_upwards_trend:【4/25/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg5OTg5OTI1NQ==)
+[:chart_with_upwards_trend:【4/27/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg5OTg5OTI1NQ==)
 
-[:camera_flash:【2026-11-09T07:00:00】](https://mp.weixin.qq.com/s?__biz=Mzg5OTg5OTI1NQ==&mid=2247495429&idx=1&sn=b7daca20be75ca670f509620019580a3&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-11T07:00:00】](https://mp.weixin.qq.com/s?__biz=Mzg5OTg5OTI1NQ==&mid=2247495441&idx=1&sn=cfe1c9fb8d799a48f36a62b4611b240d&scene=27#wechat_redirect)
 
 安徽网络安全信息化行业资讯分享，面向政府、教育、医疗、金融、企业等行业客户，涉及等保测评、商密评估、软件测试、数据安全、分类分级、风险评估、代码审计、渗透测试、漏洞扫描、攻防护网、培训认证、安全服务等。
 
@@ -40,9 +40,9 @@
 
 ### [绿盟科技](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5ODYyMTM4MA==)
 
-[:chart_with_upwards_trend:【17/19/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5ODYyMTM4MA==)
+[:chart_with_upwards_trend:【19/21/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5ODYyMTM4MA==)
 
-[:camera_flash:【2026-11-06T17:00:00】](https://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481059&idx=1&sn=f6c59bf3e5f47729a444a0f12d313012&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-10T11:37:31】](https://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481086&idx=1&sn=1b5e635adeec1807361f1ea3faa36203&scene=27#wechat_redirect)
 
 绿盟科技 官方微信
 
@@ -53,9 +53,9 @@
 
 ### [谷安培训](http://wechat.doonsec.com/wechat_echarts/?biz=MzU4MjUxNjQ1Ng==)
 
-[:chart_with_upwards_trend:【0/16/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU4MjUxNjQ1Ng==)
+[:chart_with_upwards_trend:【0/18/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU4MjUxNjQ1Ng==)
 
-[:camera_flash:【2026-11-09T07:00:00】](https://mp.weixin.qq.com/s?__biz=MzU4MjUxNjQ1Ng==&mid=2247528134&idx=1&sn=776f8ac4529725400a5a4df448b41cf2&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-11T08:00:00】](https://mp.weixin.qq.com/s?__biz=MzU4MjUxNjQ1Ng==&mid=2247528156&idx=1&sn=0fa63484fac5a7b087af46188bddd5cd&scene=27#wechat_redirect)
 
 谷安培训专注于中国信息安全人才培养，提供专业教育、认证培训、就业培训、安全意识教育、在线教育等服务。
 
@@ -66,13 +66,39 @@
 
 ### [360数字安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4MTg0MDQ4Nw==)
 
-[:chart_with_upwards_trend:【0/14/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4MTg0MDQ4Nw==)
+[:chart_with_upwards_trend:【0/15/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4MTg0MDQ4Nw==)
 
-[:camera_flash:【2026-11-06T17:50:04】](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587193&idx=1&sn=6460523d73bd129b9ba07ce15a5845d1&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-10T18:05:16】](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587198&idx=1&sn=8a123a86492e2d08419a981c52af9d69&scene=27#wechat_redirect)
 
 数字安全的领导者
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_6db130c5163e" alt="" />
+
+---
+
+
+### [江南信安](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4MTE0MTEwNQ==)
+
+[:chart_with_upwards_trend:【0/15/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4MTE0MTEwNQ==)
+
+[:camera_flash:【2026-11-10T18:14:43】](https://mp.weixin.qq.com/s?__biz=MzA4MTE0MTEwNQ==&mid=2668671740&idx=2&sn=c5179bbfe15e9fd6d25ca04ce90050a7&scene=27#wechat_redirect)
+
+专业的数据安全产品和解决方案提供商
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_9125e872b50d" alt="" />
+
+---
+
+
+### [众智维安](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5Mjg0NzA5Mw==)
+
+[:chart_with_upwards_trend:【0/14/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5Mjg0NzA5Mw==)
+
+[:camera_flash:【2026-11-10T15:00:00】](https://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496167&idx=1&sn=356b06f0418fca34a682e6dfe6b6c41b&scene=27#wechat_redirect)
+
+南京众智维信息科技有限公司以国内知名的麒麟安全实验室（原OPENX实验室）为基础，坚持“众智创新重塑安全生态、AI运营赋能网信安全“，是新一代人工智能+机器学习驱动的网络安全攻防运营（AlSecOps）解决方案商。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_15354d4e12ab" alt="" />
 
 ---
 
@@ -90,50 +116,11 @@
 ---
 
 
-### [深信服科技](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5MTAzNjYyMA==)
-
-[:chart_with_upwards_trend:【1/13/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5MTAzNjYyMA==)
-
-[:camera_flash:【2026-11-09T12:11:02】](https://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650615034&idx=1&sn=1ab4ebad0e7caec56596bf0f847c29f6&scene=27#wechat_redirect)
-
-关注深信服官方微信，抢先知晓深信服最新动态及前沿网络资讯。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_c188939410e9" alt="" />
-
----
-
-
-### [众智维安](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5Mjg0NzA5Mw==)
-
-[:chart_with_upwards_trend:【0/13/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5Mjg0NzA5Mw==)
-
-[:camera_flash:【2026-11-04T15:00:00】](https://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496112&idx=4&sn=6e22dde8cb0400780498d1b2cccfd894&scene=27#wechat_redirect)
-
-南京众智维信息科技有限公司以国内知名的麒麟安全实验室（原OPENX实验室）为基础，坚持“众智创新重塑安全生态、AI运营赋能网信安全“，是新一代人工智能+机器学习驱动的网络安全攻防运营（AlSecOps）解决方案商。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_15354d4e12ab" alt="" />
-
----
-
-
-### [江南信安](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4MTE0MTEwNQ==)
-
-[:chart_with_upwards_trend:【0/13/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4MTE0MTEwNQ==)
-
-[:camera_flash:【2026-11-07T18:57:03】](https://mp.weixin.qq.com/s?__biz=MzA4MTE0MTEwNQ==&mid=2668671729&idx=1&sn=100a8fa3c159941c40f5258f99be8780&scene=27#wechat_redirect)
-
-专业的数据安全产品和解决方案提供商
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_9125e872b50d" alt="" />
-
----
-
-
 ### [梆梆安全](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5NzE0NTIxMg==)
 
-[:chart_with_upwards_trend:【1/12/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5NzE0NTIxMg==)
+[:chart_with_upwards_trend:【1/13/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5NzE0NTIxMg==)
 
-[:camera_flash:【2026-11-09T10:36:08】](https://mp.weixin.qq.com/s?__biz=MjM5NzE0NTIxMg==&mid=2651138498&idx=1&sn=1712c560969293056122e46401a20a90&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-10T13:15:00】](https://mp.weixin.qq.com/s?__biz=MjM5NzE0NTIxMg==&mid=2651138509&idx=1&sn=f542d5fb0026830d649448b66855860e&scene=27#wechat_redirect)
 
 全球软件安全领跑者，运用领先技术提供专业可靠的服务，为全球政府、企业、开发者和消费者打造安全、稳固、可信的安全生态环境。梆梆安全致力于保护您的软件，让每个人都能自由地创造、分享和使用信息。
 
@@ -144,13 +131,39 @@
 
 ### [观安信息](http://wechat.doonsec.com/wechat_echarts/?biz=MzIxNDIzNTcxMg==)
 
-[:chart_with_upwards_trend:【0/12/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIxNDIzNTcxMg==)
+[:chart_with_upwards_trend:【0/13/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIxNDIzNTcxMg==)
 
-[:camera_flash:【2026-11-06T17:30:00】](https://mp.weixin.qq.com/s?__biz=MzIxNDIzNTcxMg==&mid=2247522119&idx=1&sn=5bdfbde47ea25a081fdd9822ddd6ed91&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-10T17:30:00】](https://mp.weixin.qq.com/s?__biz=MzIxNDIzNTcxMg==&mid=2247522131&idx=1&sn=e796599acd542fd4178d2a1b5214e91c&scene=27#wechat_redirect)
 
 观安信息是一家提供大数据+ 泛安全产品与服务的高新技术企业。公司聚焦数据安全、网络空间安全、5G 安全、人工智能安全、工业互联网安全及公共安全等核心方向，为运营商、政府、金融、电力、公安、医疗等行业用户提供全面的信息安全解决方案。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_0b968eed6396" alt="" />
+
+---
+
+
+### [深信服科技](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5MTAzNjYyMA==)
+
+[:chart_with_upwards_trend:【1/12/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5MTAzNjYyMA==)
+
+[:camera_flash:【2026-11-09T12:11:02】](https://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650615034&idx=1&sn=1ab4ebad0e7caec56596bf0f847c29f6&scene=27#wechat_redirect)
+
+关注深信服官方微信，抢先知晓深信服最新动态及前沿网络资讯。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_c188939410e9" alt="" />
+
+---
+
+
+### [启明星辰集团](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3NDQ0MzkzMA==)
+
+[:chart_with_upwards_trend:【0/12/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3NDQ0MzkzMA==)
+
+[:camera_flash:【2026-11-10T18:19:04】](https://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740237&idx=1&sn=46a1047eec0731ac9f49ca0403d58550&scene=27#wechat_redirect)
+
+启明星辰官方微信。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_afd8ec87971a" alt="" />
 
 ---
 
@@ -168,15 +181,15 @@
 ---
 
 
-### [启明星辰集团](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3NDQ0MzkzMA==)
+### [云天网络空间安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2NDYzNjY0Mg==)
 
-[:chart_with_upwards_trend:【0/11/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3NDQ0MzkzMA==)
+[:chart_with_upwards_trend:【0/10/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2NDYzNjY0Mg==)
 
-[:camera_flash:【2026-11-07T08:57:25】](https://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740211&idx=1&sn=0b6ee767b1a0c219f4c29966da851448&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-10T14:29:32】](https://mp.weixin.qq.com/s?__biz=MzI2NDYzNjY0Mg==&mid=2247504752&idx=1&sn=c1140e7eb8c82564b6bfdacb903ca218&scene=27#wechat_redirect)
 
-启明星辰官方微信。
+山东云天安全技术有限公司订阅号，提供安全资讯
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_afd8ec87971a" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_167ef32297cc" alt="" />
 
 ---
 
@@ -220,24 +233,11 @@ KCon 黑客大会，汇聚黑客的智慧。知道创宇出品，追求干货有
 ---
 
 
-### [云天网络空间安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2NDYzNjY0Mg==)
-
-[:chart_with_upwards_trend:【0/9/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2NDYzNjY0Mg==)
-
-[:camera_flash:【2026-11-07T08:30:00】](https://mp.weixin.qq.com/s?__biz=MzI2NDYzNjY0Mg==&mid=2247504728&idx=1&sn=54641c9749c0064a1231ff08d50e3679&scene=27#wechat_redirect)
-
-山东云天安全技术有限公司订阅号，提供安全资讯
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_167ef32297cc" alt="" />
-
----
-
-
 ### [网易易盾](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwNTg2NjYxOA==)
 
-[:chart_with_upwards_trend:【4/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwNTg2NjYxOA==)
+[:chart_with_upwards_trend:【5/9/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwNTg2NjYxOA==)
 
-[:camera_flash:【2026-11-04T06:00:00】](https://mp.weixin.qq.com/s?__biz=MzAwNTg2NjYxOA==&mid=2650745737&idx=1&sn=83c33a1f68129c767e4388101d4db8f4&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-10T18:00:00】](https://mp.weixin.qq.com/s?__biz=MzAwNTg2NjYxOA==&mid=2650745790&idx=1&sn=bb0d398382795b6a93d9e0973277242e&scene=27#wechat_redirect)
 
 网易易盾是网易旗下的安全品牌，提供内容安全、业务风控、移动安全等一站式云安全服务。易盾拥有20多年技术经验和大数据积累，对外提供内容安全服务、智能审核管理系统、行为式验证码、反作弊、号码验证、App加固、SDK加固、手游智能反外挂等服务。
 
@@ -248,9 +248,9 @@ KCon 黑客大会，汇聚黑客的智慧。知道创宇出品，追求干货有
 
 ### [迪普科技](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4NzE5MzkzNA==)
 
-[:chart_with_upwards_trend:【0/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4NzE5MzkzNA==)
+[:chart_with_upwards_trend:【0/9/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4NzE5MzkzNA==)
 
-[:camera_flash:【2026-11-05T09:09:18】](https://mp.weixin.qq.com/s?__biz=MzA4NzE5MzkzNA==&mid=2650407387&idx=1&sn=067b3adfec2690cec10131ccd424cf2d&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-10T13:52:35】](https://mp.weixin.qq.com/s?__biz=MzA4NzE5MzkzNA==&mid=2650407460&idx=1&sn=1e4d11c3e7dacd5641409fbd36fd2b53&scene=27#wechat_redirect)
 
 让网络更简单、智能、安全
 
@@ -261,13 +261,26 @@ KCon 黑客大会，汇聚黑客的智慧。知道创宇出品，追求干货有
 
 ### [华为安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwODU5NzYxOA==)
 
-[:chart_with_upwards_trend:【0/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwODU5NzYxOA==)
+[:chart_with_upwards_trend:【0/9/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwODU5NzYxOA==)
 
-[:camera_flash:【2026-10-31T19:09:12】](https://mp.weixin.qq.com/s?__biz=MzAwODU5NzYxOA==&mid=2247508529&idx=1&sn=d524c4d690b545b0f55521fb13365722&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-10T18:38:46】](https://mp.weixin.qq.com/s?__biz=MzAwODU5NzYxOA==&mid=2247508552&idx=1&sn=09521f78831f1658f1657bc0cb26a902&scene=27#wechat_redirect)
 
 华为安全公众平台，第一时间传递华为安全最新动态与前沿行业资讯。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_e782afe8b0f7" alt="" />
+
+---
+
+
+### [安博通](http://wechat.doonsec.com/wechat_echarts/?biz=MzIyNTA5Mzc2OA==)
+
+[:chart_with_upwards_trend:【8/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIyNTA5Mzc2OA==)
+
+[:camera_flash:【2026-11-10T15:33:29】](https://mp.weixin.qq.com/s?__biz=MzIyNTA5Mzc2OA==&mid=2651139818&idx=1&sn=92e126c7db3dcfaf598587092c025c6f&scene=27#wechat_redirect)
+
+看透安全 体验价值
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_562eea3892b0" alt="" />
 
 ---
 
@@ -285,19 +298,6 @@ KCon 黑客大会，汇聚黑客的智慧。知道创宇出品，追求干货有
 ---
 
 
-### [安博通](http://wechat.doonsec.com/wechat_echarts/?biz=MzIyNTA5Mzc2OA==)
-
-[:chart_with_upwards_trend:【7/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIyNTA5Mzc2OA==)
-
-[:camera_flash:【2026-11-04T11:20:41】](https://mp.weixin.qq.com/s?__biz=MzIyNTA5Mzc2OA==&mid=2651139805&idx=1&sn=886c2730a922dacc7124cfa43942dd99&scene=27#wechat_redirect)
-
-看透安全 体验价值
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_562eea3892b0" alt="" />
-
----
-
-
 ### [四叶草安全](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5MTI2NDQzNg==)
 
 [:chart_with_upwards_trend:【1/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5MTI2NDQzNg==)
@@ -307,6 +307,45 @@ KCon 黑客大会，汇聚黑客的智慧。知道创宇出品，追求干货有
 发布四叶草安全最新动态，洞悉网络安全领域热点事件，剖析黑客前沿技术
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_ec13b31de182" alt="" />
+
+---
+
+
+### [默安科技](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzODQxMjM2NQ==)
+
+[:chart_with_upwards_trend:【0/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzODQxMjM2NQ==)
+
+[:camera_flash:【2026-11-10T11:50:00】](https://mp.weixin.qq.com/s?__biz=MzIzODQxMjM2NQ==&mid=2247502180&idx=1&sn=1cde66c4ca50a2ad98e48fa01a8729b1&scene=27#wechat_redirect)
+
+默安科技是一家人工智能时代的创新型网络安全公司，提供的方案、产品与服务贯穿左移开发安全、软件供应链安全、智慧运营安全、云与云原生安全等领域，帮助客户构建基于多种IT环境的下一代安全防护体系，实现安全风险的全生命周期管控。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_f9bc09a5bd41" alt="" />
+
+---
+
+
+### [渊亭科技](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzNjE1ODE2OA==)
+
+[:chart_with_upwards_trend:【6/6/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzNjE1ODE2OA==)
+
+[:camera_flash:【2026-11-10T18:36:36】](https://mp.weixin.qq.com/s?__biz=MzIzNjE1ODE2OA==&mid=2660195495&idx=1&sn=aee89dc703b5159e2890aed7758f41c2&scene=27#wechat_redirect)
+
+渊亭科技(www.utenet.com)专注认知决策智能全栈技术研发与产品化落地，聚焦国防、金融、政务、工业互联网四大行业，提供决策中台、认知中台、数据中台三大中台产品与全栈AI+行业解决方案，推动产业全面智能化升级。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_3d1f99169d2d" alt="" />
+
+---
+
+
+### [雷神众测](http://wechat.doonsec.com/wechat_echarts/?biz=MzI0NzEwOTM0MA==)
+
+[:chart_with_upwards_trend:【5/6/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI0NzEwOTM0MA==)
+
+[:camera_flash:【2026-11-09T17:06:39】](https://mp.weixin.qq.com/s?__biz=MzI0NzEwOTM0MA==&mid=2652504022&idx=1&sn=e53724a6ba21acd957dea4e766878ca6&scene=27#wechat_redirect)
+
+雷神众测，专注于渗透测试技术及全球最新网络攻击技术的分析。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_7c749a8346d4" alt="" />
 
 ---
 
@@ -324,15 +363,15 @@ KCon 黑客大会，汇聚黑客的智慧。知道创宇出品，追求干货有
 ---
 
 
-### [默安科技](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzODQxMjM2NQ==)
+### [安信天行](http://wechat.doonsec.com/wechat_echarts/?biz=MzA5MzMxMTMyMA==)
 
-[:chart_with_upwards_trend:【0/6/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzODQxMjM2NQ==)
+[:chart_with_upwards_trend:【0/6/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA5MzMxMTMyMA==)
 
-[:camera_flash:【2026-11-02T11:50:00】](https://mp.weixin.qq.com/s?__biz=MzIzODQxMjM2NQ==&mid=2247502166&idx=1&sn=d1cc87926f9ce65032051d933b69e888&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-10T09:56:34】](https://mp.weixin.qq.com/s?__biz=MzA5MzMxMTMyMA==&mid=2648572057&idx=1&sn=4fceeb8a529e51c5dd8b92239b0763e6&scene=27#wechat_redirect)
 
-默安科技是一家人工智能时代的创新型网络安全公司，提供的方案、产品与服务贯穿左移开发安全、软件供应链安全、智慧运营安全、云与云原生安全等领域，帮助客户构建基于多种IT环境的下一代安全防护体系，实现安全风险的全生命周期管控。
+安信天行是国内领先的信息安全服务商，服务于政务、卫生、金融、教育、广电等行业，曾保障过“08年奥运会”、“APEC峰会”等重大活动。同时，我公司还积极参与北京市市级政务云建设，是北京市信息化建设的重要科技支撑力量。
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_f9bc09a5bd41" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_87313ffdd1af" alt="" />
 
 ---
 
@@ -363,19 +402,6 @@ KCon 黑客大会，汇聚黑客的智慧。知道创宇出品，追求干货有
 ---
 
 
-### [渊亭科技](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzNjE1ODE2OA==)
-
-[:chart_with_upwards_trend:【5/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzNjE1ODE2OA==)
-
-[:camera_flash:【2026-11-03T18:20:30】](https://mp.weixin.qq.com/s?__biz=MzIzNjE1ODE2OA==&mid=2660195478&idx=1&sn=fc220114379279609ea010c6c198de61&scene=27#wechat_redirect)
-
-渊亭科技(www.utenet.com)专注认知决策智能全栈技术研发与产品化落地，聚焦国防、金融、政务、工业互联网四大行业，提供决策中台、认知中台、数据中台三大中台产品与全栈AI+行业解决方案，推动产业全面智能化升级。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_3d1f99169d2d" alt="" />
-
----
-
-
 ### [极验](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2MDE5MTQxNg==)
 
 [:chart_with_upwards_trend:【5/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2MDE5MTQxNg==)
@@ -385,19 +411,6 @@ KCon 黑客大会，汇聚黑客的智慧。知道创宇出品，追求干货有
 极验是一家利用人工智能技术解决网络交互安全问题的企业服务商，引领新型验证码时代，帮助企业识别网站异常机器流量。作为全球交互安全创领者，极验已为全球36万家客户提供可信流量三要素解决方案：行为验、身份验、设备验。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_d81ca4de765f" alt="" />
-
----
-
-
-### [雷神众测](http://wechat.doonsec.com/wechat_echarts/?biz=MzI0NzEwOTM0MA==)
-
-[:chart_with_upwards_trend:【4/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI0NzEwOTM0MA==)
-
-[:camera_flash:【2026-11-03T15:00:00】](https://mp.weixin.qq.com/s?__biz=MzI0NzEwOTM0MA==&mid=2652504013&idx=1&sn=9c0964ed0081dc557f8e5d2a92294bf8&scene=27#wechat_redirect)
-
-雷神众测，专注于渗透测试技术及全球最新网络攻击技术的分析。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_7c749a8346d4" alt="" />
 
 ---
 
@@ -428,6 +441,19 @@ KCon 黑客大会，汇聚黑客的智慧。知道创宇出品，追求干货有
 ---
 
 
+### [永信至诚](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwNDUyMjk4MQ==)
+
+[:chart_with_upwards_trend:【2/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwNDUyMjk4MQ==)
+
+[:camera_flash:【2026-11-11T07:56:00】](https://mp.weixin.qq.com/s?__biz=MzAwNDUyMjk4MQ==&mid=2454836799&idx=1&sn=c0416dd85b6f57647f226ebbdb4b1244&scene=27#wechat_redirect)
+
+永信至诚（股票代码：688244），是聚焦科技创新的网络与数据安全企业，数字安全测试评估赛道领跑者、网络靶场和人才建设领军者、AI原生安全倡导者，致力于为数字中国和网络强国建设提供安全保障和人才支撑，保障政企用户数字健康，带给世界安全感。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_bd309c1d6cb9" alt="" />
+
+---
+
+
 ### [塞讯安全验证](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MTMzMDUyOA==)
 
 [:chart_with_upwards_trend:【0/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MTMzMDUyOA==)
@@ -441,6 +467,19 @@ KCon 黑客大会，汇聚黑客的智慧。知道创宇出品，追求干货有
 ---
 
 
+### [河北镌远网络科技有限公司](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3MzU4NjI4OQ==)
+
+[:chart_with_upwards_trend:【0/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3MzU4NjI4OQ==)
+
+[:camera_flash:【2026-11-10T10:30:00】](https://mp.weixin.qq.com/s?__biz=MzU3MzU4NjI4OQ==&mid=2247518991&idx=1&sn=7ffd25c3309487eeb97ba2e724dc75d8&scene=27#wechat_redirect)
+
+河北镌远网络科技有限公司是一家集人才、经验、技术于一体的，提供全面系统集成解决方案的专业IT服务商。公司致力于为各个行业的业务信息化提供软件和通用解决方案、系统架构，系统管理和数据安全服务、以及IT咨询规划、系统集成与系统服务等专业化服务。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_cb6df987a291" alt="" />
+
+---
+
+
 ### [交大捷普](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2MzU0NTk3OA==)
 
 [:chart_with_upwards_trend:【0/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2MzU0NTk3OA==)
@@ -450,6 +489,19 @@ KCon 黑客大会，汇聚黑客的智慧。知道创宇出品，追求干货有
 交大捷普网络科技有限公司，是国内一流的网络信息安全产品和技术领导者，1999年成立以来，持续专注网络安全，坚持自主研发和技术原创，始终致力于站在安全产品链高端位置，全方位为政府、企业、开发者和消费者打造安全、可信的信息安全生态环境。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_2a00781b9311" alt="" />
+
+---
+
+
+### [美创资讯](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3NDE0NDUyNA==)
+
+[:chart_with_upwards_trend:【0/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3NDE0NDUyNA==)
+
+[:camera_flash:【2026-11-10T08:00:00】](https://mp.weixin.qq.com/s?__biz=MzA3NDE0NDUyNA==&mid=2650823536&idx=1&sn=ac2697ea419ab1d4ce9310f26d445ff5&scene=27#wechat_redirect)
+
+美创科技，专注数据安全领域近20年，以数据为中心，围绕数据安全、运行安全、安全运维服务三大业务，为政企用户提供专业领先的产品、服务与解决方案。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_e721af2686d0" alt="" />
 
 ---
 
@@ -489,19 +541,6 @@ KCon 黑客大会，汇聚黑客的智慧。知道创宇出品，追求干货有
 北京信安世纪科技股份有限公司（688201）是一家科技创新型信息安全产品和解决方案提供商。公司以密码技术为基础，具有身份安全、数据安全、通信安全、移动安全、云安全和平台安全六大产品系列，充分满足金融、政府和企业等关键行业的安全需求
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_6c3aa0c34e70" alt="" />
-
----
-
-
-### [永信至诚](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwNDUyMjk4MQ==)
-
-[:chart_with_upwards_trend:【2/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwNDUyMjk4MQ==)
-
-[:camera_flash:【2026-11-06T12:26:05】](https://mp.weixin.qq.com/s?__biz=MzAwNDUyMjk4MQ==&mid=2454836768&idx=1&sn=df18eefc69f7238f3d29e87f79abcafb&scene=27#wechat_redirect)
-
-永信至诚（股票代码：688244），是聚焦科技创新的网络与数据安全企业，数字安全测试评估赛道领跑者、网络靶场和人才建设领军者、AI原生安全倡导者，致力于为数字中国和网络强国建设提供安全保障和人才支撑，保障政企用户数字健康，带给世界安全感。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_bd309c1d6cb9" alt="" />
 
 ---
 
@@ -558,6 +597,19 @@ KCon 黑客大会，汇聚黑客的智慧。知道创宇出品，追求干货有
 ---
 
 
+### [阿里云安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4MTQ2MjI5OA==)
+
+[:chart_with_upwards_trend:【0/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4MTQ2MjI5OA==)
+
+[:camera_flash:【2026-11-10T17:00:00】](https://mp.weixin.qq.com/s?__biz=MzA4MTQ2MjI5OA==&mid=2664094874&idx=1&sn=5ccd0cfa0d53ab5486d1cf2807756557&scene=27#wechat_redirect)
+
+徜徉云上世界，仰望安全星空。 Welcome on board !
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_0fd86a560f87" alt="" />
+
+---
+
+
 ### [IMPERVA](http://wechat.doonsec.com/wechat_echarts/?biz=MzI1OTYyOTUyOA==)
 
 [:chart_with_upwards_trend:【0/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI1OTYyOTUyOA==)
@@ -584,28 +636,15 @@ Imperva是一家全球公认领先的应用数据安全及云安全供应商，�
 ---
 
 
-### [河北镌远网络科技有限公司](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3MzU4NjI4OQ==)
+### [合合信息](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxMzg0NjY2NA==)
 
-[:chart_with_upwards_trend:【0/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3MzU4NjI4OQ==)
+[:chart_with_upwards_trend:【0/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxMzg0NjY2NA==)
 
-[:camera_flash:【2026-10-27T10:30:00】](https://mp.weixin.qq.com/s?__biz=MzU3MzU4NjI4OQ==&mid=2247518981&idx=1&sn=2da1cc3e3620790785009bf1c2a5bce5&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-10T18:00:00】](https://mp.weixin.qq.com/s?__biz=MzAxMzg0NjY2NA==&mid=2247494701&idx=1&sn=fb71606db0536854e074076fd31e68f3&scene=27#wechat_redirect)
 
-河北镌远网络科技有限公司是一家集人才、经验、技术于一体的，提供全面系统集成解决方案的专业IT服务商。公司致力于为各个行业的业务信息化提供软件和通用解决方案、系统架构，系统管理和数据安全服务、以及IT咨询规划、系统集成与系统服务等专业化服务。
+合合信息成立于2006年，是一家以人工智能及商业大数据技术为核心的高新技术公司，为全球银行、保险、证券、物流、制造等30多个行业提供智能解决方案。旗下C端产品名片全能王、扫描全能王、启信宝全球下载量超过23亿。
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_cb6df987a291" alt="" />
-
----
-
-
-### [安信天行](http://wechat.doonsec.com/wechat_echarts/?biz=MzA5MzMxMTMyMA==)
-
-[:chart_with_upwards_trend:【0/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA5MzMxMTMyMA==)
-
-[:camera_flash:【2026-11-09T10:37:15】](https://mp.weixin.qq.com/s?__biz=MzA5MzMxMTMyMA==&mid=2648571977&idx=1&sn=6a9258f58f1969b09e7ede6302a62da5&scene=27#wechat_redirect)
-
-安信天行是国内领先的信息安全服务商，服务于政务、卫生、金融、教育、广电等行业，曾保障过“08年奥运会”、“APEC峰会”等重大活动。同时，我公司还积极参与北京市市级政务云建设，是北京市信息化建设的重要科技支撑力量。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_87313ffdd1af" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_ddf146673aa0" alt="" />
 
 ---
 
@@ -623,19 +662,6 @@ Imperva是一家全球公认领先的应用数据安全及云安全供应商，�
 ---
 
 
-### [美创资讯](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3NDE0NDUyNA==)
-
-[:chart_with_upwards_trend:【0/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3NDE0NDUyNA==)
-
-[:camera_flash:【2026-11-06T08:00:00】](https://mp.weixin.qq.com/s?__biz=MzA3NDE0NDUyNA==&mid=2650823483&idx=1&sn=98e355d340c6772948845ba363255ea3&scene=27#wechat_redirect)
-
-美创科技，专注数据安全领域近20年，以数据为中心，围绕数据安全、运行安全、安全运维服务三大业务，为政企用户提供专业领先的产品、服务与解决方案。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_e721af2686d0" alt="" />
-
----
-
-
 ### [零时科技](http://wechat.doonsec.com/wechat_echarts/?biz=MzU1OTc2MzE2Mg==)
 
 [:chart_with_upwards_trend:【3/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU1OTc2MzE2Mg==)
@@ -645,6 +671,19 @@ Imperva是一家全球公认领先的应用数据安全及云安全供应商，�
 零时科技是专业的区块链安全解决方案提供商，公司团队专注于区块链生态基础设施安全研究，包括安全审计、资产安全、以及Web3.0安全攻防技术研究；  零时科技官网：https://noneage.com/
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_7e9984cfa514" alt="" />
+
+---
+
+
+### [安势信息](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg3MDgyMzkwOA==)
+
+[:chart_with_upwards_trend:【3/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg3MDgyMzkwOA==)
+
+[:camera_flash:【2026-11-09T14:24:42】](https://mp.weixin.qq.com/s?__biz=Mzg3MDgyMzkwOA==&mid=2247492874&idx=1&sn=7a54c7cfc30c49cf20af9f48dfd3b3c0&scene=27#wechat_redirect)
+
+安势信息是国内先进的软件供应链安全治理解决方案提供商，提供包括清源SCA（软件成分分析）、清本SAST（静态代码扫描）、清正CleanBinary (二进制代码扫描)、安全服务等解决方案，提供各行业的软件供应链安全治理最佳实践。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_e8dbe6320f19" alt="" />
 
 ---
 
@@ -662,15 +701,15 @@ Imperva是一家全球公认领先的应用数据安全及云安全供应商，�
 ---
 
 
-### [阿里云安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4MTQ2MjI5OA==)
+### [宁盾科技](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MjI4MzA5MQ==)
 
-[:chart_with_upwards_trend:【0/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4MTQ2MjI5OA==)
+[:chart_with_upwards_trend:【1/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MjI4MzA5MQ==)
 
-[:camera_flash:【2026-10-22T12:02:47】](https://mp.weixin.qq.com/s?__biz=MzA4MTQ2MjI5OA==&mid=2664094808&idx=1&sn=09f884a13346dba13ec55d08034b292d&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-10T18:39:01】](https://mp.weixin.qq.com/s?__biz=Mzk0MjI4MzA5MQ==&mid=2247485649&idx=1&sn=7b1318d7de198bf1fb7c0e9b87d93d25&scene=27#wechat_redirect)
 
-徜徉云上世界，仰望安全星空。 Welcome on board !
+宁盾是一家企业级身份基础设施提供商，解决国产化和业务上云带来传统身份基础架构替代和升级问题，产品涵盖宁盾多因素认证、宁盾网络准入、宁盾身份目录，致力于为客户提供安全、可靠、高效的身份基础设施解决方案。
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_0fd86a560f87" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_0c786f46caf6" alt="" />
 
 ---
 
@@ -701,15 +740,15 @@ Imperva是一家全球公认领先的应用数据安全及云安全供应商，�
 ---
 
 
-### [合合信息](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxMzg0NjY2NA==)
+### [赛宁网安](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4Mjk5NjU3MA==)
 
-[:chart_with_upwards_trend:【0/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxMzg0NjY2NA==)
+[:chart_with_upwards_trend:【0/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4Mjk5NjU3MA==)
 
-[:camera_flash:【2026-10-23T17:07:57】](https://mp.weixin.qq.com/s?__biz=MzAxMzg0NjY2NA==&mid=2247494676&idx=1&sn=4a50c5e5ffefefcd43bedcc3eb9f38b7&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-10T17:34:15】](https://mp.weixin.qq.com/s?__biz=MzA4Mjk5NjU3MA==&mid=2455492495&idx=1&sn=00060f080626a60319165e0baf7f335b&scene=27#wechat_redirect)
 
-合合信息成立于2006年，是一家以人工智能及商业大数据技术为核心的高新技术公司，为全球银行、保险、证券、物流、制造等30多个行业提供智能解决方案。旗下C端产品名片全能王、扫描全能王、启信宝全球下载量超过23亿。
+关注“赛宁网安”公众号，及时获取赛宁网安最新的产品信息、技术分享、企业动态。赛宁网安，聚焦攻防实战，专注数字化靶场的攻防专家。
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_ddf146673aa0" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_512990c97e33" alt="" />
 
 ---
 
@@ -736,19 +775,6 @@ Imperva是一家全球公认领先的应用数据安全及云安全供应商，�
 北京北信源软件股份有限公司，是信息安全领域龙头企业之一，终端安全领域领导者，信创安全领军企业。成立于1996年，注册资本14.5亿，2012年信息安全领域首批A股上市企业之一，现已成为数字经济时代智慧安全的全面产品提供商和解决方案提供商。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_d6d85b522559" alt="" />
-
----
-
-
-### [安势信息](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg3MDgyMzkwOA==)
-
-[:chart_with_upwards_trend:【2/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg3MDgyMzkwOA==)
-
-[:camera_flash:【2026-11-03T16:50:09】](https://mp.weixin.qq.com/s?__biz=Mzg3MDgyMzkwOA==&mid=2247492859&idx=1&sn=86745e82efa5c835343585499d840acc&scene=27#wechat_redirect)
-
-安势信息是国内先进的软件供应链安全治理解决方案提供商，提供包括清源SCA（软件成分分析）、清本SAST（静态代码扫描）、清正CleanBinary (二进制代码扫描)、安全服务等解决方案，提供各行业的软件供应链安全治理最佳实践。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_e8dbe6320f19" alt="" />
 
 ---
 
@@ -788,32 +814,6 @@ Imperva是一家全球公认领先的应用数据安全及云安全供应商，�
 虎符网络——重塑办公新安全！  虎符网络是一家用零信任安全理念重构政企办公安全的高新技术企业，我们聚焦云大物联时代下的网络安全和数据安全解决方案。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_c30e900bba1b" alt="" />
-
----
-
-
-### [赛宁网安](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4Mjk5NjU3MA==)
-
-[:chart_with_upwards_trend:【0/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4Mjk5NjU3MA==)
-
-[:camera_flash:【2026-11-05T10:19:41】](https://mp.weixin.qq.com/s?__biz=MzA4Mjk5NjU3MA==&mid=2455492482&idx=1&sn=d3c36a0c74b70817524e772447f54f26&scene=27#wechat_redirect)
-
-关注“赛宁网安”公众号，及时获取赛宁网安最新的产品信息、技术分享、企业动态。赛宁网安，聚焦攻防实战，专注数字化靶场的攻防专家。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_512990c97e33" alt="" />
-
----
-
-
-### [宁盾科技](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MjI4MzA5MQ==)
-
-[:chart_with_upwards_trend:【0/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MjI4MzA5MQ==)
-
-[:camera_flash:【2026-11-06T18:29:14】](https://mp.weixin.qq.com/s?__biz=Mzk0MjI4MzA5MQ==&mid=2247485643&idx=1&sn=6fab4acbc0fb0c6b82e2911255081357&scene=27#wechat_redirect)
-
-宁盾是一家企业级身份基础设施提供商，解决国产化和业务上云带来传统身份基础架构替代和升级问题，产品涵盖宁盾多因素认证、宁盾网络准入、宁盾身份目录，致力于为客户提供安全、可靠、高效的身份基础设施解决方案。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_0c786f46caf6" alt="" />
 
 ---
 
@@ -957,6 +957,19 @@ Imperva是一家全球公认领先的应用数据安全及云安全供应商，�
 经纬信安是国内蜜罐技术第一家，核心技术是欺骗防御和XDR，包括风险评估、攻击诱捕、拟态防御、威胁情报、主机安全、恶意代码检测、扩展检测和响应、自动化编排、安全运营等功能，形成主动防御+持续响应闭环，现今已与多领域深度合作。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_bc96c4d4df94" alt="" />
+
+---
+
+
+### [非凡安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzIyMDQyNDQ2Mg==)
+
+[:chart_with_upwards_trend:【0/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIyMDQyNDQ2Mg==)
+
+[:camera_flash:【2026-11-10T19:12:33】](https://mp.weixin.qq.com/s?__biz=MzIyMDQyNDQ2Mg==&mid=2247485303&idx=1&sn=4de0799efc524831a4ec55fb4e1a4d36&scene=27#wechat_redirect)
+
+非凡安全，赋能安全托管服务，让网络安全变得更简单。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_4e19da2b5198" alt="" />
 
 ---
 
@@ -1685,19 +1698,6 @@ SecIN安全技术社区是启明星辰云众可信旗下品牌，是一个由安
 中国电信“云堤”——运营商级网络安全产品，重新定义DDOS攻击防护。下辖：云堤-抗D、 云堤-反钓鱼、云堤-域名无忧、云堤-网站安全专家等多款政企客户专享安全服务产品。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_b139b2bed2f5" alt="" />
-
----
-
-
-### [非凡安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzIyMDQyNDQ2Mg==)
-
-[:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIyMDQyNDQ2Mg==)
-
-[:camera_flash:【未知】](http://wechat.doonsec.com&scene=27#wechat_redirect)
-
-非凡安全，赋能安全托管服务，让网络安全变得更简单。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_4e19da2b5198" alt="" />
 
 ---
 
