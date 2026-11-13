@@ -3,7 +3,7 @@
 
 [:chart_with_upwards_trend:【0/24/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5NDgxODU1MQ==)
 
-[:camera_flash:【2026-11-11T09:15:58】](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508087&idx=1&sn=781d57ec363ee524ec97e845e26cfdf8&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-12T16:54:21】](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508100&idx=1&sn=6f81d45d46dee8d85c4f8d85dcb07891&scene=27#wechat_redirect)
 
 为企业级用户提供高危漏洞、重大安全事件安全风险通告和相关产品解决方案。
 
@@ -14,9 +14,9 @@
 
 ### [国家互联网应急中心CNCERT](http://wechat.doonsec.com/wechat_echarts/?biz=MzIwNDk0MDgxMw==)
 
-[:chart_with_upwards_trend:【11/19/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIwNDk0MDgxMw==)
+[:chart_with_upwards_trend:【12/21/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIwNDk0MDgxMw==)
 
-[:camera_flash:【2026-11-10T15:20:16】](https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502584&idx=1&sn=4dfac893ebdb5ba4a11b4b8cf6a7fd11&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-11T18:33:41】](https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502601&idx=1&sn=f31a1b8d66bc8c513e4fba6783e21e00&scene=27#wechat_redirect)
 
 国家计算机网络应急技术处理协调中心（简称“国家互联网应急中心”，英文简称CNCERT或CNCERT/CC），成立于2001年8月，为非政府非盈利的网络安全技术中心，是中国计算机网络应急处理体系中的牵头单位。
 
@@ -51,6 +51,19 @@
 ---
 
 
+### [绿盟科技CERT](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MjE3ODkxNg==)
+
+[:chart_with_upwards_trend:【0/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MjE3ODkxNg==)
+
+[:camera_flash:【2026-11-11T19:44:09】](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494028&idx=1&sn=07060cd606411c72d8cf9de343af89e6&scene=27#wechat_redirect)
+
+绿盟科技CERT针对高危漏洞与安全事件进行快速响应，提供可落地的解决方案，协助用户提升应对威胁的能力。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_ab56f0f84265" alt="" />
+
+---
+
+
 ### [安天垂直响应平台](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg5MTU3NTM0Nw==)
 
 [:chart_with_upwards_trend:【0/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg5MTU3NTM0Nw==)
@@ -68,7 +81,7 @@
 
 [:chart_with_upwards_trend:【7/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3ODM2NTg2Mg==)
 
-[:camera_flash:【2026-11-11T10:50:15】](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497509&idx=2&sn=001dbf7ed664ac3cdd5d8f5e14b005e8&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-11T10:50:15】](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497509&idx=1&sn=8572286f4fadbce678f9c73092142eec&scene=27#wechat_redirect)
 
 国家信息安全漏洞共享平台（China National Vulnerability Database）是由国家计算机网络应急技术处理协调中心联合重要信息系统单位、基础电信运营商、网络安全厂商、软件厂商和互联网企业建立的国家网络安全漏洞库。
 
@@ -86,19 +99,6 @@
 国家信息安全漏洞库（CNNVD）是中国信息安全测评中心为切实履行漏洞分析和风险评估的职能，负责建设运维的国家信息安全漏洞库，为我国信息安全保障提供基础服务。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_c8ed6c0fce02" alt="" />
-
----
-
-
-### [绿盟科技CERT](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MjE3ODkxNg==)
-
-[:chart_with_upwards_trend:【0/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MjE3ODkxNg==)
-
-[:camera_flash:【2026-11-06T18:03:12】](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247493747&idx=2&sn=286214330ef2b12d3173bf816aeb6ef5&scene=27#wechat_redirect)
-
-绿盟科技CERT针对高危漏洞与安全事件进行快速响应，提供可落地的解决方案，协助用户提升应对威胁的能力。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_ab56f0f84265" alt="" />
 
 ---
 
@@ -246,6 +246,32 @@ OPPO安全中心（OSRC）官方公众号。OSRC是致力于保障OPPO用户、�
 ---
 
 
+### [字节跳动安全中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzUzMzcyMDYzMw==)
+
+[:chart_with_upwards_trend:【0/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzUzMzcyMDYzMw==)
+
+[:camera_flash:【2026-11-12T19:51:43】](https://mp.weixin.qq.com/s?__biz=MzUzMzcyMDYzMw==&mid=2247496405&idx=1&sn=b989bdc2a075e3a46abfda036a16bb1f&scene=27#wechat_redirect)
+
+字节跳动安全中心
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_840004fd466e" alt="" />
+
+---
+
+
+### [顺丰安全应急响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3OTAyODk4MQ==)
+
+[:chart_with_upwards_trend:【0/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3OTAyODk4MQ==)
+
+[:camera_flash:【2026-11-11T21:15:42】](https://mp.weixin.qq.com/s?__biz=MzU3OTAyODk4MQ==&mid=2247491687&idx=1&sn=06d38d0d257042a4b7974f0eef41b916&scene=27#wechat_redirect)
+
+顺丰安全应急响应中心（SFSRC）官方微信
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_dc1fb4853e07" alt="" />
+
+---
+
+
 ### [京东安全应急响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5OTk2MTMxOQ==)
 
 [:chart_with_upwards_trend:【0/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5OTk2MTMxOQ==)
@@ -324,32 +350,6 @@ OPPO安全中心（OSRC）官方公众号。OSRC是致力于保障OPPO用户、�
 ---
 
 
-### [字节跳动安全中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzUzMzcyMDYzMw==)
-
-[:chart_with_upwards_trend:【0/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzUzMzcyMDYzMw==)
-
-[:camera_flash:【2026-10-23T18:00:00】](https://mp.weixin.qq.com/s?__biz=MzUzMzcyMDYzMw==&mid=2247496398&idx=1&sn=9e334a6f0e34d5ba23744a46e2c63877&scene=27#wechat_redirect)
-
-字节跳动安全中心
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_840004fd466e" alt="" />
-
----
-
-
-### [补天漏洞响应平台](http://wechat.doonsec.com/wechat_echarts/?biz=MzU4MzgwODc3Ng==)
-
-[:chart_with_upwards_trend:【0/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU4MzgwODc3Ng==)
-
-[:camera_flash:【2026-10-13T15:24:54】](https://mp.weixin.qq.com/s?__biz=MzU4MzgwODc3Ng==&mid=2247500042&idx=1&sn=f8e9ad46b05f6d1fd2e0ea466a80ff6e&scene=27#wechat_redirect)
-
-补天漏洞响应平台旨在建立企业与白帽子之间的桥梁，帮助企业建立SRC（安全应急响应中心），让企业安全，让白帽子获益，
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_2f60c48366cb" alt="" />
-
----
-
-
 ### [华为安全应急响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzI0MTY5NDQyMw==)
 
 [:chart_with_upwards_trend:【0/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI0MTY5NDQyMw==)
@@ -359,19 +359,6 @@ OPPO安全中心（OSRC）官方公众号。OSRC是致力于保障OPPO用户、�
 华为安全应急响应中心（HUAWEI PSIRT）官方公众号。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_29fdc2af2f90" alt="" />
-
----
-
-
-### [顺丰安全应急响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3OTAyODk4MQ==)
-
-[:chart_with_upwards_trend:【0/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3OTAyODk4MQ==)
-
-[:camera_flash:【2026-10-15T18:54:49】](https://mp.weixin.qq.com/s?__biz=MzU3OTAyODk4MQ==&mid=2247491681&idx=1&sn=61bff4fcfe01d82f9dafe7a2e7db24a2&scene=27#wechat_redirect)
-
-顺丰安全应急响应中心（SFSRC）官方微信
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_dc1fb4853e07" alt="" />
 
 ---
 
@@ -454,15 +441,15 @@ BOSS直聘安全应急响应中心官方公众号
 ---
 
 
-### [华住安全响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwNTcyMTc4OQ==)
+### [讯飞安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzIwMDE5NDg1MA==)
 
-[:chart_with_upwards_trend:【0/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwNTcyMTc4OQ==)
+[:chart_with_upwards_trend:【0/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIwMDE5NDg1MA==)
 
-[:camera_flash:【2026-10-13T11:15:17】](https://mp.weixin.qq.com/s?__biz=MzAwNTcyMTc4OQ==&mid=2247484614&idx=1&sn=0cb8857fe613499066d0185e9075b830&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-12T15:25:58】](https://mp.weixin.qq.com/s?__biz=MzIwMDE5NDg1MA==&mid=2247494844&idx=1&sn=e029a18a774a0dc0b043d42012d6ec51&scene=27#wechat_redirect)
 
-华住酒店集团安全响应中心（HSRC）
+科大讯飞信息安全团队负责公司整体安全工作。期待与您共同守护亿万用户的信息安全，一同建设更加安全的美好世界！
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_20aee3fd791e" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_7063e81bcfd9" alt="" />
 
 ---
 
@@ -645,6 +632,19 @@ VIPKID安全响应中心官方账号
 奇安信集团安全应急响应中心（QAXSRC）官方公众号
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_5c0c4dc97eb6" alt="" />
+
+---
+
+
+### [补天漏洞响应平台](http://wechat.doonsec.com/wechat_echarts/?biz=MzU4MzgwODc3Ng==)
+
+[:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU4MzgwODc3Ng==)
+
+[:camera_flash:【未知】](http://wechat.doonsec.com&scene=27#wechat_redirect)
+
+补天漏洞响应平台旨在建立企业与白帽子之间的桥梁，帮助企业建立SRC（安全应急响应中心），让企业安全，让白帽子获益，
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_2f60c48366cb" alt="" />
 
 ---
 
@@ -1351,15 +1351,15 @@ vivo安全应急响应中心（vivoSRC）官方
 ---
 
 
-### [讯飞安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzIwMDE5NDg1MA==)
+### [华住安全响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwNTcyMTc4OQ==)
 
-[:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIwMDE5NDg1MA==)
+[:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwNTcyMTc4OQ==)
 
 [:camera_flash:【未知】](http://wechat.doonsec.com&scene=27#wechat_redirect)
 
-科大讯飞信息安全团队负责公司整体安全工作。期待与您共同守护亿万用户的信息安全，一同建设更加安全的美好世界！
+华住酒店集团安全响应中心（HSRC）
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_7063e81bcfd9" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_20aee3fd791e" alt="" />
 
 ---
 

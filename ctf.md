@@ -1,9 +1,9 @@
 
 ### [赛查查](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0NTU0ODc0Nw==)
 
-[:chart_with_upwards_trend:【1/176/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0NTU0ODc0Nw==)
+[:chart_with_upwards_trend:【0/168/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0NTU0ODc0Nw==)
 
-[:camera_flash:【2026-11-11T10:28:40】](https://mp.weixin.qq.com/s?__biz=Mzk0NTU0ODc0Nw==&mid=2247500036&idx=3&sn=9fe6a8579d5f49bac60fdb10529523af&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-11T10:28:40】](https://mp.weixin.qq.com/s?__biz=Mzk0NTU0ODc0Nw==&mid=2247500036&idx=1&sn=d56203206525a38db88c7cddbbd32b0b&scene=27#wechat_redirect)
 
 赛查查是探索网络安全和数据安全赛事领域的专业指南。提供及时的赛事信息和资源。关注我们，与我们一起助力赛事以及行业的发展！
 
@@ -14,9 +14,9 @@
 
 ### [强网竞赛](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4MjY3NDQ2Ng==)
 
-[:chart_with_upwards_trend:【0/17/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4MjY3NDQ2Ng==)
+[:chart_with_upwards_trend:【0/18/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4MjY3NDQ2Ng==)
 
-[:camera_flash:【2026-11-04T15:04:40】](https://mp.weixin.qq.com/s?__biz=Mzg4MjY3NDQ2Ng==&mid=2247488870&idx=1&sn=a500d1b49cd895e65d0d1f333228ca7d&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-12T14:48:44】](https://mp.weixin.qq.com/s?__biz=Mzg4MjY3NDQ2Ng==&mid=2247488879&idx=1&sn=26fd7cd6ad6c10ea8cf2cadc5b642c91&scene=27#wechat_redirect)
 
 强网竞赛是面向高等院校和国内信息安全企业的国家级赛事，旨在通过高对抗的竞技比赛，发现锻造网络安全领域优秀人才，提高国家网络安全保障能力，提升全民网络安全意识。
 
@@ -27,9 +27,9 @@
 
 ### [XCTF联赛](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5NDU3MjExNw==)
 
-[:chart_with_upwards_trend:【1/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5NDU3MjExNw==)
+[:chart_with_upwards_trend:【2/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5NDU3MjExNw==)
 
-[:camera_flash:【2026-10-29T10:43:36】](https://mp.weixin.qq.com/s?__biz=MjM5NDU3MjExNw==&mid=2247516678&idx=1&sn=a149be7f39a400c57a3888d804a2d186&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-12T09:00:00】](https://mp.weixin.qq.com/s?__biz=MjM5NDU3MjExNw==&mid=2247516684&idx=1&sn=df9983ac988d244f1a7483694f839a9f&scene=27#wechat_redirect)
 
 发现和培养网络安全技术人才。
 
