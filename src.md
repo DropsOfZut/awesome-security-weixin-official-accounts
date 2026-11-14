@@ -1,7 +1,7 @@
 
 ### [奇安信CERT](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5NDgxODU1MQ==)
 
-[:chart_with_upwards_trend:【0/24/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5NDgxODU1MQ==)
+[:chart_with_upwards_trend:【0/22/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5NDgxODU1MQ==)
 
 [:camera_flash:【2026-11-12T16:54:21】](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508100&idx=1&sn=6f81d45d46dee8d85c4f8d85dcb07891&scene=27#wechat_redirect)
 
@@ -14,7 +14,7 @@
 
 ### [国家互联网应急中心CNCERT](http://wechat.doonsec.com/wechat_echarts/?biz=MzIwNDk0MDgxMw==)
 
-[:chart_with_upwards_trend:【12/21/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIwNDk0MDgxMw==)
+[:chart_with_upwards_trend:【10/18/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIwNDk0MDgxMw==)
 
 [:camera_flash:【2026-11-11T18:33:41】](https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502601&idx=1&sn=f31a1b8d66bc8c513e4fba6783e21e00&scene=27#wechat_redirect)
 
@@ -42,7 +42,7 @@
 
 [:chart_with_upwards_trend:【8/9/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkyOTQ0MjE1NQ==)
 
-[:camera_flash:【2026-11-10T09:38:00】](https://mp.weixin.qq.com/s?__biz=MzkyOTQ0MjE1NQ==&mid=2247514850&idx=1&sn=e4a13ef23a55d0f8977d740296522261&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-13T15:59:01】](https://mp.weixin.qq.com/s?__biz=MzkyOTQ0MjE1NQ==&mid=2247515033&idx=1&sn=fd9d664253b7ce19a1f5cf071de940c1&scene=27#wechat_redirect)
 
 7×24小时在线服务，国企背景资质保证。专业安全团队，十余年来专注数据恢复，漏洞修补，安全加固。当天完成评估、修复，不成功不收费。同时完成攻击溯源、漏洞排查、漏洞修补，保障您的服务器安全！
 
@@ -51,15 +51,15 @@
 ---
 
 
-### [绿盟科技CERT](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MjE3ODkxNg==)
+### [CNNVD安全动态](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxODY1OTM5OQ==)
 
-[:chart_with_upwards_trend:【0/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MjE3ODkxNg==)
+[:chart_with_upwards_trend:【7/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxODY1OTM5OQ==)
 
-[:camera_flash:【2026-11-11T19:44:09】](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494028&idx=1&sn=07060cd606411c72d8cf9de343af89e6&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-13T09:02:34】](https://mp.weixin.qq.com/s?__biz=MzAxODY1OTM5OQ==&mid=2651465763&idx=1&sn=5d3a2cee430220914c8c68b0a5a4cd90&scene=27#wechat_redirect)
 
-绿盟科技CERT针对高危漏洞与安全事件进行快速响应，提供可落地的解决方案，协助用户提升应对威胁的能力。
+国家信息安全漏洞库（CNNVD）是中国信息安全测评中心为切实履行漏洞分析和风险评估的职能，负责建设运维的国家信息安全漏洞库，为我国信息安全保障提供基础服务。
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_ab56f0f84265" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_c8ed6c0fce02" alt="" />
 
 ---
 
@@ -90,41 +90,41 @@
 ---
 
 
-### [CNNVD安全动态](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxODY1OTM5OQ==)
+### [绿盟科技CERT](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MjE3ODkxNg==)
 
-[:chart_with_upwards_trend:【7/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxODY1OTM5OQ==)
+[:chart_with_upwards_trend:【0/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MjE3ODkxNg==)
 
-[:camera_flash:【2026-11-11T09:57:25】](https://mp.weixin.qq.com/s?__biz=MzAxODY1OTM5OQ==&mid=2651465747&idx=1&sn=d3c33ab7ce296112ba99e957ce0d670d&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-13T19:00:00】](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494081&idx=1&sn=5e1805ee53b15e8931bf0b8970da995f&scene=27#wechat_redirect)
 
-国家信息安全漏洞库（CNNVD）是中国信息安全测评中心为切实履行漏洞分析和风险评估的职能，负责建设运维的国家信息安全漏洞库，为我国信息安全保障提供基础服务。
+绿盟科技CERT针对高危漏洞与安全事件进行快速响应，提供可落地的解决方案，协助用户提升应对威胁的能力。
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_c8ed6c0fce02" alt="" />
-
----
-
-
-### [安恒信息CERT](http://wechat.doonsec.com/wechat_echarts/?biz=MzY5NjAyMzQxOA==)
-
-[:chart_with_upwards_trend:【0/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzY5NjAyMzQxOA==)
-
-[:camera_flash:【2026-11-11T13:40:23】](https://mp.weixin.qq.com/s?__biz=MzY5NjAyMzQxOA==&mid=2247489770&idx=1&sn=a94cf36810b26b2c7a58dafa33f2ff52&scene=27#wechat_redirect)
-
-安恒应急响应中心为客户提供最精准预警通告，同时提供漏洞 在客户应用系统危害、影响范围及修补方案等信息。公司产品 漏洞提交请联系：400-6059-110，或邮件联系：src@dbappsecurity.com.cn
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_09cc42516d89" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_ab56f0f84265" alt="" />
 
 ---
 
 
 ### [奇安信病毒响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzI5Mzg5MDM3NQ==)
 
-[:chart_with_upwards_trend:【0/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI5Mzg5MDM3NQ==)
+[:chart_with_upwards_trend:【0/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI5Mzg5MDM3NQ==)
 
-[:camera_flash:【2026-11-06T15:42:13】](https://mp.weixin.qq.com/s?__biz=MzI5Mzg5MDM3NQ==&mid=2247498657&idx=1&sn=a95ef08197eb5e5a46e5d950a4d5114b&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-13T17:12:26】](https://mp.weixin.qq.com/s?__biz=MzI5Mzg5MDM3NQ==&mid=2247498659&idx=1&sn=af5d19fca28ad8dde215b6504098c764&scene=27#wechat_redirect)
 
 奇安信病毒响应中心官方公众号
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_416eb7efb780" alt="" />
+
+---
+
+
+### [安恒信息CERT](http://wechat.doonsec.com/wechat_echarts/?biz=MzY5NjAyMzQxOA==)
+
+[:chart_with_upwards_trend:【0/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzY5NjAyMzQxOA==)
+
+[:camera_flash:【2026-11-12T21:30:40】](https://mp.weixin.qq.com/s?__biz=MzY5NjAyMzQxOA==&mid=2247489787&idx=1&sn=0e4ac01c3bada7db31eb7931926d1f70&scene=27#wechat_redirect)
+
+安恒应急响应中心为客户提供最精准预警通告，同时提供漏洞 在客户应用系统危害、影响范围及修补方案等信息。公司产品 漏洞提交请联系：400-6059-110，或邮件联系：src@dbappsecurity.com.cn
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_09cc42516d89" alt="" />
 
 ---
 
@@ -164,6 +164,32 @@ https://security.kuaishou.com
 腾讯安全应急响应中心（TSRC）官方微信
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_fc624022782d" alt="" />
+
+---
+
+
+### [字节跳动安全中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzUzMzcyMDYzMw==)
+
+[:chart_with_upwards_trend:【1/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzUzMzcyMDYzMw==)
+
+[:camera_flash:【2026-11-13T17:00:00】](https://mp.weixin.qq.com/s?__biz=MzUzMzcyMDYzMw==&mid=2247496433&idx=1&sn=94cf18ea502fdb70d6a89e34afc9b861&scene=27#wechat_redirect)
+
+字节跳动安全中心
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_840004fd466e" alt="" />
+
+---
+
+
+### [阿里安全响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzIxMjEwNTc4NA==)
+
+[:chart_with_upwards_trend:【0/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIxMjEwNTc4NA==)
+
+[:camera_flash:【2026-11-13T15:00:00】](https://mp.weixin.qq.com/s?__biz=MzIxMjEwNTc4NA==&mid=2652999169&idx=1&sn=dda9c7630e58ff84b0ebe897d680750d&scene=27#wechat_redirect)
+
+阿里巴巴安全应急响应中心官方微信公众号
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_3370d740b562" alt="" />
 
 ---
 
@@ -233,28 +259,15 @@ OPPO安全中心（OSRC）官方公众号。OSRC是致力于保障OPPO用户、�
 ---
 
 
-### [阿里安全响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzIxMjEwNTc4NA==)
+### [中通安全应急响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzUyMTcwNTY3Mg==)
 
-[:chart_with_upwards_trend:【0/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIxMjEwNTc4NA==)
+[:chart_with_upwards_trend:【0/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzUyMTcwNTY3Mg==)
 
-[:camera_flash:【2026-11-04T19:16:29】](https://mp.weixin.qq.com/s?__biz=MzIxMjEwNTc4NA==&mid=2652999164&idx=1&sn=76a8d325e4df921cb59ec80a1b578df0&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-13T10:43:01】](https://mp.weixin.qq.com/s?__biz=MzUyMTcwNTY3Mg==&mid=2247486702&idx=1&sn=14ec315a14c49a23d93fa902fa88bf0d&scene=27#wechat_redirect)
 
-阿里巴巴安全应急响应中心官方微信公众号
+中通安全应急响应中心（ZSRC）官方服务号
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_3370d740b562" alt="" />
-
----
-
-
-### [字节跳动安全中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzUzMzcyMDYzMw==)
-
-[:chart_with_upwards_trend:【0/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzUzMzcyMDYzMw==)
-
-[:camera_flash:【2026-11-12T19:51:43】](https://mp.weixin.qq.com/s?__biz=MzUzMzcyMDYzMw==&mid=2247496405&idx=1&sn=b989bdc2a075e3a46abfda036a16bb1f&scene=27#wechat_redirect)
-
-字节跳动安全中心
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_840004fd466e" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_24d1c58f65e1" alt="" />
 
 ---
 
@@ -333,32 +346,6 @@ OPPO安全中心（OSRC）官方公众号。OSRC是致力于保障OPPO用户、�
 斗象智能安全是斗象科技旗下产品品牌。打造以数据分析为基石，攻防实战引领的新一代智能安全产品解决方案。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_f58af6ae958a" alt="" />
-
----
-
-
-### [中通安全应急响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzUyMTcwNTY3Mg==)
-
-[:chart_with_upwards_trend:【0/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzUyMTcwNTY3Mg==)
-
-[:camera_flash:【2026-10-19T11:10:51】](https://mp.weixin.qq.com/s?__biz=MzUyMTcwNTY3Mg==&mid=2247486697&idx=1&sn=977ecf5076ed8995c9b019fc8de3ee7f&scene=27#wechat_redirect)
-
-中通安全应急响应中心（ZSRC）官方服务号
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_24d1c58f65e1" alt="" />
-
----
-
-
-### [华为安全应急响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzI0MTY5NDQyMw==)
-
-[:chart_with_upwards_trend:【0/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI0MTY5NDQyMw==)
-
-[:camera_flash:【2026-10-14T17:27:00】](https://mp.weixin.qq.com/s?__biz=MzI0MTY5NDQyMw==&mid=2247526337&idx=1&sn=a4a7fb91cbdbbeea582f990448c2d92b&scene=27#wechat_redirect)
-
-华为安全应急响应中心（HUAWEI PSIRT）官方公众号。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_29fdc2af2f90" alt="" />
 
 ---
 
@@ -697,6 +684,19 @@ VIPKID安全响应中心官方账号
 斗鱼安全应急响应中心（DYSRC）官方微信
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_2846cc78628f" alt="" />
+
+---
+
+
+### [华为安全应急响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzI0MTY5NDQyMw==)
+
+[:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI0MTY5NDQyMw==)
+
+[:camera_flash:【未知】](http://wechat.doonsec.com&scene=27#wechat_redirect)
+
+华为安全应急响应中心（HUAWEI PSIRT）官方公众号。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_29fdc2af2f90" alt="" />
 
 ---
 
