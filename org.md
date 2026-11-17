@@ -1,9 +1,9 @@
 
 ### [安恒信息](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5NTE0MjQyMg==)
 
-[:chart_with_upwards_trend:【0/51/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5NTE0MjQyMg==)
+[:chart_with_upwards_trend:【0/53/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5NTE0MjQyMg==)
 
-[:camera_flash:【2026-11-13T19:00:00】](https://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653889&idx=1&sn=2c185f2396649f2aa37e7aca954a2180&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-16T09:09:34】](https://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653891&idx=1&sn=22b648e58280272f471c0191860a40b6&scene=27#wechat_redirect)
 
 杭州安恒信息技术股份有限公司（DBAPPSecurity），科创板：688023，全球网络安全创新500强。以自主可控的专利技术，提供Web应用安全、数据库安全、网站安全监测产品与服务、态势感知大数据中心及智慧城市云安全运营整体解决方案。
 
@@ -27,26 +27,13 @@
 
 ### [苏说安全](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg5OTg5OTI1NQ==)
 
-[:chart_with_upwards_trend:【3/25/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg5OTg5OTI1NQ==)
+[:chart_with_upwards_trend:【4/25/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg5OTg5OTI1NQ==)
 
-[:camera_flash:【2026-11-15T07:00:00】](https://mp.weixin.qq.com/s?__biz=Mzg5OTg5OTI1NQ==&mid=2247495462&idx=1&sn=2d47b5735d91712f183897dc44eca4e2&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-16T07:00:00】](https://mp.weixin.qq.com/s?__biz=Mzg5OTg5OTI1NQ==&mid=2247495471&idx=1&sn=19dd62baf5852ad73f5b6d301f05dbee&scene=27#wechat_redirect)
 
 安徽网络安全信息化行业资讯分享，面向政府、教育、医疗、金融、企业等行业客户，涉及等保测评、商密评估、软件测试、数据安全、分类分级、风险评估、代码审计、渗透测试、漏洞扫描、攻防护网、培训认证、安全服务等。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_d5b052fbda28" alt="" />
-
----
-
-
-### [绿盟科技](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5ODYyMTM4MA==)
-
-[:chart_with_upwards_trend:【17/19/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5ODYyMTM4MA==)
-
-[:camera_flash:【2026-11-13T17:00:00】](https://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481143&idx=1&sn=f8f0ff868bc591f7e07143915376c2d5&scene=27#wechat_redirect)
-
-绿盟科技 官方微信
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_a6e835eea3e1" alt="" />
 
 ---
 
@@ -64,9 +51,22 @@
 ---
 
 
+### [绿盟科技](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5ODYyMTM4MA==)
+
+[:chart_with_upwards_trend:【16/18/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5ODYyMTM4MA==)
+
+[:camera_flash:【2026-11-13T17:00:00】](https://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481143&idx=1&sn=f8f0ff868bc591f7e07143915376c2d5&scene=27#wechat_redirect)
+
+绿盟科技 官方微信
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_a6e835eea3e1" alt="" />
+
+---
+
+
 ### [谷安培训](http://wechat.doonsec.com/wechat_echarts/?biz=MzU4MjUxNjQ1Ng==)
 
-[:chart_with_upwards_trend:【0/18/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU4MjUxNjQ1Ng==)
+[:chart_with_upwards_trend:【0/17/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU4MjUxNjQ1Ng==)
 
 [:camera_flash:【2026-11-15T09:00:00】](https://mp.weixin.qq.com/s?__biz=MzU4MjUxNjQ1Ng==&mid=2247528215&idx=1&sn=aa499c1d6a7d541af818ec67fee516d9&scene=27#wechat_redirect)
 
@@ -142,6 +142,19 @@
 ---
 
 
+### [深信服科技](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5MTAzNjYyMA==)
+
+[:chart_with_upwards_trend:【1/11/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5MTAzNjYyMA==)
+
+[:camera_flash:【2026-11-16T09:02:18】](https://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650615198&idx=1&sn=9f993e890082e081f86d5921f19725c8&scene=27#wechat_redirect)
+
+关注深信服官方微信，抢先知晓深信服最新动态及前沿网络资讯。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_c188939410e9" alt="" />
+
+---
+
+
 ### [启明星辰集团](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3NDQ0MzkzMA==)
 
 [:chart_with_upwards_trend:【0/11/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3NDQ0MzkzMA==)
@@ -168,32 +181,6 @@
 ---
 
 
-### [深信服科技](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5MTAzNjYyMA==)
-
-[:chart_with_upwards_trend:【1/10/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5MTAzNjYyMA==)
-
-[:camera_flash:【2026-11-09T12:11:02】](https://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650615034&idx=1&sn=1ab4ebad0e7caec56596bf0f847c29f6&scene=27#wechat_redirect)
-
-关注深信服官方微信，抢先知晓深信服最新动态及前沿网络资讯。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_c188939410e9" alt="" />
-
----
-
-
-### [聚铭网络](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzMDQwMjg5NA==)
-
-[:chart_with_upwards_trend:【0/10/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzMDQwMjg5NA==)
-
-[:camera_flash:【2026-11-14T11:00:00】](https://mp.weixin.qq.com/s?__biz=MzIzMDQwMjg5NA==&mid=2247510558&idx=1&sn=749226486b13813558200fb708c37694&scene=27#wechat_redirect)
-
-聚铭网络官方订阅号，洞察行业趋势，分享热点干货，提供专业解决方案，让安全更简单。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_ca02b12c33f8" alt="" />
-
----
-
-
 ### [盛邦安全WebRAY](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwNTAxMjUwNw==)
 
 [:chart_with_upwards_trend:【5/9/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwNTAxMjUwNw==)
@@ -216,6 +203,19 @@
 网易易盾是网易旗下的安全品牌，提供内容安全、业务风控、移动安全等一站式云安全服务。易盾拥有20多年技术经验和大数据积累，对外提供内容安全服务、智能审核管理系统、行为式验证码、反作弊、号码验证、App加固、SDK加固、手游智能反外挂等服务。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_078d8a7918eb" alt="" />
+
+---
+
+
+### [聚铭网络](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzMDQwMjg5NA==)
+
+[:chart_with_upwards_trend:【0/9/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzMDQwMjg5NA==)
+
+[:camera_flash:【2026-11-14T11:00:00】](https://mp.weixin.qq.com/s?__biz=MzIzMDQwMjg5NA==&mid=2247510558&idx=1&sn=749226486b13813558200fb708c37694&scene=27#wechat_redirect)
+
+聚铭网络官方订阅号，洞察行业趋势，分享热点干货，提供专业解决方案，让安全更简单。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_ca02b12c33f8" alt="" />
 
 ---
 
