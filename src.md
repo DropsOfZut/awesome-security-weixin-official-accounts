@@ -1,9 +1,9 @@
 
 ### [奇安信CERT](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5NDgxODU1MQ==)
 
-[:chart_with_upwards_trend:【0/21/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5NDgxODU1MQ==)
+[:chart_with_upwards_trend:【0/22/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5NDgxODU1MQ==)
 
-[:camera_flash:【2026-11-12T16:54:21】](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508100&idx=1&sn=6f81d45d46dee8d85c4f8d85dcb07891&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-17T17:06:08】](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508132&idx=1&sn=765cffd533b8087793a59834cabdc0dd&scene=27#wechat_redirect)
 
 为企业级用户提供高危漏洞、重大安全事件安全风险通告和相关产品解决方案。
 
@@ -14,9 +14,9 @@
 
 ### [国家互联网应急中心CNCERT](http://wechat.doonsec.com/wechat_echarts/?biz=MzIwNDk0MDgxMw==)
 
-[:chart_with_upwards_trend:【10/18/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIwNDk0MDgxMw==)
+[:chart_with_upwards_trend:【10/19/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIwNDk0MDgxMw==)
 
-[:camera_flash:【2026-11-11T18:33:41】](https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502601&idx=1&sn=f31a1b8d66bc8c513e4fba6783e21e00&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-17T14:19:02】](https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502603&idx=1&sn=03ae4adf051661f5bd46329031af9650&scene=27#wechat_redirect)
 
 国家计算机网络应急技术处理协调中心（简称“国家互联网应急中心”，英文简称CNCERT或CNCERT/CC），成立于2001年8月，为非政府非盈利的网络安全技术中心，是中国计算机网络应急处理体系中的牵头单位。
 
@@ -38,6 +38,19 @@
 ---
 
 
+### [CNVD漏洞平台](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3ODM2NTg2Mg==)
+
+[:chart_with_upwards_trend:【9/9/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3ODM2NTg2Mg==)
+
+[:camera_flash:【2026-11-16T17:52:08】](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497527&idx=2&sn=f013e05352474ba1d625d1eb1539861a&scene=27#wechat_redirect)
+
+国家信息安全漏洞共享平台（China National Vulnerability Database）是由国家计算机网络应急技术处理协调中心联合重要信息系统单位、基础电信运营商、网络安全厂商、软件厂商和互联网企业建立的国家网络安全漏洞库。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_d8b2da442111" alt="" />
+
+---
+
+
 ### [solar专业应急响应团队](http://wechat.doonsec.com/wechat_echarts/?biz=MzkyOTQ0MjE1NQ==)
 
 [:chart_with_upwards_trend:【8/9/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkyOTQ0MjE1NQ==)
@@ -47,6 +60,19 @@
 7×24小时在线服务，国企背景资质保证。专业安全团队，十余年来专注数据恢复，漏洞修补，安全加固。当天完成评估、修复，不成功不收费。同时完成攻击溯源、漏洞排查、漏洞修补，保障您的服务器安全！
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_60278a9f2272" alt="" />
+
+---
+
+
+### [绿盟科技CERT](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MjE3ODkxNg==)
+
+[:chart_with_upwards_trend:【0/9/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MjE3ODkxNg==)
+
+[:camera_flash:【2026-11-17T18:43:15】](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494099&idx=1&sn=4f3b18d3defcf972011a7d1626d9f5f5&scene=27#wechat_redirect)
+
+绿盟科技CERT针对高危漏洞与安全事件进行快速响应，提供可落地的解决方案，协助用户提升应对威胁的能力。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_ab56f0f84265" alt="" />
 
 ---
 
@@ -64,19 +90,6 @@
 ---
 
 
-### [CNVD漏洞平台](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3ODM2NTg2Mg==)
-
-[:chart_with_upwards_trend:【7/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3ODM2NTg2Mg==)
-
-[:camera_flash:【2026-11-11T10:50:15】](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497509&idx=1&sn=8572286f4fadbce678f9c73092142eec&scene=27#wechat_redirect)
-
-国家信息安全漏洞共享平台（China National Vulnerability Database）是由国家计算机网络应急技术处理协调中心联合重要信息系统单位、基础电信运营商、网络安全厂商、软件厂商和互联网企业建立的国家网络安全漏洞库。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_d8b2da442111" alt="" />
-
----
-
-
 ### [CNNVD安全动态](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxODY1OTM5OQ==)
 
 [:chart_with_upwards_trend:【6/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxODY1OTM5OQ==)
@@ -90,15 +103,15 @@
 ---
 
 
-### [绿盟科技CERT](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MjE3ODkxNg==)
+### [快手安全应急响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5MDg0MDc2MQ==)
 
-[:chart_with_upwards_trend:【0/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MjE3ODkxNg==)
+[:chart_with_upwards_trend:【0/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5MDg0MDc2MQ==)
 
-[:camera_flash:【2026-11-13T19:00:00】](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494081&idx=1&sn=5e1805ee53b15e8931bf0b8970da995f&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-16T11:13:23】](https://mp.weixin.qq.com/s?__biz=MzU5MDg0MDc2MQ==&mid=2247499465&idx=1&sn=d0547af43c9e6005ed7a01c601ed66a1&scene=27#wechat_redirect)
 
-绿盟科技CERT针对高危漏洞与安全事件进行快速响应，提供可落地的解决方案，协助用户提升应对威胁的能力。
+https://security.kuaishou.com
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_ab56f0f84265" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_99dfd622a012" alt="" />
 
 ---
 
@@ -138,19 +151,6 @@
 联合行业力量，构建网络安全实时监测数据的海量数据库，形成集威胁实时分析、研判、溯源、处置为一体的解决体系。平台为用户开放威胁信息共享，提供信息查询和订阅服务，实现互通有无、相存相依、良性共生的网络安全威胁共享生态圈。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_bed93c51b75b" alt="" />
-
----
-
-
-### [快手安全应急响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5MDg0MDc2MQ==)
-
-[:chart_with_upwards_trend:【0/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5MDg0MDc2MQ==)
-
-[:camera_flash:【2026-11-10T19:10:36】](https://mp.weixin.qq.com/s?__biz=MzU5MDg0MDc2MQ==&mid=2247499464&idx=1&sn=a23c299677ce3ea3417d6036f152464c&scene=27#wechat_redirect)
-
-https://security.kuaishou.com
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_99dfd622a012" alt="" />
 
 ---
 
@@ -259,6 +259,19 @@ OPPO安全中心（OSRC）官方公众号。OSRC是致力于保障OPPO用户、�
 ---
 
 
+### [滴滴安全应急响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3Mzk1MDk1NA==)
+
+[:chart_with_upwards_trend:【0/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3Mzk1MDk1NA==)
+
+[:camera_flash:【2026-11-16T19:06:22】](https://mp.weixin.qq.com/s?__biz=MzA3Mzk1MDk1NA==&mid=2651909640&idx=1&sn=d74f2f2c3aa6b4e31b24a6fe46c4841e&scene=27#wechat_redirect)
+
+滴滴出行安全应急响应中心（DiDi Security Response Center）非常欢迎广大用户和白帽子向我们提交滴滴出行产品和业务的安全漏洞，以帮助我们提升产品和业务的安全性，我们有专业的人员跟进处理，并将结果即时反馈给您。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_bce95b426cb7" alt="" />
+
+---
+
+
 ### [中通安全应急响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzUyMTcwNTY3Mg==)
 
 [:chart_with_upwards_trend:【0/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzUyMTcwNTY3Mg==)
@@ -268,6 +281,19 @@ OPPO安全中心（OSRC）官方公众号。OSRC是致力于保障OPPO用户、�
 中通安全应急响应中心（ZSRC）官方服务号
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_24d1c58f65e1" alt="" />
+
+---
+
+
+### [顺丰安全应急响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3OTAyODk4MQ==)
+
+[:chart_with_upwards_trend:【0/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3OTAyODk4MQ==)
+
+[:camera_flash:【2026-11-16T19:08:27】](https://mp.weixin.qq.com/s?__biz=MzU3OTAyODk4MQ==&mid=2247491704&idx=1&sn=8e86d7aa2e924a72340bd7bef7a05bb0&scene=27#wechat_redirect)
+
+顺丰安全应急响应中心（SFSRC）官方微信
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_dc1fb4853e07" alt="" />
 
 ---
 
@@ -298,19 +324,6 @@ OPPO安全中心（OSRC）官方公众号。OSRC是致力于保障OPPO用户、�
 ---
 
 
-### [滴滴安全应急响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3Mzk1MDk1NA==)
-
-[:chart_with_upwards_trend:【0/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3Mzk1MDk1NA==)
-
-[:camera_flash:【2026-11-06T19:11:50】](https://mp.weixin.qq.com/s?__biz=MzA3Mzk1MDk1NA==&mid=2651909635&idx=1&sn=62d894617550445e72723e89cc20cf97&scene=27#wechat_redirect)
-
-滴滴出行安全应急响应中心（DiDi Security Response Center）非常欢迎广大用户和白帽子向我们提交滴滴出行产品和业务的安全漏洞，以帮助我们提升产品和业务的安全性，我们有专业的人员跟进处理，并将结果即时反馈给您。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_bce95b426cb7" alt="" />
-
----
-
-
 ### [斗象智能安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzIwMjcyNzA5Mw==)
 
 [:chart_with_upwards_trend:【0/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIwMjcyNzA5Mw==)
@@ -320,19 +333,6 @@ OPPO安全中心（OSRC）官方公众号。OSRC是致力于保障OPPO用户、�
 斗象智能安全是斗象科技旗下产品品牌。打造以数据分析为基石，攻防实战引领的新一代智能安全产品解决方案。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_f58af6ae958a" alt="" />
-
----
-
-
-### [顺丰安全应急响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3OTAyODk4MQ==)
-
-[:chart_with_upwards_trend:【0/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3OTAyODk4MQ==)
-
-[:camera_flash:【2026-11-11T21:15:42】](https://mp.weixin.qq.com/s?__biz=MzU3OTAyODk4MQ==&mid=2247491687&idx=1&sn=06d38d0d257042a4b7974f0eef41b916&scene=27#wechat_redirect)
-
-顺丰安全应急响应中心（SFSRC）官方微信
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_dc1fb4853e07" alt="" />
 
 ---
 
@@ -450,6 +450,19 @@ BOSS直聘安全应急响应中心官方公众号
 小鹏汽车信息安全应急响应中心
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_21d1232d7b62" alt="" />
+
+---
+
+
+### [WiFi万能钥匙安全应急响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzE5MTcwNTI1Mw==)
+
+[:chart_with_upwards_trend:【0/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzE5MTcwNTI1Mw==)
+
+[:camera_flash:【2026-11-17T18:42:41】](https://mp.weixin.qq.com/s?__biz=MzE5MTcwNTI1Mw==&mid=2247483747&idx=1&sn=d806f0783fa41d3db466de71ed8bb045&scene=27#wechat_redirect)
+
+WiFi万能钥匙安全应急响应中心，隶属南京尚网网络科技有限公司。欢迎提交WiFi万能钥匙相关安全漏洞（网站：https://sec.wifi.com ; 邮箱：sec@wifi.com）,我们将给予相应的奖励和致谢！
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_f627f5109d30" alt="" />
 
 ---
 
@@ -1555,19 +1568,6 @@ SRC活动整合发布，新上线SRC通知，SRC导航
 由响应云安全团队创建，会发布渗透的各种教程
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_9ff6c4716faf" alt="" />
-
----
-
-
-### [WiFi万能钥匙安全应急响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzE5MTcwNTI1Mw==)
-
-[:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzE5MTcwNTI1Mw==)
-
-[:camera_flash:【未知】](http://wechat.doonsec.com&scene=27#wechat_redirect)
-
-WiFi万能钥匙安全应急响应中心，隶属南京尚网网络科技有限公司。欢迎提交WiFi万能钥匙相关安全漏洞（网站：https://sec.wifi.com ; 邮箱：sec@wifi.com）,我们将给予相应的奖励和致谢！
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_f627f5109d30" alt="" />
 
 ---
 
