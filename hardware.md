@@ -3,7 +3,7 @@
 
 [:chart_with_upwards_trend:【0/64/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU2MDk1Nzg2MQ==)
 
-[:camera_flash:【2026-11-23T14:16:41】](https://mp.weixin.qq.com/s?__biz=MzU2MDk1Nzg2MQ==&mid=2247636787&idx=3&sn=e53bc6b3599b583f5c705b215a058049&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-24T12:51:30】](https://mp.weixin.qq.com/s?__biz=MzU2MDk1Nzg2MQ==&mid=2247636798&idx=3&sn=86348ac03233fd572bee8761a721e88c&scene=27#wechat_redirect)
 
 为智能网联汽车行业专业人士提供信息和网络安全技术、产品及服务等行业发展最新咨询
 
@@ -14,9 +14,9 @@
 
 ### [IoT物联网技术](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5OTA4MzA0MA==)
 
-[:chart_with_upwards_trend:【21/24/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5OTA4MzA0MA==)
+[:chart_with_upwards_trend:【22/25/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5OTA4MzA0MA==)
 
-[:camera_flash:【2026-11-23T18:28:00】](https://mp.weixin.qq.com/s?__biz=MjM5OTA4MzA0MA==&mid=2454950257&idx=1&sn=d46682e5b5fc6d0a852560aae6305d2c&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-24T19:24:49】](https://mp.weixin.qq.com/s?__biz=MjM5OTA4MzA0MA==&mid=2454950315&idx=1&sn=bf50e424955c685e7e7c6dac739a70ab&scene=27#wechat_redirect)
 
 云计算、物联网、大模型暗中观察小分队
 
@@ -27,9 +27,9 @@
 
 ### [Gh0xE9](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwNTc5MTMyNg==)
 
-[:chart_with_upwards_trend:【0/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwNTc5MTMyNg==)
+[:chart_with_upwards_trend:【0/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwNTc5MTMyNg==)
 
-[:camera_flash:【2026-11-20T22:46:51】](https://mp.weixin.qq.com/s?__biz=MzAwNTc5MTMyNg==&mid=2247501931&idx=1&sn=57aa97788522462db1e312574aeac34e&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-24T11:26:13】](https://mp.weixin.qq.com/s?__biz=MzAwNTc5MTMyNg==&mid=2247501940&idx=1&sn=19b11f1a7ce015295d819ccb4af57c7a&scene=27#wechat_redirect)
 
 做勾八安全，卷的要死
 
