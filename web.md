@@ -92,7 +92,7 @@
 
 ### [弥天安全实验室](http://wechat.doonsec.com/wechat_echarts/?biz=MzU2NDgzOTQzNw==)
 
-[:chart_with_upwards_trend:【12/13/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU2NDgzOTQzNw==)
+[:chart_with_upwards_trend:【11/12/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU2NDgzOTQzNw==)
 
 [:camera_flash:【2026-11-24T17:23:14】](https://mp.weixin.qq.com/s?__biz=MzU2NDgzOTQzNw==&mid=2247504902&idx=1&sn=4cdb981a5e75eb9a1742874e74d44fe0&scene=27#wechat_redirect)
 
@@ -350,19 +350,6 @@
 ---
 
 
-### [BeFun安全实验室](http://wechat.doonsec.com/wechat_echarts/?biz=MzI3NDEzMDgzNw==)
-
-[:chart_with_upwards_trend:【1/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI3NDEzMDgzNw==)
-
-[:camera_flash:【2026-10-26T13:14:39】](https://mp.weixin.qq.com/s?__biz=MzI3NDEzMDgzNw==&mid=2247485338&idx=1&sn=d0bc5893de327507ce003af085b76c8d&scene=27#wechat_redirect)
-
-毕方安全实验室，提供渗透测试、漏洞分析、工具分享等新鲜姿势！
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_f7b277eb35ba" alt="" />
-
----
-
-
 ### [奇安信XLab](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxMDYzODQxNA==)
 
 [:chart_with_upwards_trend:【1/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxMDYzODQxNA==)
@@ -437,19 +424,6 @@
 鸿鹄实验室，欢迎关注
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_a2210090ba3f" alt="" />
-
----
-
-
-### [赛特网络安全实验室](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwMzg5MjAwOQ==)
-
-[:chart_with_upwards_trend:【0/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwMzg5MjAwOQ==)
-
-[:camera_flash:【2026-10-26T10:19:58】](https://mp.weixin.qq.com/s?__biz=MzAwMzg5MjAwOQ==&mid=2247486221&idx=1&sn=c98ad5a9c3b3a757a7363305237c76c4&scene=27#wechat_redirect)
-
-专注网络安全，提供专业服务
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_f2f195083b5e" alt="" />
 
 ---
 
@@ -1663,6 +1637,19 @@ SK安全实验室专注于web安全、移动安全、代码审计、漏洞分析
 ---
 
 
+### [赛特网络安全实验室](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwMzg5MjAwOQ==)
+
+[:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwMzg5MjAwOQ==)
+
+[:camera_flash:【未知】](http://wechat.doonsec.com&scene=27#wechat_redirect)
+
+专注网络安全，提供专业服务
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_f2f195083b5e" alt="" />
+
+---
+
+
 ### [陆吾安全攻防实验室](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg3ODM0MTE0Nw==)
 
 [:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg3ODM0MTE0Nw==)
@@ -1815,6 +1802,19 @@ SK安全实验室专注于web安全、移动安全、代码审计、漏洞分析
 网络知识的大杂汇，从计算机基础知识到渗透测试知识.
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_77cac792357c" alt="" />
+
+---
+
+
+### [BeFun安全实验室](http://wechat.doonsec.com/wechat_echarts/?biz=MzI3NDEzMDgzNw==)
+
+[:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI3NDEzMDgzNw==)
+
+[:camera_flash:【未知】](http://wechat.doonsec.com&scene=27#wechat_redirect)
+
+毕方安全实验室，提供渗透测试、漏洞分析、工具分享等新鲜姿势！
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_f7b277eb35ba" alt="" />
 
 ---
 
