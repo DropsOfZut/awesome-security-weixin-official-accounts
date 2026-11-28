@@ -14,9 +14,9 @@
 
 ### [IoT物联网技术](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5OTA4MzA0MA==)
 
-[:chart_with_upwards_trend:【23/26/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5OTA4MzA0MA==)
+[:chart_with_upwards_trend:【24/27/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5OTA4MzA0MA==)
 
-[:camera_flash:【2026-11-26T20:08:00】](https://mp.weixin.qq.com/s?__biz=MjM5OTA4MzA0MA==&mid=2454950352&idx=1&sn=0afd5d60c91a3072da9e442707e7ff84&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-27T19:24:00】](https://mp.weixin.qq.com/s?__biz=MjM5OTA4MzA0MA==&mid=2454950382&idx=1&sn=2b9a673b8f4c62decd591dc577c03393&scene=27#wechat_redirect)
 
 云计算、物联网、大模型暗中观察小分队
 

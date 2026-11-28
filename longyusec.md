@@ -14,7 +14,7 @@
 
 ### [泷羽Sec-静安](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3NDE0NTY0OQ==)
 
-[:chart_with_upwards_trend:【4/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3NDE0NTY0OQ==)
+[:chart_with_upwards_trend:【3/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3NDE0NTY0OQ==)
 
 [:camera_flash:【2026-11-16T16:49:32】](https://mp.weixin.qq.com/s?__biz=MzA3NDE0NTY0OQ==&mid=2247489404&idx=1&sn=16eaa16194c77d9208ea1f0aa9f5bbb2&scene=27#wechat_redirect)
 
@@ -86,6 +86,19 @@ B站up:泷羽Sec，专注于网络安全领域的内容创作与分享，为网�
 欢迎关注【泷羽Sec-朝阳】！分享黑客技术、网络安全攻防及漏洞分析，提供实用干货、工具推荐和学习资料。无论你是爱好者、从业者还是初学者，这里都是你的技术交流平台，助你提升技能，探索网络安全的无限可能！🔒💻
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_1f61f2e4000c" alt="" />
+
+---
+
+
+### [泷羽Sec-track](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzNzg4MTI0NQ==)
+
+[:chart_with_upwards_trend:【0/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzNzg4MTI0NQ==)
+
+[:camera_flash:【2026-11-27T16:38:01】](https://mp.weixin.qq.com/s?__biz=MzkzNzg4MTI0NQ==&mid=2247490021&idx=1&sn=bb12dc3ad3dabc4b666a4b1aa8885673&scene=27#wechat_redirect)
+
+泷羽Sec核心成员，专注于src挖掘技巧与实战，收集分享网络安全技术工具，致力于网络安全更好的发展
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_0efd834741a9" alt="" />
 
 ---
 
@@ -190,19 +203,6 @@ B站up:泷羽Sec，专注于网络安全领域的内容创作与分享，为网�
 如泷水般深邃的网络安全知识，与羽翼般广阔的防护能力。我们致力于成为每一位网络安全探索者的灯塔，不仅提供最新的网络安全资讯、深度技术解析，还助力您构建坚不可摧的网络安全防线，让您在数字世界的航行中，无忧前行。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_9a3d2b208075" alt="" />
-
----
-
-
-### [泷羽Sec-track](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzNzg4MTI0NQ==)
-
-[:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzNzg4MTI0NQ==)
-
-[:camera_flash:【未知】](http://wechat.doonsec.com&scene=27#wechat_redirect)
-
-泷羽Sec核心成员，专注于src挖掘技巧与实战，收集分享网络安全技术工具，致力于网络安全更好的发展
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_0efd834741a9" alt="" />
 
 ---
 
