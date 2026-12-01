@@ -55,7 +55,7 @@
 
 [:chart_with_upwards_trend:【7/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkyOTQ0MjE1NQ==)
 
-[:camera_flash:【2026-11-26T13:56:40】](https://mp.weixin.qq.com/s?__biz=MzkyOTQ0MjE1NQ==&mid=2247515109&idx=1&sn=4a2a0d5aee1f631b9e9332ff26a572bb&scene=27#wechat_redirect)
+[:camera_flash:【2026-11-30T11:08:57】](https://mp.weixin.qq.com/s?__biz=MzkyOTQ0MjE1NQ==&mid=2247515134&idx=1&sn=065a34ca3b2f5976beb364c6c9c4537a&scene=27#wechat_redirect)
 
 7×24小时在线服务，国企背景资质保证。专业安全团队，十余年来专注数据恢复，漏洞修补，安全加固。当天完成评估、修复，不成功不收费。同时完成攻击溯源、漏洞排查、漏洞修补，保障您的服务器安全！
 
@@ -194,6 +194,19 @@ https://security.kuaishou.com
 ---
 
 
+### [字节跳动安全中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzUzMzcyMDYzMw==)
+
+[:chart_with_upwards_trend:【1/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzUzMzcyMDYzMw==)
+
+[:camera_flash:【2026-11-30T15:50:00】](https://mp.weixin.qq.com/s?__biz=MzUzMzcyMDYzMw==&mid=2247496445&idx=1&sn=e8aab235f4dd1921b4023b9b4b99e24f&scene=27#wechat_redirect)
+
+字节跳动安全中心
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_840004fd466e" alt="" />
+
+---
+
+
 ### [货拉拉安全应急响应中心](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg2MDU5NjI0Mw==)
 
 [:chart_with_upwards_trend:【1/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg2MDU5NjI0Mw==)
@@ -255,19 +268,6 @@ OPPO安全中心（OSRC）官方公众号。OSRC是致力于保障OPPO用户、�
 奇安信集团安全应急响应中心（QAXSRC）官方公众号
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_5c0c4dc97eb6" alt="" />
-
----
-
-
-### [字节跳动安全中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzUzMzcyMDYzMw==)
-
-[:chart_with_upwards_trend:【1/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzUzMzcyMDYzMw==)
-
-[:camera_flash:【2026-11-13T17:00:00】](https://mp.weixin.qq.com/s?__biz=MzUzMzcyMDYzMw==&mid=2247496433&idx=1&sn=94cf18ea502fdb70d6a89e34afc9b861&scene=27#wechat_redirect)
-
-字节跳动安全中心
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_840004fd466e" alt="" />
 
 ---
 
