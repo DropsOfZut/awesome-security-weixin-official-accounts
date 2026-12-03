@@ -3,7 +3,7 @@
 
 [:chart_with_upwards_trend:【0/69/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU2MDk1Nzg2MQ==)
 
-[:camera_flash:【2026-11-30T08:00:00】](https://mp.weixin.qq.com/s?__biz=MzU2MDk1Nzg2MQ==&mid=2247636870&idx=3&sn=0b2a85bf08b6dde4e2a65d97ae4a47b4&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-02T12:45:57】](https://mp.weixin.qq.com/s?__biz=MzU2MDk1Nzg2MQ==&mid=2247636915&idx=3&sn=1b6dd277885f8011497e6ae4777e0302&scene=27#wechat_redirect)
 
 为智能网联汽车行业专业人士提供信息和网络安全技术、产品及服务等行业发展最新咨询
 
@@ -14,9 +14,9 @@
 
 ### [IoT物联网技术](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5OTA4MzA0MA==)
 
-[:chart_with_upwards_trend:【24/27/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5OTA4MzA0MA==)
+[:chart_with_upwards_trend:【23/26/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5OTA4MzA0MA==)
 
-[:camera_flash:【2026-11-30T08:28:00】](https://mp.weixin.qq.com/s?__biz=MjM5OTA4MzA0MA==&mid=2454950470&idx=1&sn=574e8c3ebc1485007b478bf7da122308&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-01T08:26:00】](https://mp.weixin.qq.com/s?__biz=MjM5OTA4MzA0MA==&mid=2454950500&idx=1&sn=39140f3a25a6ae4e1c86cde59d7f1d7a&scene=27#wechat_redirect)
 
 云计算、物联网、大模型暗中观察小分队
 
@@ -29,7 +29,7 @@
 
 [:chart_with_upwards_trend:【0/6/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwNTc5MTMyNg==)
 
-[:camera_flash:【2026-11-29T10:00:00】](https://mp.weixin.qq.com/s?__biz=MzAwNTc5MTMyNg==&mid=2247501956&idx=1&sn=2ea58665d5c708300554367163163b84&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-01T10:00:00】](https://mp.weixin.qq.com/s?__biz=MzAwNTc5MTMyNg==&mid=2247501983&idx=1&sn=fa325c56a9c5285e65c64c7aa15f0215&scene=27#wechat_redirect)
 
 做勾八安全，卷的要死
 
@@ -53,7 +53,7 @@
 
 ### [取证与溯源](http://wechat.doonsec.com/wechat_echarts/?biz=MzUyOTcyNDg1OA==)
 
-[:chart_with_upwards_trend:【0/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzUyOTcyNDg1OA==)
+[:chart_with_upwards_trend:【0/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzUyOTcyNDg1OA==)
 
 [:camera_flash:【2026-11-17T13:21:05】](https://mp.weixin.qq.com/s?__biz=MzUyOTcyNDg1OA==&mid=2247485605&idx=1&sn=a139682645149ee265370bdd226c0b4c&scene=27#wechat_redirect)
 
