@@ -1,7 +1,7 @@
 
 ### [kali黑客笔记](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxMzIwNTY1OA==)
 
-[:chart_with_upwards_trend:【12/12/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxMzIwNTY1OA==)
+[:chart_with_upwards_trend:【11/11/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxMzIwNTY1OA==)
 
 [:camera_flash:【2026-12-02T08:00:00】](https://mp.weixin.qq.com/s?__biz=MzkxMzIwNTY1OA==&mid=2247522116&idx=1&sn=2e58b075c8eb0ad9491dce76434bb54b&scene=27#wechat_redirect)
 
