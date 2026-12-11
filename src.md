@@ -16,7 +16,7 @@
 
 [:chart_with_upwards_trend:【5/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxODY1OTM5OQ==)
 
-[:camera_flash:【2026-12-10T18:11:45】](https://mp.weixin.qq.com/s?__biz=MzAxODY1OTM5OQ==&mid=2651465846&idx=3&sn=26a1b52b1892209c82f7582fc0e9351a&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-10T18:11:45】](https://mp.weixin.qq.com/s?__biz=MzAxODY1OTM5OQ==&mid=2651465846&idx=1&sn=9d7683caba3d6e279e5281420cfab251&scene=27#wechat_redirect)
 
 国家信息安全漏洞库（CNNVD）是中国信息安全测评中心为切实履行漏洞分析和风险评估的职能，负责建设运维的国家信息安全漏洞库，为我国信息安全保障提供基础服务。
 
@@ -68,7 +68,7 @@
 
 [:chart_with_upwards_trend:【0/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg2NjczMzc1NA==)
 
-[:camera_flash:【2026-12-10T14:26:03】](https://mp.weixin.qq.com/s?__biz=Mzg2NjczMzc1NA==&mid=2247487166&idx=5&sn=d5a8996b42d7c98434202ba27d43e217&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-10T14:26:03】](https://mp.weixin.qq.com/s?__biz=Mzg2NjczMzc1NA==&mid=2247487166&idx=1&sn=692d67d53d267c623aeb1302c1182c69&scene=27#wechat_redirect)
 
 应急响应信息
 
