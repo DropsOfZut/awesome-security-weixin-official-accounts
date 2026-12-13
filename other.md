@@ -1,9 +1,9 @@
 
 ### [赛博生存指南](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2Mjk4NjgxMg==)
 
-[:chart_with_upwards_trend:【0/29/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2Mjk4NjgxMg==)
+[:chart_with_upwards_trend:【0/32/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2Mjk4NjgxMg==)
 
-[:camera_flash:【2026-12-11T17:58:00】](https://mp.weixin.qq.com/s?__biz=MzI2Mjk4NjgxMg==&mid=2247488237&idx=1&sn=0d735b34fd766b285834f61a7a53f84a&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-12T14:38:00】](https://mp.weixin.qq.com/s?__biz=MzI2Mjk4NjgxMg==&mid=2247488296&idx=1&sn=712e6b3631da7884db32d6cdd821ef72&scene=27#wechat_redirect)
 
 咱们指南不走北。
 
@@ -14,13 +14,26 @@
 
 ### [暗镜](http://wechat.doonsec.com/wechat_echarts/?biz=MzIxNDg5ODQxMg==)
 
-[:chart_with_upwards_trend:【24/26/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIxNDg5ODQxMg==)
+[:chart_with_upwards_trend:【25/27/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIxNDg5ODQxMg==)
 
-[:camera_flash:【2026-12-12T07:00:00】](https://mp.weixin.qq.com/s?__biz=MzIxNDg5ODQxMg==&mid=2247491004&idx=1&sn=e17f1be419f6c5da9c2cdc0f356cf6b7&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-13T06:00:00】](https://mp.weixin.qq.com/s?__biz=MzIxNDg5ODQxMg==&mid=2247491009&idx=1&sn=abb00bd7a2d00f30193a3e0443c87e26&scene=27#wechat_redirect)
 
 动静平衡
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_df7e7440fb2d" alt="" />
+
+---
+
+
+### [表哥带我](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4NDg2NTM3NQ==)
+
+[:chart_with_upwards_trend:【25/25/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4NDg2NTM3NQ==)
+
+[:camera_flash:【2026-12-12T17:18:07】](https://mp.weixin.qq.com/s?__biz=Mzg4NDg2NTM3NQ==&mid=2247489376&idx=1&sn=ee3934e41577fe95baedad4a6e194aa6&scene=27#wechat_redirect)
+
+一条咸鱼
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_1c54009a0474" alt="" />
 
 ---
 
@@ -38,15 +51,15 @@
 ---
 
 
-### [表哥带我](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4NDg2NTM3NQ==)
+### [CyberOk](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3MDM2NzkwNg==)
 
-[:chart_with_upwards_trend:【23/23/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4NDg2NTM3NQ==)
+[:chart_with_upwards_trend:【4/21/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3MDM2NzkwNg==)
 
-[:camera_flash:【2026-12-12T02:26:57】](https://mp.weixin.qq.com/s?__biz=Mzg4NDg2NTM3NQ==&mid=2247489342&idx=1&sn=b87dfc7f4228ab735d2528d5c8f74545&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-12T09:11:09】](https://mp.weixin.qq.com/s?__biz=MzU3MDM2NzkwNg==&mid=2247486986&idx=1&sn=dac186d10d459e99c567beb9116c571d&scene=27#wechat_redirect)
 
-一条咸鱼
+传播安全资讯、技术、产品，了解机构与企业安全需求，专业安全咨询
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_1c54009a0474" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_732aaf1a2b3f" alt="" />
 
 ---
 
@@ -64,24 +77,11 @@
 ---
 
 
-### [CyberOk](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3MDM2NzkwNg==)
-
-[:chart_with_upwards_trend:【4/19/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3MDM2NzkwNg==)
-
-[:camera_flash:【2026-12-11T08:37:59】](https://mp.weixin.qq.com/s?__biz=MzU3MDM2NzkwNg==&mid=2247486974&idx=2&sn=9b828eae27552680d5f3a3cbdbbd61d0&scene=27#wechat_redirect)
-
-传播安全资讯、技术、产品，了解机构与企业安全需求，专业安全咨询
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_732aaf1a2b3f" alt="" />
-
----
-
-
 ### [武汉网络安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3OTEyODAxMw==)
 
 [:chart_with_upwards_trend:【3/19/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3OTEyODAxMw==)
 
-[:camera_flash:【2026-12-11T17:44:50】](https://mp.weixin.qq.com/s?__biz=MzA3OTEyODAxMw==&mid=2247514534&idx=2&sn=c90dabc6c8c039f2d30c60ad87ae5396&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-11T17:44:50】](https://mp.weixin.qq.com/s?__biz=MzA3OTEyODAxMw==&mid=2247514534&idx=3&sn=29f02cdb79a6afbb7c2e71a313c8f5bc&scene=27#wechat_redirect)
 
 协助管理机关规范和加强系统安全保护工作的管理，协助维护我市网络系统的安全和稳定；推动网络安全技术的发展，促进信息网络用户的法制观念和安全意识的提高，保障我市信息化建设的健康发展。
 
@@ -118,13 +118,26 @@ niuko
 
 ### [全球技术地图](http://wechat.doonsec.com/wechat_echarts/?biz=MzI1OTExNDY1NQ==)
 
-[:chart_with_upwards_trend:【6/14/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI1OTExNDY1NQ==)
+[:chart_with_upwards_trend:【6/15/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI1OTExNDY1NQ==)
 
-[:camera_flash:【2026-12-11T17:30:00】](https://mp.weixin.qq.com/s?__biz=MzI1OTExNDY1NQ==&mid=2651624511&idx=2&sn=49eed4bfe63cc53a1a6b4167197d33c9&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-12T10:00:00】](https://mp.weixin.qq.com/s?__biz=MzI1OTExNDY1NQ==&mid=2651624519&idx=1&sn=b0fed5f15420eaaea03f805cbd729f3e&scene=27#wechat_redirect)
 
 洞见前沿，引领未来。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_66ccbb1db194" alt="" />
+
+---
+
+
+### [红队安全圈](http://wechat.doonsec.com/wechat_echarts/?biz=MzkwMzYyNzQ1NA==)
+
+[:chart_with_upwards_trend:【0/14/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkwMzYyNzQ1NA==)
+
+[:camera_flash:【2026-12-12T19:00:00】](https://mp.weixin.qq.com/s?__biz=MzkwMzYyNzQ1NA==&mid=2247487197&idx=1&sn=4569780ec390aa411ded4ebcf16e77c2&scene=27#wechat_redirect)
+
+专注网络安全&quot;红队&quot;知识建设
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_df3c310b9e6b" alt="" />
 
 ---
 
@@ -142,6 +155,19 @@ niuko
 ---
 
 
+### [0day收割机](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwOTk0NzMzNQ==)
+
+[:chart_with_upwards_trend:【12/12/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwOTk0NzMzNQ==)
+
+[:camera_flash:【2026-12-12T15:42:32】](https://mp.weixin.qq.com/s?__biz=MzAwOTk0NzMzNQ==&mid=2247486368&idx=1&sn=442b2db71c94c71ee1ad55e2496c98fa&scene=27#wechat_redirect)
+
+专注网络安全、数据安全、商用密码整体服务！
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_23a7f8c2f3d4" alt="" />
+
+---
+
+
 ### [网络与信息安全参考](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzMTMxMTcxOA==)
 
 [:chart_with_upwards_trend:【11/12/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzMTMxMTcxOA==)
@@ -151,6 +177,19 @@ niuko
 我们相信，每个人都有权利不受网络安全的困扰。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_86c3fa900aea" alt="" />
+
+---
+
+
+### [神农Sec](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0Mzc1MTI2Nw==)
+
+[:chart_with_upwards_trend:【7/12/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0Mzc1MTI2Nw==)
+
+[:camera_flash:【2026-12-12T09:00:00】](https://mp.weixin.qq.com/s?__biz=Mzk0Mzc1MTI2Nw==&mid=2247512840&idx=1&sn=b3a1b5ebd1d77cce8f85d71a47e35ca3&scene=27#wechat_redirect)
+
+网络安全领域各种资源，学习文档，以及工具分享、前沿信息分享、POC、EXP分享、全国职业技能大赛环境+WP分享。不定期分享各种好玩的项目及好用的工具，欢迎关注。#尽在神农Sec#  文章如有侵权，请联系删除，感谢！
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_a9621726875a" alt="" />
 
 ---
 
@@ -168,19 +207,6 @@ niuko
 ---
 
 
-### [红队安全圈](http://wechat.doonsec.com/wechat_echarts/?biz=MzkwMzYyNzQ1NA==)
-
-[:chart_with_upwards_trend:【0/12/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkwMzYyNzQ1NA==)
-
-[:camera_flash:【2026-12-11T19:00:00】](https://mp.weixin.qq.com/s?__biz=MzkwMzYyNzQ1NA==&mid=2247487187&idx=1&sn=63041f48cc4523ccfa5836923334416e&scene=27#wechat_redirect)
-
-专注网络安全&quot;红队&quot;知识建设
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_df3c310b9e6b" alt="" />
-
----
-
-
 ### [网络安全民工](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzNDc0NzI1MQ==)
 
 [:chart_with_upwards_trend:【11/11/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzNDc0NzI1MQ==)
@@ -194,28 +220,41 @@ niuko
 ---
 
 
-### [0day收割机](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwOTk0NzMzNQ==)
+### [GGDogSec](http://wechat.doonsec.com/wechat_echarts/?biz=MzYzNzEwNTQ1OA==)
 
-[:chart_with_upwards_trend:【11/11/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwOTk0NzMzNQ==)
+[:chart_with_upwards_trend:【11/11/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzYzNzEwNTQ1OA==)
 
-[:camera_flash:【2026-12-11T12:48:46】](https://mp.weixin.qq.com/s?__biz=MzAwOTk0NzMzNQ==&mid=2247486361&idx=1&sn=73d3d4644f7d7bbd72d5038400665135&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-12T10:39:50】](https://mp.weixin.qq.com/s?__biz=MzYzNzEwNTQ1OA==&mid=2247485487&idx=1&sn=aae7acdf8ea80008dfc0e558ab487a87&scene=27#wechat_redirect)
 
-专注网络安全、数据安全、商用密码整体服务！
+GGDog Sec面向大学生(网络安全)实习与校招，集岗位解析，面试指导，推荐，咨询等等于一体。
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_23a7f8c2f3d4" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_d26187681100" alt="" />
 
 ---
 
 
-### [神农Sec](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0Mzc1MTI2Nw==)
+### [空天感知](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2MDIyOTMyOA==)
 
-[:chart_with_upwards_trend:【6/11/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0Mzc1MTI2Nw==)
+[:chart_with_upwards_trend:【10/11/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2MDIyOTMyOA==)
 
-[:camera_flash:【2026-12-11T12:00:00】](https://mp.weixin.qq.com/s?__biz=Mzk0Mzc1MTI2Nw==&mid=2247512825&idx=1&sn=85d687c084c6c227c8b59f937bc64409&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-12T16:33:00】](https://mp.weixin.qq.com/s?__biz=MzI2MDIyOTMyOA==&mid=2247490480&idx=1&sn=6bd03b68194d068ecd96e2cd803d08a1&scene=27#wechat_redirect)
 
-网络安全领域各种资源，学习文档，以及工具分享、前沿信息分享、POC、EXP分享、全国职业技能大赛环境+WP分享。不定期分享各种好玩的项目及好用的工具，欢迎关注。#尽在神农Sec#  文章如有侵权，请联系删除，感谢！
+专注商业航天、人工智能、气象水文等交叉学科，精选行业资讯，深耕AI业务落地
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_a9621726875a" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_7a1ab9407acc" alt="" />
+
+---
+
+
+### [杂杂咱谈](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk2OTAzNjI0OQ==)
+
+[:chart_with_upwards_trend:【1/11/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk2OTAzNjI0OQ==)
+
+[:camera_flash:【2026-12-12T22:37:05】](https://mp.weixin.qq.com/s?__biz=Mzk2OTAzNjI0OQ==&mid=2247487739&idx=1&sn=a92bb68d3d70bca04c80913fb7940464&scene=27#wechat_redirect)
+
+AI、软件、运维、安全、艺术资讯分享
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_735cc1f431bd" alt="" />
 
 ---
 
@@ -233,19 +272,6 @@ niuko
 ---
 
 
-### [GGDogSec](http://wechat.doonsec.com/wechat_echarts/?biz=MzYzNzEwNTQ1OA==)
-
-[:chart_with_upwards_trend:【10/10/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzYzNzEwNTQ1OA==)
-
-[:camera_flash:【2026-12-10T13:01:28】](https://mp.weixin.qq.com/s?__biz=MzYzNzEwNTQ1OA==&mid=2247485483&idx=1&sn=739ea672198d60854420f0ad6856c33b&scene=27#wechat_redirect)
-
-GGDog Sec面向大学生(网络安全)实习与校招，集岗位解析，面试指导，推荐，咨询等等于一体。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_d26187681100" alt="" />
-
----
-
-
 ### [安全诸子](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5MjQzOTUyNQ==)
 
 [:chart_with_upwards_trend:【10/10/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5MjQzOTUyNQ==)
@@ -259,41 +285,80 @@ GGDog Sec面向大学生(网络安全)实习与校招，集岗位解析，面试
 ---
 
 
-### [空天感知](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2MDIyOTMyOA==)
-
-[:chart_with_upwards_trend:【8/9/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2MDIyOTMyOA==)
-
-[:camera_flash:【2026-12-11T11:46:00】](https://mp.weixin.qq.com/s?__biz=MzI2MDIyOTMyOA==&mid=2247490462&idx=1&sn=c43178f1d536e69a503cde3d209c68e5&scene=27#wechat_redirect)
-
-专注商业航天、人工智能、气象水文等交叉学科，精选行业资讯，深耕AI业务落地
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_7a1ab9407acc" alt="" />
-
----
-
-
-### [杂杂咱谈](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk2OTAzNjI0OQ==)
-
-[:chart_with_upwards_trend:【1/9/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk2OTAzNjI0OQ==)
-
-[:camera_flash:【2026-12-11T00:02:00】](https://mp.weixin.qq.com/s?__biz=Mzk2OTAzNjI0OQ==&mid=2247487726&idx=1&sn=f00039e5567cb114e95fa8c84415b50b&scene=27#wechat_redirect)
-
-AI、软件、运维、安全、艺术资讯分享
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_735cc1f431bd" alt="" />
-
----
-
-
 ### [犀牛安全](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg3ODY0NTczMA==)
 
-[:chart_with_upwards_trend:【0/9/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg3ODY0NTczMA==)
+[:chart_with_upwards_trend:【0/10/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg3ODY0NTczMA==)
 
-[:camera_flash:【2026-12-12T00:00:00】](https://mp.weixin.qq.com/s?__biz=Mzg3ODY0NTczMA==&mid=2247496788&idx=1&sn=ff75bd0e09401382d2e776cca0b551ac&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-13T00:00:00】](https://mp.weixin.qq.com/s?__biz=Mzg3ODY0NTczMA==&mid=2247496789&idx=1&sn=57e3e9c1f21180dee13187730968fd7d&scene=27#wechat_redirect)
 
 犀牛安全是一家专注于网络安全市场，向政府和企业用户提供创新的网络安全解决方案和安全技术服务的提供商。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_65c2ff72e2cd" alt="" />
+
+---
+
+
+### [小安伴你行](http://wechat.doonsec.com/wechat_echarts/?biz=MzY4MjM5OTc5OA==)
+
+[:chart_with_upwards_trend:【9/9/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzY4MjM5OTc5OA==)
+
+[:camera_flash:【2026-12-12T09:18:00】](https://mp.weixin.qq.com/s?__biz=MzY4MjM5OTc5OA==&mid=2247484288&idx=1&sn=b733405bf024a6e68db83fffbc4dee2f&scene=27#wechat_redirect)
+
+
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_1f2f8531cdb0" alt="" />
+
+---
+
+
+### [开源情报技术研究院](http://wechat.doonsec.com/wechat_echarts/?biz=MzkwNjQxOTk1Mg==)
+
+[:chart_with_upwards_trend:【8/9/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkwNjQxOTk1Mg==)
+
+[:camera_flash:【2026-12-12T13:45:15】](https://mp.weixin.qq.com/s?__biz=MzkwNjQxOTk1Mg==&mid=2247488090&idx=1&sn=9e02197601512da1b64fe4682b1a1117&scene=27#wechat_redirect)
+
+聚焦信息安全领域开源情报技术的研究，关注最新的APT(高级可持续威胁攻击)动态、开源情报工具与分析方法、数据泄漏、网络攻击等
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_d1f65c3b3e5b" alt="" />
+
+---
+
+
+### [网络技术干货圈](http://wechat.doonsec.com/wechat_echarts/?biz=MzUyNTExOTY1Nw==)
+
+[:chart_with_upwards_trend:【5/9/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzUyNTExOTY1Nw==)
+
+[:camera_flash:【2026-12-12T08:39:59】](https://mp.weixin.qq.com/s?__biz=MzUyNTExOTY1Nw==&mid=2247540828&idx=1&sn=1ebbcd72602c5de7981aa8f930f651bb&scene=27#wechat_redirect)
+
+网络技术干货圈，旨在分享网络技术干货，帮您更快的学习网络知识，解决网络问题。同时还会分享网络技术周边技术栈，如网络安全、云计算、大数据、数据库、运维、开发等，关注我，带你成为大神！
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_a38a88aaad5d" alt="" />
+
+---
+
+
+### [悟安](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5MTIxNzg0Ng==)
+
+[:chart_with_upwards_trend:【2/9/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5MTIxNzg0Ng==)
+
+[:camera_flash:【2026-12-12T10:41:58】](https://mp.weixin.qq.com/s?__biz=MzU5MTIxNzg0Ng==&mid=2247489424&idx=1&sn=38c790ef25baf239dd8c9caeb2551e54&scene=27#wechat_redirect)
+
+面向于互联网、金融、医疗、教育、游戏、电商、电力、政府等行业合规信息发布，信息安全事件资讯整理与传播，帮助企业做好信息安全等级保护、安全评估服务，提升企业信息安全能力。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_270ac5db6b5b" alt="" />
+
+---
+
+
+### [CUIT网络空间安全学院](http://wechat.doonsec.com/wechat_echarts/?biz=MzI4NzM4NjE0Mw==)
+
+[:chart_with_upwards_trend:【0/9/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI4NzM4NjE0Mw==)
+
+[:camera_flash:【2026-12-12T20:54:35】](https://mp.weixin.qq.com/s?__biz=MzI4NzM4NjE0Mw==&mid=2247526366&idx=1&sn=76b7f8de3512a2a4b8f9f3ae44974eb6&scene=27#wechat_redirect)
+
+这里是成都信息工程大学网络空间安全学院，关注公众号，第一时间获取网安院实时资讯。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_ce2aeaea2cd4" alt="" />
 
 ---
 
@@ -311,6 +376,45 @@ AI、软件、运维、安全、艺术资讯分享
 ---
 
 
+### [龙哥网络安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3MjczNzA1Ng==)
+
+[:chart_with_upwards_trend:【8/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3MjczNzA1Ng==)
+
+[:camera_flash:【2026-12-12T10:10:09】](https://mp.weixin.qq.com/s?__biz=MzU3MjczNzA1Ng==&mid=2247502815&idx=1&sn=76142b4ce82af16ed208600a3d806cad&scene=27#wechat_redirect)
+
+原名“黑客技术站”，龙哥的公众号，关注即可免费领学习资源
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_9f72eb4fa085" alt="" />
+
+---
+
+
+### [大眼睛网络安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxNDYxMjM5OA==)
+
+[:chart_with_upwards_trend:【8/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxNDYxMjM5OA==)
+
+[:camera_flash:【2026-12-12T23:01:00】](https://mp.weixin.qq.com/s?__biz=MzkxNDYxMjM5OA==&mid=2247486936&idx=1&sn=1e47bce1b3d90433352b60c60c582d0b&scene=27#wechat_redirect)
+
+本公众号发布的所有信息都是翻译编撰自深网的公开信息,我们不是技术人员,我们只是新闻的搬运工.
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_82800f263fa2" alt="" />
+
+---
+
+
+### [升斗安全](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5MzM0MTY4OQ==)
+
+[:chart_with_upwards_trend:【8/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5MzM0MTY4OQ==)
+
+[:camera_flash:【2026-12-13T00:11:42】](https://mp.weixin.qq.com/s?__biz=MjM5MzM0MTY4OQ==&mid=2447799853&idx=1&sn=ec195472b25f0235bf92b6c19316e05d&scene=27#wechat_redirect)
+
+升斗安全：聚焦网安技术、漏洞挖掘与职业成长。 不止于漏洞原理，更专注实战利用。这里是关于白帽技术、赏金猎人与职业破局的硬核分享地。想提升你的“挖洞”功力？关注我们就对了。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_00ac0d0e68cf" alt="" />
+
+---
+
+
 ### [安全圈的那点事儿](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4ODI5MzAzMw==)
 
 [:chart_with_upwards_trend:【8/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4ODI5MzAzMw==)
@@ -324,28 +428,28 @@ AI、软件、运维、安全、艺术资讯分享
 ---
 
 
-### [小安伴你行](http://wechat.doonsec.com/wechat_echarts/?biz=MzY4MjM5OTc5OA==)
+### [安全天书](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MDczMzYxNw==)
 
-[:chart_with_upwards_trend:【8/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzY4MjM5OTc5OA==)
+[:chart_with_upwards_trend:【7/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MDczMzYxNw==)
 
-[:camera_flash:【2026-12-11T09:18:00】](https://mp.weixin.qq.com/s?__biz=MzY4MjM5OTc5OA==&mid=2247484287&idx=1&sn=642e7bfb5685112225b5a6e21b650196&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-12T17:27:48】](https://mp.weixin.qq.com/s?__biz=Mzk0MDczMzYxNw==&mid=2247486382&idx=1&sn=9241fe0d732d3b0f4c7177537eaa494c&scene=27#wechat_redirect)
 
+正在进行时的安全小子，自己的安全天书。主要分享渗透实战、攻防演练、内网渗透、免杀360、应急响应、代码审计以及原创工具分享
 
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_1f2f8531cdb0" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_4fca9e41093f" alt="" />
 
 ---
 
 
-### [开源情报技术研究院](http://wechat.doonsec.com/wechat_echarts/?biz=MzkwNjQxOTk1Mg==)
+### [一个不正经的黑客](http://wechat.doonsec.com/wechat_echarts/?biz=MzkwODI1ODgzOA==)
 
-[:chart_with_upwards_trend:【7/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkwNjQxOTk1Mg==)
+[:chart_with_upwards_trend:【6/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkwODI1ODgzOA==)
 
-[:camera_flash:【2026-12-11T05:11:01】](https://mp.weixin.qq.com/s?__biz=MzkwNjQxOTk1Mg==&mid=2247488085&idx=1&sn=0d74785a783e52c24cd81637b79e6b73&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-12T23:41:34】](https://mp.weixin.qq.com/s?__biz=MzkwODI1ODgzOA==&mid=2247510463&idx=1&sn=6c13e7921285a74cd8d7c64d2c507c62&scene=27#wechat_redirect)
 
-聚焦信息安全领域开源情报技术的研究，关注最新的APT(高级可持续威胁攻击)动态、开源情报工具与分析方法、数据泄漏、网络攻击等
+以黑客之荣耀，执0day之利剑，击溃所有的防护，势必划破无尽的黑暗！
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_d1f65c3b3e5b" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_ddeb734f0ee7" alt="" />
 
 ---
 
@@ -363,15 +467,28 @@ AI、软件、运维、安全、艺术资讯分享
 ---
 
 
-### [网络技术干货圈](http://wechat.doonsec.com/wechat_echarts/?biz=MzUyNTExOTY1Nw==)
+### [SOC安全分析之旅](http://wechat.doonsec.com/wechat_echarts/?biz=MzU2Njg4MTgzNg==)
 
-[:chart_with_upwards_trend:【5/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzUyNTExOTY1Nw==)
+[:chart_with_upwards_trend:【5/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU2Njg4MTgzNg==)
 
-[:camera_flash:【2026-12-11T13:09:16】](https://mp.weixin.qq.com/s?__biz=MzUyNTExOTY1Nw==&mid=2247540818&idx=1&sn=214ef003b0b5135e96b90307af72c8d2&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-12T10:27:31】](https://mp.weixin.qq.com/s?__biz=MzU2Njg4MTgzNg==&mid=2247485594&idx=1&sn=ecfbc907a4969ef8e7e18b7aaba7382c&scene=27#wechat_redirect)
 
-网络技术干货圈，旨在分享网络技术干货，帮您更快的学习网络知识，解决网络问题。同时还会分享网络技术周边技术栈，如网络安全、云计算、大数据、数据库、运维、开发等，关注我，带你成为大神！
+分享网络安全架构和安全分析相关心得
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_a38a88aaad5d" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_56a2fe0ee8d2" alt="" />
+
+---
+
+
+### [君说安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzUzNjkxODE5MA==)
+
+[:chart_with_upwards_trend:【1/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzUzNjkxODE5MA==)
+
+[:camera_flash:【2026-12-12T20:55:40】](https://mp.weixin.qq.com/s?__biz=MzUzNjkxODE5MA==&mid=2247506780&idx=1&sn=20cf13669cba5440f1c5b0f33357f4ab&scene=27#wechat_redirect)
+
+分享信息安全、售前咨询、团队管理以及职场方面的心得、体会、记录。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_2a41ddb91f28" alt="" />
 
 ---
 
@@ -441,28 +558,15 @@ AI、软件、运维、安全、艺术资讯分享
 ---
 
 
-### [CUIT网络空间安全学院](http://wechat.doonsec.com/wechat_echarts/?biz=MzI4NzM4NjE0Mw==)
+### [小红书技术REDtech](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4OTc2MzczNg==)
 
-[:chart_with_upwards_trend:【0/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI4NzM4NjE0Mw==)
+[:chart_with_upwards_trend:【7/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4OTc2MzczNg==)
 
-[:camera_flash:【2026-12-10T14:44:05】](https://mp.weixin.qq.com/s?__biz=MzI4NzM4NjE0Mw==&mid=2247526336&idx=1&sn=1ff6fb7803c57fc19926bb388a45ca5c&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-12T12:00:00】](https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497413&idx=1&sn=1a3534b7a442f108c0e9cfcc1ba53e45&scene=27#wechat_redirect)
 
-这里是成都信息工程大学网络空间安全学院，关注公众号，第一时间获取网安院实时资讯。
+小红书技术团队官方账号，小红书技术创新与问题解读的分享平台，与你共前进。
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_ce2aeaea2cd4" alt="" />
-
----
-
-
-### [龙哥网络安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3MjczNzA1Ng==)
-
-[:chart_with_upwards_trend:【7/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3MjczNzA1Ng==)
-
-[:camera_flash:【2026-12-11T11:05:31】](https://mp.weixin.qq.com/s?__biz=MzU3MjczNzA1Ng==&mid=2247502807&idx=1&sn=7113622cc903994d3bf75335a27d4872&scene=27#wechat_redirect)
-
-原名“黑客技术站”，龙哥的公众号，关注即可免费领学习资源
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_9f72eb4fa085" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_f510929429e3" alt="" />
 
 ---
 
@@ -480,41 +584,28 @@ AI、软件、运维、安全、艺术资讯分享
 ---
 
 
-### [大眼睛网络安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxNDYxMjM5OA==)
+### [逆熵寻生](http://wechat.doonsec.com/wechat_echarts/?biz=MzY4NzI2NTczOQ==)
 
-[:chart_with_upwards_trend:【7/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxNDYxMjM5OA==)
+[:chart_with_upwards_trend:【7/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzY4NzI2NTczOQ==)
 
-[:camera_flash:【2026-12-12T07:54:18】](https://mp.weixin.qq.com/s?__biz=MzkxNDYxMjM5OA==&mid=2247486932&idx=1&sn=a4305b6e8036e96ec03fd185dc75c229&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-12T10:00:00】](https://mp.weixin.qq.com/s?__biz=MzY4NzI2NTczOQ==&mid=2247485963&idx=1&sn=6fa3b72d403e740b84db301994f83568&scene=27#wechat_redirect)
 
-本公众号发布的所有信息都是翻译编撰自深网的公开信息,我们不是技术人员,我们只是新闻的搬运工.
+学习计算机技术，AI+安全。
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_82800f263fa2" alt="" />
-
----
-
-
-### [升斗安全](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5MzM0MTY4OQ==)
-
-[:chart_with_upwards_trend:【7/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5MzM0MTY4OQ==)
-
-[:camera_flash:【2026-12-11T18:20:00】](https://mp.weixin.qq.com/s?__biz=MjM5MzM0MTY4OQ==&mid=2447799847&idx=1&sn=b6eade100b7a7c0d2969026b6692cc75&scene=27#wechat_redirect)
-
-升斗安全：聚焦网安技术、漏洞挖掘与职业成长。 不止于漏洞原理，更专注实战利用。这里是关于白帽技术、赏金猎人与职业破局的硬核分享地。想提升你的“挖洞”功力？关注我们就对了。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_00ac0d0e68cf" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_c8ce50cc9201" alt="" />
 
 ---
 
 
-### [安全天书](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MDczMzYxNw==)
+### [黑客技术与网络安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzIyMDEzMTA2MQ==)
 
-[:chart_with_upwards_trend:【6/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MDczMzYxNw==)
+[:chart_with_upwards_trend:【6/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIyMDEzMTA2MQ==)
 
-[:camera_flash:【2026-12-11T18:16:57】](https://mp.weixin.qq.com/s?__biz=Mzk0MDczMzYxNw==&mid=2247486377&idx=1&sn=3bb1b9ac9bdaf4e8eb9577cda659c877&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-12T20:34:56】](https://mp.weixin.qq.com/s?__biz=MzIyMDEzMTA2MQ==&mid=2651170136&idx=1&sn=9f64e3d2d1ca9eee9d7943788b39075f&scene=27#wechat_redirect)
 
-正在进行时的安全小子，自己的安全天书。主要分享渗透实战、攻防演练、内网渗透、免杀360、应急响应、代码审计以及原创工具分享
+分享黑客技术和网络安全知识，让程序员了解黑客世界，学习黑客技术；普及上网和网络安全知识；帮助黑客、安全从业者、安全爱好者学习与成长。分享的所有技术和工具仅供学习之用。
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_4fca9e41093f" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_4ad27a83ff73" alt="" />
 
 ---
 
@@ -532,41 +623,15 @@ AI、软件、运维、安全、艺术资讯分享
 ---
 
 
-### [一个不正经的黑客](http://wechat.doonsec.com/wechat_echarts/?biz=MzkwODI1ODgzOA==)
+### [银遁安全团队](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3MjU4MjM3MQ==)
 
-[:chart_with_upwards_trend:【5/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkwODI1ODgzOA==)
+[:chart_with_upwards_trend:【2/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3MjU4MjM3MQ==)
 
-[:camera_flash:【2026-12-10T12:07:41】](https://mp.weixin.qq.com/s?__biz=MzkwODI1ODgzOA==&mid=2247510437&idx=1&sn=f9574f556c21e542ad36af1d850abf5c&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-12T11:48:37】](https://mp.weixin.qq.com/s?__biz=MzU3MjU4MjM3MQ==&mid=2247492652&idx=1&sn=685f0b25fd669a8f52066b163cf1906e&scene=27#wechat_redirect)
 
-以黑客之荣耀，执0day之利剑，击溃所有的防护，势必划破无尽的黑暗！
+网络安全领域各种资源，学习文档，以及工具分享、前沿信息分享、POC、EXP分享
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_ddeb734f0ee7" alt="" />
-
----
-
-
-### [SOC安全分析之旅](http://wechat.doonsec.com/wechat_echarts/?biz=MzU2Njg4MTgzNg==)
-
-[:chart_with_upwards_trend:【4/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU2Njg4MTgzNg==)
-
-[:camera_flash:【2026-12-10T10:41:27】](https://mp.weixin.qq.com/s?__biz=MzU2Njg4MTgzNg==&mid=2247485584&idx=1&sn=417f85522d5ebf76825b593bbe191ebf&scene=27#wechat_redirect)
-
-分享网络安全架构和安全分析相关心得
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_56a2fe0ee8d2" alt="" />
-
----
-
-
-### [悟安](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5MTIxNzg0Ng==)
-
-[:chart_with_upwards_trend:【2/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5MTIxNzg0Ng==)
-
-[:camera_flash:【2026-12-11T11:28:03】](https://mp.weixin.qq.com/s?__biz=MzU5MTIxNzg0Ng==&mid=2247489414&idx=1&sn=b1cc1e135568a25422e9532607dcf05b&scene=27#wechat_redirect)
-
-面向于互联网、金融、医疗、教育、游戏、电商、电力、政府等行业合规信息发布，信息安全事件资讯整理与传播，帮助企业做好信息安全等级保护、安全评估服务，提升企业信息安全能力。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_270ac5db6b5b" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_3e6002f59af7" alt="" />
 
 ---
 
@@ -597,15 +662,28 @@ web安全知识分享,渗透测试,SRC,CTF,等优质内容分享学习！
 ---
 
 
-### [小红书技术REDtech](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4OTc2MzczNg==)
+### [北山安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzNzM1MTcwMA==)
 
-[:chart_with_upwards_trend:【6/6/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4OTc2MzczNg==)
+[:chart_with_upwards_trend:【0/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzNzM1MTcwMA==)
 
-[:camera_flash:【2026-12-11T18:04:30】](https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497384&idx=1&sn=905126ea8630bb8207c6f738f6398629&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-12T18:30:00】](https://mp.weixin.qq.com/s?__biz=MzkzNzM1MTcwMA==&mid=2247491015&idx=1&sn=abb8fea83fae9476e141d3afa7adde74&scene=27#wechat_redirect)
 
-小红书技术团队官方账号，小红书技术创新与问题解读的分享平台，与你共前进。
+北山安全团队
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_f510929429e3" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_015e6cd11f4d" alt="" />
+
+---
+
+
+### [棉花糖网络安全工具箱](http://wechat.doonsec.com/wechat_echarts/?biz=MzYzODg0NzI5MQ==)
+
+[:chart_with_upwards_trend:【0/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzYzODg0NzI5MQ==)
+
+[:camera_flash:【2026-12-12T10:39:37】](https://mp.weixin.qq.com/s?__biz=MzYzODg0NzI5MQ==&mid=2247485495&idx=1&sn=24186c131c6675e44163b712bbca7aa6&scene=27#wechat_redirect)
+
+网络安全工具箱
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_1f9690051101" alt="" />
 
 ---
 
@@ -636,6 +714,19 @@ web安全知识分享,渗透测试,SRC,CTF,等优质内容分享学习！
 ---
 
 
+### [OSINT情报世界](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg3MjcxODk1OQ==)
+
+[:chart_with_upwards_trend:【6/6/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg3MjcxODk1OQ==)
+
+[:camera_flash:【2026-12-12T13:43:58】](https://mp.weixin.qq.com/s?__biz=Mzg3MjcxODk1OQ==&mid=2247487614&idx=1&sn=3258a0b5481142f65bb87b69724052a4&scene=27#wechat_redirect)
+
+本号专注垂直分享OSINT开源情报技术、工具、方法、思维、案例内容。业务应用深度调查可关注账号“开源情报俱乐部”
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_4b8d5f708649" alt="" />
+
+---
+
+
 ### [建哥聊安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzYzOTAwMjY5NQ==)
 
 [:chart_with_upwards_trend:【6/6/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzYzOTAwMjY5NQ==)
@@ -649,15 +740,15 @@ web安全知识分享,渗透测试,SRC,CTF,等优质内容分享学习！
 ---
 
 
-### [逆熵寻生](http://wechat.doonsec.com/wechat_echarts/?biz=MzY4NzI2NTczOQ==)
+### [成渝Sec](http://wechat.doonsec.com/wechat_echarts/?biz=MzY4MTAzNzk5NQ==)
 
-[:chart_with_upwards_trend:【6/6/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzY4NzI2NTczOQ==)
+[:chart_with_upwards_trend:【6/6/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzY4MTAzNzk5NQ==)
 
-[:camera_flash:【2026-12-11T10:04:08】](https://mp.weixin.qq.com/s?__biz=MzY4NzI2NTczOQ==&mid=2247485958&idx=1&sn=4d769a6e60ee4a82f53b0ecc89906831&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-12T15:00:00】](https://mp.weixin.qq.com/s?__biz=MzY4MTAzNzk5NQ==&mid=2247486319&idx=1&sn=1e12440b4c350a559faf3d933d4a30e9&scene=27#wechat_redirect)
 
-学习计算机技术，AI+安全。
+成渝网络安全圈，分享数通、安全技术文章、工具等。
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_c8ce50cc9201" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_3a833acc1299" alt="" />
 
 ---
 
@@ -675,28 +766,28 @@ web安全知识分享,渗透测试,SRC,CTF,等优质内容分享学习！
 ---
 
 
-### [黑客技术与网络安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzIyMDEzMTA2MQ==)
-
-[:chart_with_upwards_trend:【5/6/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIyMDEzMTA2MQ==)
-
-[:camera_flash:【2026-12-11T11:30:00】](https://mp.weixin.qq.com/s?__biz=MzIyMDEzMTA2MQ==&mid=2651170128&idx=1&sn=b339459f8b6c9539ff32a41a3e39ed25&scene=27#wechat_redirect)
-
-分享黑客技术和网络安全知识，让程序员了解黑客世界，学习黑客技术；普及上网和网络安全知识；帮助黑客、安全从业者、安全爱好者学习与成长。分享的所有技术和工具仅供学习之用。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_4ad27a83ff73" alt="" />
-
----
-
-
 ### [猎洞时刻](http://wechat.doonsec.com/wechat_echarts/?biz=MzkyNTUyNTE5OA==)
 
 [:chart_with_upwards_trend:【5/6/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkyNTUyNTE5OA==)
 
-[:camera_flash:【2026-12-11T08:00:00】](https://mp.weixin.qq.com/s?__biz=MzkyNTUyNTE5OA==&mid=2247491821&idx=2&sn=f43641b4774aee0a9537ddcc88e56267&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-11T08:00:00】](https://mp.weixin.qq.com/s?__biz=MzkyNTUyNTE5OA==&mid=2247491821&idx=1&sn=c35d405f31836d8b329e5da0d4af10b2&scene=27#wechat_redirect)
 
 专注于web漏洞挖掘、内网渗透、免杀和代码审计，企业src和CNVD漏洞挖掘，感谢各位师傅的关注！网安之路漫长，与君共勉！
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_4414511ff2df" alt="" />
+
+---
+
+
+### [美亚柏科](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5NTU4NjgzMg==)
+
+[:chart_with_upwards_trend:【3/6/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5NTU4NjgzMg==)
+
+[:camera_flash:【2026-12-12T10:31:42】](https://mp.weixin.qq.com/s?__biz=MjM5NTU4NjgzMg==&mid=2651453991&idx=1&sn=a3c28a4b23144a1742baa0501037b717&scene=27#wechat_redirect)
+
+国投智能全资子公司，国内电子数据取证行业龙头和公共安全大数据领先企业。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_d0c0dab4d288" alt="" />
 
 ---
 
@@ -714,15 +805,15 @@ web安全知识分享,渗透测试,SRC,CTF,等优质内容分享学习！
 ---
 
 
-### [银遁安全团队](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3MjU4MjM3MQ==)
+### [红队工坊](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk2NDg3NTc1Mg==)
 
-[:chart_with_upwards_trend:【2/6/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3MjU4MjM3MQ==)
+[:chart_with_upwards_trend:【2/6/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk2NDg3NTc1Mg==)
 
-[:camera_flash:【2026-12-11T14:35:33】](https://mp.weixin.qq.com/s?__biz=MzU3MjU4MjM3MQ==&mid=2247492649&idx=1&sn=fc25b45ba597aef455817cdfeeaf1ef2&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-13T08:03:01】](https://mp.weixin.qq.com/s?__biz=Mzk2NDg3NTc1Mg==&mid=2247486151&idx=1&sn=b8fc86d0dd9a3de5b192e4b25c895d6f&scene=27#wechat_redirect)
 
-网络安全领域各种资源，学习文档，以及工具分享、前沿信息分享、POC、EXP分享
+红蓝攻防对抗、武器免杀、安全自动化、内网渗透、编程开发。
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_3e6002f59af7" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_b8ef8a6e8766" alt="" />
 
 ---
 
@@ -740,15 +831,15 @@ web安全知识分享,渗透测试,SRC,CTF,等优质内容分享学习！
 ---
 
 
-### [君说安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzUzNjkxODE5MA==)
+### [老皮的碎碎念念](http://wechat.doonsec.com/wechat_echarts/?biz=MzIxMTUzNDU0Mg==)
 
-[:chart_with_upwards_trend:【1/6/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzUzNjkxODE5MA==)
+[:chart_with_upwards_trend:【1/6/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIxMTUzNDU0Mg==)
 
-[:camera_flash:【2026-12-11T19:39:34】](https://mp.weixin.qq.com/s?__biz=MzUzNjkxODE5MA==&mid=2247506773&idx=1&sn=6a081f2597e33e2ab1a57aba85752b95&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-12T19:42:39】](https://mp.weixin.qq.com/s?__biz=MzIxMTUzNDU0Mg==&mid=2247484415&idx=1&sn=1420414bb827a262023f84c624823d21&scene=27#wechat_redirect)
 
-分享信息安全、售前咨询、团队管理以及职场方面的心得、体会、记录。
+老皮看看天下，胡乱唠叨
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_2a41ddb91f28" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_7798763908da" alt="" />
 
 ---
 
@@ -792,19 +883,6 @@ web安全知识分享,渗透测试,SRC,CTF,等优质内容分享学习！
 ---
 
 
-### [北山安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzNzM1MTcwMA==)
-
-[:chart_with_upwards_trend:【0/6/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzNzM1MTcwMA==)
-
-[:camera_flash:【2026-12-11T18:30:00】](https://mp.weixin.qq.com/s?__biz=MzkzNzM1MTcwMA==&mid=2247491009&idx=1&sn=3f1136b512c1d40754c580ff80ecbb55&scene=27#wechat_redirect)
-
-北山安全团队
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_015e6cd11f4d" alt="" />
-
----
-
-
 ### [网安社团](http://wechat.doonsec.com/wechat_echarts/?biz=MzI4ODc5NTE3OA==)
 
 [:chart_with_upwards_trend:【0/6/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI4ODc5NTE3OA==)
@@ -814,19 +892,6 @@ web安全知识分享,渗透测试,SRC,CTF,等优质内容分享学习！
 内蒙古科技大学网络安全协会（简称 “网安协会”），由热爱网安、热衷技术的同学自发组建，是数智产业学院与中教双元指导的科创类社团。无论你是好奇攻防的 “小白”，还是想精进技术的 “大佬”，都能在此找到专属位置。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_c7b67d3226fa" alt="" />
-
----
-
-
-### [棉花糖网络安全工具箱](http://wechat.doonsec.com/wechat_echarts/?biz=MzYzODg0NzI5MQ==)
-
-[:chart_with_upwards_trend:【0/6/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzYzODg0NzI5MQ==)
-
-[:camera_flash:【2026-12-11T11:00:55】](https://mp.weixin.qq.com/s?__biz=MzYzODg0NzI5MQ==&mid=2247485490&idx=1&sn=d95db66fc80a5d7503425aafd819889a&scene=27#wechat_redirect)
-
-网络安全工具箱
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_1f9690051101" alt="" />
 
 ---
 
@@ -857,32 +922,6 @@ ISC2中国办公室全面负责ISC2各项认证业务在中国的规划和发展
 ---
 
 
-### [OSINT情报世界](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg3MjcxODk1OQ==)
-
-[:chart_with_upwards_trend:【5/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg3MjcxODk1OQ==)
-
-[:camera_flash:【2026-12-11T17:07:31】](https://mp.weixin.qq.com/s?__biz=Mzg3MjcxODk1OQ==&mid=2247487613&idx=1&sn=2668cdda402a3aa3ea77536fd74ff683&scene=27#wechat_redirect)
-
-本号专注垂直分享OSINT开源情报技术、工具、方法、思维、案例内容。业务应用深度调查可关注账号“开源情报俱乐部”
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_4b8d5f708649" alt="" />
-
----
-
-
-### [成渝Sec](http://wechat.doonsec.com/wechat_echarts/?biz=MzY4MTAzNzk5NQ==)
-
-[:chart_with_upwards_trend:【5/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzY4MTAzNzk5NQ==)
-
-[:camera_flash:【2026-12-10T18:00:00】](https://mp.weixin.qq.com/s?__biz=MzY4MTAzNzk5NQ==&mid=2247486299&idx=1&sn=f7bebc0c12c21734091ad550e18c3a67&scene=27#wechat_redirect)
-
-成渝网络安全圈，分享数通、安全技术文章、工具等。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_3a833acc1299" alt="" />
-
----
-
-
 ### [闻道安全攻防实验室](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg3MTUyNjkwNA==)
 
 [:chart_with_upwards_trend:【4/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg3MTUyNjkwNA==)
@@ -896,19 +935,6 @@ ISC2中国办公室全面负责ISC2各项认证业务在中国的规划和发展
 ---
 
 
-### [美亚柏科](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5NTU4NjgzMg==)
-
-[:chart_with_upwards_trend:【3/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5NTU4NjgzMg==)
-
-[:camera_flash:【2026-12-11T23:08:03】](https://mp.weixin.qq.com/s?__biz=MjM5NTU4NjgzMg==&mid=2651453990&idx=1&sn=0df91b553e9e42b37431b7430369af7b&scene=27#wechat_redirect)
-
-国投智能全资子公司，国内电子数据取证行业龙头和公共安全大数据领先企业。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_d0c0dab4d288" alt="" />
-
----
-
-
 ### [Hunter取证](http://wechat.doonsec.com/wechat_echarts/?biz=MzI1NDMxOTkyNw==)
 
 [:chart_with_upwards_trend:【2/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI1NDMxOTkyNw==)
@@ -918,19 +944,6 @@ ISC2中国办公室全面负责ISC2各项认证业务在中国的规划和发展
 分享圈内事儿，共筑网安圈儿
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_93f788460b01" alt="" />
-
----
-
-
-### [老皮的碎碎念念](http://wechat.doonsec.com/wechat_echarts/?biz=MzIxMTUzNDU0Mg==)
-
-[:chart_with_upwards_trend:【1/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIxMTUzNDU0Mg==)
-
-[:camera_flash:【2026-12-11T20:38:28】](https://mp.weixin.qq.com/s?__biz=MzIxMTUzNDU0Mg==&mid=2247484409&idx=1&sn=00efda2e5fe850c23d0b35f52735604d&scene=27#wechat_redirect)
-
-老皮看看天下，胡乱唠叨
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_7798763908da" alt="" />
 
 ---
 
@@ -974,6 +987,19 @@ Geek视角观察网络安全，分享硬核见解——“长”观天下事，�
 ---
 
 
+### [新华三主动安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzA5MjkzNDk0MQ==)
+
+[:chart_with_upwards_trend:【0/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA5MjkzNDk0MQ==)
+
+[:camera_flash:【2026-12-12T15:57:22】](https://mp.weixin.qq.com/s?__biz=MzA5MjkzNDk0MQ==&mid=2652968320&idx=1&sn=5e349cee584ed5f1e8e9af1936454ce1&scene=27#wechat_redirect)
+
+新华三网络安全官方账号，在这里，您可以获取最新的产品、解决方案及公司动态等资讯，让您全方位了解新华三网络安全一站式交付和服务能力！
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_3a46fea0e512" alt="" />
+
+---
+
+
 ### [不秃头的安全](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg3NzkwMTYyOQ==)
 
 [:chart_with_upwards_trend:【4/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg3NzkwMTYyOQ==)
@@ -983,6 +1009,32 @@ Geek视角观察网络安全，分享硬核见解——“长”观天下事，�
 不秃头的安全，专注于信息安全攻防技术、SRC赏金与网络安全知识分享。请勿利用本公众号文章内的相关所有技术对未授权目标进行测试，如产生一切不良后果，本公众号不承担责任，均由使用者自行承担。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_5c00b8124aa9" alt="" />
+
+---
+
+
+### [车小胖谈网络](http://wechat.doonsec.com/wechat_echarts/?biz=MzIxNTM3NDE2Nw==)
+
+[:chart_with_upwards_trend:【4/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIxNTM3NDE2Nw==)
+
+[:camera_flash:【2026-12-12T15:52:43】](https://mp.weixin.qq.com/s?__biz=MzIxNTM3NDE2Nw==&mid=2247491234&idx=1&sn=1c631811ed75d7bab4d404e26d1876ea&scene=27#wechat_redirect)
+
+计算机网络学习从入门到精通
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_f9ae15be1c4c" alt="" />
+
+---
+
+
+### [DFIR蘇小沐](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2MTUwNjI4Mw==)
+
+[:chart_with_upwards_trend:【4/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2MTUwNjI4Mw==)
+
+[:camera_flash:【2026-12-12T16:38:41】](https://mp.weixin.qq.com/s?__biz=MzI2MTUwNjI4Mw==&mid=2247490801&idx=1&sn=9d1fe5599454d9d99069d6a98ad77237&scene=27#wechat_redirect)
+
+电子数据取证工具使用手册，数字取证与事件应急响应【蘇小沐】
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_2310222d05a9" alt="" />
 
 ---
 
@@ -1022,6 +1074,58 @@ Geek视角观察网络安全，分享硬核见解——“长”观天下事，�
 聚焦信息安全前沿，解读行业动态与技术实践。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_dc6416176097" alt="" />
+
+---
+
+
+### [网络安全学习室](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzNzk5MjEyNg==)
+
+[:chart_with_upwards_trend:【4/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzNzk5MjEyNg==)
+
+[:camera_flash:【2026-12-12T13:51:23】](https://mp.weixin.qq.com/s?__biz=MzkzNzk5MjEyNg==&mid=2247489819&idx=1&sn=5ef7c03fcbc66cb3c8318ee1806018a9&scene=27#wechat_redirect)
+
+关注即可免费领取学习资源，分享更多黑客和网络攻防技术
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_bd78a02bd9bf" alt="" />
+
+---
+
+
+### [山水SRC](http://wechat.doonsec.com/wechat_echarts/?biz=MzY4MTEwNDczMA==)
+
+[:chart_with_upwards_trend:【4/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzY4MTEwNDczMA==)
+
+[:camera_flash:【2026-12-13T08:18:00】](https://mp.weixin.qq.com/s?__biz=MzY4MTEwNDczMA==&mid=2247484628&idx=1&sn=6b39d0d3c891fb0b7ea8a3be951cb947&scene=27#wechat_redirect)
+
+个人学习src的笔记总结
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_9aa0896af676" alt="" />
+
+---
+
+
+### [数缘信安社区](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2NTUyODMwNA==)
+
+[:chart_with_upwards_trend:【3/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2NTUyODMwNA==)
+
+[:camera_flash:【2026-12-13T07:00:00】](https://mp.weixin.qq.com/s?__biz=MzI2NTUyODMwNA==&mid=2247496857&idx=1&sn=f76ef676d335d26d8ca36628ce68f248&scene=27#wechat_redirect)
+
+分享信息安全领域，特别是侧信道分析方向最新的学术动态及教研设备的介绍。Website: www.mathmagic.cn，Mobile: 15253166443，Email: lizhenghua@mathmagic.cn。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_91e7eb722058" alt="" />
+
+---
+
+
+### [安帝Andisec](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3ODQ4NjA3Mg==)
+
+[:chart_with_upwards_trend:【2/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3ODQ4NjA3Mg==)
+
+[:camera_flash:【2026-12-12T13:05:00】](https://mp.weixin.qq.com/s?__biz=MzU3ODQ4NjA3Mg==&mid=2247568799&idx=1&sn=71d0f78c0162cdf679e1931d9e1f0f7d&scene=27#wechat_redirect)
+
+安帝科技是新兴的工业网络安全能力供应商，基于网络空间行为学及工业网络行为验证，专注于网络化、数字化、智能化背景下的工业网络安全技术、产品、服务的创新实践和探索。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_97b3941f78e4" alt="" />
 
 ---
 
@@ -1078,11 +1182,24 @@ Geek视角观察网络安全，分享硬核见解——“长”观天下事，�
 ---
 
 
+### [取证者联盟](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4MzEwMDAyNw==)
+
+[:chart_with_upwards_trend:【0/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4MzEwMDAyNw==)
+
+[:camera_flash:【2026-12-12T13:50:47】](https://mp.weixin.qq.com/s?__biz=Mzg4MzEwMDAyNw==&mid=2247485691&idx=1&sn=ef61d3834720819a57dc672b998fd13f&scene=27#wechat_redirect)
+
+电子数据取证从业者与爱好者汇聚地，前沿与热门技术传播者
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_b012c8f1c4ea" alt="" />
+
+---
+
+
 ### [信安保密](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5MzUyMzM2NA==)
 
 [:chart_with_upwards_trend:【0/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5MzUyMzM2NA==)
 
-[:camera_flash:【2026-12-07T14:56:36】](https://mp.weixin.qq.com/s?__biz=MjM5MzUyMzM2NA==&mid=2652915305&idx=1&sn=f830084e8b538a688a16df6d1df020b2&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-07T14:56:36】](https://mp.weixin.qq.com/s?__biz=MjM5MzUyMzM2NA==&mid=2652915305&idx=2&sn=dd0bc2667d43898835e27c778e5cd77e&scene=27#wechat_redirect)
 
 协助办理“军工四证”、涉密系统集成、涉密产品等资质，提供各类保密安全咨询服务和保密技术服务，保密产品的研发和销售，军民融合政策宣贯、资源对接工作、军工体系建设咨询，信息安全保密（含商业秘密保护）讲座。
 
@@ -1095,11 +1212,24 @@ Geek视角观察网络安全，分享硬核见解——“长”观天下事，�
 
 [:chart_with_upwards_trend:【0/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2MDk2NDA0OA==)
 
-[:camera_flash:【2026-12-11T08:30:00】](https://mp.weixin.qq.com/s?__biz=MzI2MDk2NDA0OA==&mid=2247540732&idx=1&sn=f1835b60a9789fe73ac4fbde707ad789&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-11T08:30:00】](https://mp.weixin.qq.com/s?__biz=MzI2MDk2NDA0OA==&mid=2247540732&idx=2&sn=23c0f25416fcfad073620b38b616bf93&scene=27#wechat_redirect)
 
 联盟旨在搭建政府、产、学、研、用之间的交流平台，推进我国工业安全产业发展，保障关键基础设施安全稳定运行，支撑中国工业健康可持续发展。此账号用于发布联盟成果、专家视点及工业安全前沿动态等内容。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_50f9de0a1c55" alt="" />
+
+---
+
+
+### [极客安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzU2MjcwOTY1Mg==)
+
+[:chart_with_upwards_trend:【0/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU2MjcwOTY1Mg==)
+
+[:camera_flash:【2026-12-12T20:00:00】](https://mp.weixin.qq.com/s?__biz=MzU2MjcwOTY1Mg==&mid=2247522655&idx=1&sn=2bd64b3081431e13842f74b688a17070&scene=27#wechat_redirect)
+
+国家信息技术安全研究中心密码应用评估室对外宣传、交流的平台，聚焦密评和App个人信息安全，为信息安全工作者提供技术研讨、政策法规分析等干货文章，并提供安全测评和咨询服务。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_82fdeffe62b6" alt="" />
 
 ---
 
@@ -1130,19 +1260,6 @@ Geek视角观察网络安全，分享硬核见解——“长”观天下事，�
 ---
 
 
-### [红队工坊](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk2NDg3NTc1Mg==)
-
-[:chart_with_upwards_trend:【0/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk2NDg3NTc1Mg==)
-
-[:camera_flash:【2026-12-11T04:33:36】](https://mp.weixin.qq.com/s?__biz=Mzk2NDg3NTc1Mg==&mid=2247486122&idx=1&sn=213d0a88ebacc29b3a9eb959e9438c79&scene=27#wechat_redirect)
-
-红蓝攻防对抗、武器免杀、安全自动化、内网渗透、编程开发。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_b8ef8a6e8766" alt="" />
-
----
-
-
 ### [中成信息](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzMjc1MTM0Nw==)
 
 [:chart_with_upwards_trend:【0/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzMjc1MTM0Nw==)
@@ -1152,19 +1269,6 @@ Geek视角观察网络安全，分享硬核见解——“长”观天下事，�
 数字时代网络安全运营服务专家
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_3669a907a2e2" alt="" />
-
----
-
-
-### [车小胖谈网络](http://wechat.doonsec.com/wechat_echarts/?biz=MzIxNTM3NDE2Nw==)
-
-[:chart_with_upwards_trend:【3/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIxNTM3NDE2Nw==)
-
-[:camera_flash:【2026-12-11T15:52:42】](https://mp.weixin.qq.com/s?__biz=MzIxNTM3NDE2Nw==&mid=2247491229&idx=1&sn=de6d13208b7e2b3aa167e4746c68eeac&scene=27#wechat_redirect)
-
-计算机网络学习从入门到精通
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_f9ae15be1c4c" alt="" />
 
 ---
 
@@ -1208,15 +1312,28 @@ Geek视角观察网络安全，分享硬核见解——“长”观天下事，�
 ---
 
 
-### [网络安全学习室](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzNzk5MjEyNg==)
+### [渊亭防务](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg2NTYyODgyNg==)
 
-[:chart_with_upwards_trend:【3/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzNzk5MjEyNg==)
+[:chart_with_upwards_trend:【3/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg2NTYyODgyNg==)
 
-[:camera_flash:【2026-12-11T11:07:36】](https://mp.weixin.qq.com/s?__biz=MzkzNzk5MjEyNg==&mid=2247489814&idx=1&sn=0124fcd6a9212ef60500017fb4da663b&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-12T08:30:00】](https://mp.weixin.qq.com/s?__biz=Mzg2NTYyODgyNg==&mid=2247516319&idx=1&sn=be169a2d08f45011a0d9606e6481f3c5&scene=27#wechat_redirect)
 
-关注即可免费领取学习资源，分享更多黑客和网络攻防技术
+渊亭防务是渊亭科技旗下防务智能品牌，致力于成为中国智能防务先行者和领导者，专注一站式AI+国防解决方案，产品自主研发、安全可控，架构搭建完善，基于自主研发的多智能体强化学习、认知推理、数字孪生等前沿技术，为我国国防行业提供全生命周期支持。
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_bd78a02bd9bf" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_a33a97623922" alt="" />
+
+---
+
+
+### [OxoSecurity](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxNzU2NDgxNQ==)
+
+[:chart_with_upwards_trend:【3/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxNzU2NDgxNQ==)
+
+[:camera_flash:【2026-12-12T14:33:17】](https://mp.weixin.qq.com/s?__biz=MzkxNzU2NDgxNQ==&mid=2247489512&idx=1&sn=fca2ad6f7ded0fc2def7912096c60f39&scene=27#wechat_redirect)
+
+一点也不安全...
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_50b9654575ad" alt="" />
 
 ---
 
@@ -1230,19 +1347,6 @@ Geek视角观察网络安全，分享硬核见解——“长”观天下事，�
 分享书籍、心得的地方
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_fccb79e2da58" alt="" />
-
----
-
-
-### [山水SRC](http://wechat.doonsec.com/wechat_echarts/?biz=MzY4MTEwNDczMA==)
-
-[:chart_with_upwards_trend:【3/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzY4MTEwNDczMA==)
-
-[:camera_flash:【2026-12-09T08:56:00】](https://mp.weixin.qq.com/s?__biz=MzY4MTEwNDczMA==&mid=2247484626&idx=1&sn=e1b297f4855e2946444a3ce2b7c16182&scene=27#wechat_redirect)
-
-个人学习src的笔记总结
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_9aa0896af676" alt="" />
 
 ---
 
@@ -1269,32 +1373,6 @@ Geek视角观察网络安全，分享硬核见解——“长”观天下事，�
 攻防之中成长，探寻信安之路，心存一点笔墨纸香，愿能与君相伴。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_75c8e97e32b7" alt="" />
-
----
-
-
-### [安帝Andisec](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3ODQ4NjA3Mg==)
-
-[:chart_with_upwards_trend:【2/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3ODQ4NjA3Mg==)
-
-[:camera_flash:【2026-12-11T11:30:00】](https://mp.weixin.qq.com/s?__biz=MzU3ODQ4NjA3Mg==&mid=2247568790&idx=1&sn=889b7bcc8427fec7004303187dd178e6&scene=27#wechat_redirect)
-
-安帝科技是新兴的工业网络安全能力供应商，基于网络空间行为学及工业网络行为验证，专注于网络化、数字化、智能化背景下的工业网络安全技术、产品、服务的创新实践和探索。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_97b3941f78e4" alt="" />
-
----
-
-
-### [数缘信安社区](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2NTUyODMwNA==)
-
-[:chart_with_upwards_trend:【2/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2NTUyODMwNA==)
-
-[:camera_flash:【2026-12-12T07:00:00】](https://mp.weixin.qq.com/s?__biz=MzI2NTUyODMwNA==&mid=2247496832&idx=1&sn=9ab260f3708ac0d130491b155e5fa6b7&scene=27#wechat_redirect)
-
-分享信息安全领域，特别是侧信道分析方向最新的学术动态及教研设备的介绍。Website: www.mathmagic.cn，Mobile: 15253166443，Email: lizhenghua@mathmagic.cn。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_91e7eb722058" alt="" />
 
 ---
 
@@ -1351,15 +1429,15 @@ Geek视角观察网络安全，分享硬核见解——“长”观天下事，�
 ---
 
 
-### [取证者联盟](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4MzEwMDAyNw==)
+### [瑞星](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5OTMyNjE0MA==)
 
-[:chart_with_upwards_trend:【0/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4MzEwMDAyNw==)
+[:chart_with_upwards_trend:【0/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5OTMyNjE0MA==)
 
-[:camera_flash:【2026-12-11T12:00:00】](https://mp.weixin.qq.com/s?__biz=Mzg4MzEwMDAyNw==&mid=2247485689&idx=2&sn=7635d7b94ae19a83ebc3e813cb26e3a2&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-12T21:40:00】](https://mp.weixin.qq.com/s?__biz=MjM5OTMyNjE0MA==&mid=2649251937&idx=1&sn=cf91f895b7051824924ab3a5f75ebcc1&scene=27#wechat_redirect)
 
-电子数据取证从业者与爱好者汇聚地，前沿与热门技术传播者
+瑞星专注于信息安全领域，帮您快速解决各类安全问题；这里可以帮您了解瑞星、了解产品、了解技术；还有好玩的活动……
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_b012c8f1c4ea" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_1236285ed646" alt="" />
 
 ---
 
@@ -1373,19 +1451,6 @@ Geek视角观察网络安全，分享硬核见解——“长”观天下事，�
 江苏晟晖信息科技有限公司订阅号
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_56adf1dbf4dc" alt="" />
-
----
-
-
-### [新华三主动安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzA5MjkzNDk0MQ==)
-
-[:chart_with_upwards_trend:【0/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA5MjkzNDk0MQ==)
-
-[:camera_flash:【2026-12-11T15:08:36】](https://mp.weixin.qq.com/s?__biz=MzA5MjkzNDk0MQ==&mid=2652968315&idx=2&sn=b4d0930c746fefe791652b292de6e1f9&scene=27#wechat_redirect)
-
-新华三网络安全官方账号，在这里，您可以获取最新的产品、解决方案及公司动态等资讯，让您全方位了解新华三网络安全一站式交付和服务能力！
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_3a46fea0e512" alt="" />
 
 ---
 
@@ -1490,19 +1555,6 @@ Personal Work Collection。###公众号已接入AI大模型，直接发消息即
 红蓝对抗，Web渗透测试，红队攻击，蓝队防守，内网渗透，漏洞分析，漏洞原理，开源 工具，社工钓鱼，网络安全。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_3a1bfb94fb01" alt="" />
-
----
-
-
-### [DFIR蘇小沐](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2MTUwNjI4Mw==)
-
-[:chart_with_upwards_trend:【2/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2MTUwNjI4Mw==)
-
-[:camera_flash:【2026-12-11T07:30:00】](https://mp.weixin.qq.com/s?__biz=MzI2MTUwNjI4Mw==&mid=2247490761&idx=1&sn=2ddec6dda6c4f78485cebdf381dad02a&scene=27#wechat_redirect)
-
-电子数据取证工具使用手册，数字取证与事件应急响应【蘇小沐】
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_2310222d05a9" alt="" />
 
 ---
 
@@ -1624,15 +1676,15 @@ BlockSec聚焦智能合约全生命周期安全，提供安全区块链基础设
 ---
 
 
-### [渊亭防务](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg2NTYyODgyNg==)
+### [Syst1mSec](http://wechat.doonsec.com/wechat_echarts/?biz=MzkyNzg4NTU0NQ==)
 
-[:chart_with_upwards_trend:【2/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg2NTYyODgyNg==)
+[:chart_with_upwards_trend:【2/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkyNzg4NTU0NQ==)
 
-[:camera_flash:【2026-12-07T14:52:49】](https://mp.weixin.qq.com/s?__biz=Mzg2NTYyODgyNg==&mid=2247516288&idx=1&sn=6fbd93efe6860af87c320a95abb0c8b0&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-12T12:30:18】](https://mp.weixin.qq.com/s?__biz=MzkyNzg4NTU0NQ==&mid=2247489171&idx=1&sn=1146029ee0901d7fea549ba715cc2f9e&scene=27#wechat_redirect)
 
-渊亭防务是渊亭科技旗下防务智能品牌，致力于成为中国智能防务先行者和领导者，专注一站式AI+国防解决方案，产品自主研发、安全可控，架构搭建完善，基于自主研发的多智能体强化学习、认知推理、数字孪生等前沿技术，为我国国防行业提供全生命周期支持。
+分享个人工作经验，攻防姿势，欢迎各位师傅一起交流
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_a33a97623922" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_d9c35586e31c" alt="" />
 
 ---
 
@@ -1641,7 +1693,7 @@ BlockSec聚焦智能合约全生命周期安全，提供安全区块链基础设
 
 [:chart_with_upwards_trend:【2/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5ODY2MDAzMQ==)
 
-[:camera_flash:【2026-12-05T20:22:40】](https://mp.weixin.qq.com/s?__biz=MjM5ODY2MDAzMQ==&mid=2247485394&idx=1&sn=5d3da997cd1447fe52840a2d03d71791&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-05T20:22:40】](https://mp.weixin.qq.com/s?__biz=MjM5ODY2MDAzMQ==&mid=2247485394&idx=2&sn=864181970eccd19d482a1c4b733fb484&scene=27#wechat_redirect)
 
 分享一些网络安全知识，写写自己的感受经历。为了取代博客吧~
 
@@ -1663,6 +1715,19 @@ BlockSec聚焦智能合约全生命周期安全，提供安全区块链基础设
 ---
 
 
+### [小八的红队梦](http://wechat.doonsec.com/wechat_echarts/?biz=MzE5MTExOTA3NA==)
+
+[:chart_with_upwards_trend:【2/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzE5MTExOTA3NA==)
+
+[:camera_flash:【2026-12-12T11:23:43】](https://mp.weixin.qq.com/s?__biz=MzE5MTExOTA3NA==&mid=2247484173&idx=1&sn=7d14011b2d5436fb553d6eac96c728c9&scene=27#wechat_redirect)
+
+等咱有了钱，豆浆买两碗，喝一碗倒一碗。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_ba7ba42120f4" alt="" />
+
+---
+
+
 ### [ICT技术营地](http://wechat.doonsec.com/wechat_echarts/?biz=MzkyMTYxMTYyNQ==)
 
 [:chart_with_upwards_trend:【2/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkyMTYxMTYyNQ==)
@@ -1672,6 +1737,19 @@ BlockSec聚焦智能合约全生命周期安全，提供安全区块链基础设
 网络数通技术分享干货，帮助您更快的学习网络知识，解决网络问题；后续会继续分享网络安全，云计算，大数据，存储等不同领域IT技术。助您在网络技术学习道路上一帆风顺！
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_b3590de1f05f" alt="" />
+
+---
+
+
+### [老李的信息化自留地](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg3MTU2NzQxNQ==)
+
+[:chart_with_upwards_trend:【2/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg3MTU2NzQxNQ==)
+
+[:camera_flash:【2026-12-12T21:50:00】](https://mp.weixin.qq.com/s?__biz=Mzg3MTU2NzQxNQ==&mid=2247484749&idx=1&sn=0d5710870f2b0ca9d084dace1f1c000d&scene=27#wechat_redirect)
+
+用最简单、最易懂的话语，描述我的专业
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_7e117c83519e" alt="" />
 
 ---
 
@@ -1728,19 +1806,6 @@ HnuSec - 海南大学网安实验室 是隶属于海南大学网络空间安全�
 ---
 
 
-### [OxoSecurity](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxNzU2NDgxNQ==)
-
-[:chart_with_upwards_trend:【2/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxNzU2NDgxNQ==)
-
-[:camera_flash:【2026-12-07T18:37:16】](https://mp.weixin.qq.com/s?__biz=MzkxNzU2NDgxNQ==&mid=2247489484&idx=1&sn=0fc21499362bc8735a00995f6216aeb5&scene=27#wechat_redirect)
-
-一点也不安全...
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_50b9654575ad" alt="" />
-
----
-
-
 ### [MS02423](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg3MjgxMzkzMg==)
 
 [:chart_with_upwards_trend:【2/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg3MjgxMzkzMg==)
@@ -1767,6 +1832,19 @@ HnuSec - 海南大学网安实验室 是隶属于海南大学网络空间安全�
 ---
 
 
+### [APT-101](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk2NDQyNzY1MQ==)
+
+[:chart_with_upwards_trend:【2/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk2NDQyNzY1MQ==)
+
+[:camera_flash:【2026-12-12T12:31:27】](https://mp.weixin.qq.com/s?__biz=Mzk2NDQyNzY1MQ==&mid=2247485709&idx=1&sn=6eeea22d25a85587e6423e63af4e9d60&scene=27#wechat_redirect)
+
+本公众号聚焦网络安全与AI结合，提供前沿技术解读、实用防护指南、行业动态追踪及案例分析。关注我们，掌握AI驱动的威胁检测、漏洞挖掘与自动化防御技术，获取最新安全趋势与工具推荐，守护个人与企业的数字安全。用智能科技，筑牢网络防线！
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_4b327d46607b" alt="" />
+
+---
+
+
 ### [挽风安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzMzY4NTI0OA==)
 
 [:chart_with_upwards_trend:【2/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzMzY4NTI0OA==)
@@ -1776,6 +1854,19 @@ HnuSec - 海南大学网安实验室 是隶属于海南大学网络空间安全�
 专注网络安全技术分享：\n🔍 渗透测试报告 &amp; 完整复现过程\n💡 攻防技术实战 &amp; 挖洞思路\n📝 代码免杀实践 &amp; 成长笔记\n社🐣一枚，道阻且长，行则将至。\nVX：BaboLuo678 | 欢迎师傅们添加交流
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_a0d650f146d0" alt="" />
+
+---
+
+
+### [青龙Binary](http://wechat.doonsec.com/wechat_echarts/?biz=MzY4MjI3OTg2NA==)
+
+[:chart_with_upwards_trend:【2/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzY4MjI3OTg2NA==)
+
+[:camera_flash:【2026-12-12T21:36:54】](https://mp.weixin.qq.com/s?__biz=MzY4MjI3OTg2NA==&mid=2247484146&idx=1&sn=baff18d485b3fcfc87aa8fea7ca926d6&scene=27#wechat_redirect)
+
+这里是专注于网络空间安全的二进制技术阵地。\n我们深入挖掘二进制世界的奥秘，专注于 PWN、RE\n每周分享：\nCTF 二进制赛题高阶 Writeup\n工具源码解读与自研脚本\n欢迎所有对底层安全感兴趣的安全从业者一起探索二进制最深处的秘密
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_fed1aac8d7c0" alt="" />
 
 ---
 
@@ -1845,6 +1936,19 @@ HnuSec - 海南大学网安实验室 是隶属于海南大学网络空间安全�
 ---
 
 
+### [网络安全直通车](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzMjcxOTk4Mg==)
+
+[:chart_with_upwards_trend:【1/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzMjcxOTk4Mg==)
+
+[:camera_flash:【2026-12-12T20:22:03】](https://mp.weixin.qq.com/s?__biz=MzkzMjcxOTk4Mg==&mid=2247491082&idx=1&sn=e1c0598f0c5c8bde3d672c72ade39cca&scene=27#wechat_redirect)
+
+团结协作共同捍卫网络安全
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_88d4d4da0983" alt="" />
+
+---
+
+
 ### [金天的网络安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxMTczODAzNg==)
 
 [:chart_with_upwards_trend:【1/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxMTczODAzNg==)
@@ -1897,6 +2001,19 @@ HnuSec - 海南大学网安实验室 是隶属于海南大学网络空间安全�
 ---
 
 
+### [360威胁情报中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzUyMjk4NzExMA==)
+
+[:chart_with_upwards_trend:【0/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzUyMjk4NzExMA==)
+
+[:camera_flash:【2026-12-12T10:00:00】](https://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247509155&idx=1&sn=e4420974ce6114680f650aaeb9c32a72&scene=27#wechat_redirect)
+
+360威胁情报中心是全球领先的威胁情报共享、分析和预警平台，依托360安全大脑百亿级样本，万亿级防护日志等海量安全数据，整合360漏洞挖掘、恶意代码分析、威胁情报追踪等团队的安全能力，产出高质量的安全威胁情报，驱动安全的防御、检测和响应。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_9c7238b4b65b" alt="" />
+
+---
+
+
 ### [安全张之家](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3OTQ4OTY5OA==)
 
 [:chart_with_upwards_trend:【0/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3OTQ4OTY5OA==)
@@ -1923,6 +2040,19 @@ HnuSec - 海南大学网安实验室 是隶属于海南大学网络空间安全�
 ---
 
 
+### [袁哥大话安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzNDU0NTc5MA==)
+
+[:chart_with_upwards_trend:【0/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzNDU0NTc5MA==)
+
+[:camera_flash:【2026-12-12T17:17:59】](https://mp.weixin.qq.com/s?__biz=MzkzNDU0NTc5MA==&mid=2247483992&idx=1&sn=021affe244c9a5e1ed85a07075d4f041&scene=27#wechat_redirect)
+
+关注安全运营,渗透测试,应急响应,安全评估,安全工具,管理安全等内容分享
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_0a6174c6a1ee" alt="" />
+
+---
+
+
 ### [骇极安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzIwNTU1NjYwNA==)
 
 [:chart_with_upwards_trend:【0/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIwNTU1NjYwNA==)
@@ -1932,19 +2062,6 @@ HnuSec - 海南大学网安实验室 是隶属于海南大学网络空间安全�
 骇极安全（CAGETEST）专注为企业提供全方位的网络安全服务
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_2623919a5769" alt="" />
-
----
-
-
-### [极客安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzU2MjcwOTY1Mg==)
-
-[:chart_with_upwards_trend:【0/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU2MjcwOTY1Mg==)
-
-[:camera_flash:【2026-12-04T18:30:00】](https://mp.weixin.qq.com/s?__biz=MzU2MjcwOTY1Mg==&mid=2247522646&idx=1&sn=fe146f8b43445d232973e0a904263888&scene=27#wechat_redirect)
-
-国家信息技术安全研究中心密码应用评估室对外宣传、交流的平台，聚焦密评和App个人信息安全，为信息安全工作者提供技术研讨、政策法规分析等干货文章，并提供安全测评和咨询服务。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_82fdeffe62b6" alt="" />
 
 ---
 
@@ -2023,19 +2140,6 @@ HnuSec - 海南大学网安实验室 是隶属于海南大学网络空间安全�
 国家规定的法律法规，威胁情报等一些资料
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_3c54bb2edecf" alt="" />
-
----
-
-
-### [瑞星](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5OTMyNjE0MA==)
-
-[:chart_with_upwards_trend:【0/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5OTMyNjE0MA==)
-
-[:camera_flash:【2026-12-11T21:00:00】](https://mp.weixin.qq.com/s?__biz=MjM5OTMyNjE0MA==&mid=2649251936&idx=1&sn=c5064790784a775c8f9f76b3c91b1134&scene=27#wechat_redirect)
-
-瑞星专注于信息安全领域，帮您快速解决各类安全问题；这里可以帮您了解瑞星、了解产品、了解技术；还有好玩的活动……
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_1236285ed646" alt="" />
 
 ---
 
@@ -2261,6 +2365,19 @@ HnuSec - 海南大学网安实验室 是隶属于海南大学网络空间安全�
 ---
 
 
+### [攻有道](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg5ODYwODY3OA==)
+
+[:chart_with_upwards_trend:【1/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg5ODYwODY3OA==)
+
+[:camera_flash:【2026-12-12T18:47:17】](https://mp.weixin.qq.com/s?__biz=Mzg5ODYwODY3OA==&mid=2247484816&idx=1&sn=457e1b26d77eeafae75e75d60faa4416&scene=27#wechat_redirect)
+
+闻道有先后，术业有专攻
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_ecbe1afbf502" alt="" />
+
+---
+
+
 ### [小东安全日记](http://wechat.doonsec.com/wechat_echarts/?biz=MzIwNDI2NjAxOQ==)
 
 [:chart_with_upwards_trend:【1/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIwNDI2NjAxOQ==)
@@ -2443,28 +2560,15 @@ web安全攻防、android安全、病毒分析、干货分享
 ---
 
 
-### [Syst1mSec](http://wechat.doonsec.com/wechat_echarts/?biz=MzkyNzg4NTU0NQ==)
+### [红蓝对抗技战术](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzODc4NjE1OQ==)
 
-[:chart_with_upwards_trend:【1/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkyNzg4NTU0NQ==)
+[:chart_with_upwards_trend:【1/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzODc4NjE1OQ==)
 
-[:camera_flash:【2026-12-07T09:00:00】](https://mp.weixin.qq.com/s?__biz=MzkyNzg4NTU0NQ==&mid=2247489168&idx=1&sn=a25339223a3a30722d1487809b5fc045&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-12T20:35:19】](https://mp.weixin.qq.com/s?__biz=MzkzODc4NjE1OQ==&mid=2247484475&idx=1&sn=adca1a93ec7bf70e30edb15258b1fe3b&scene=27#wechat_redirect)
 
-分享个人工作经验，攻防姿势，欢迎各位师傅一起交流
+攻防技术记录
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_d9c35586e31c" alt="" />
-
----
-
-
-### [网络安全直通车](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzMjcxOTk4Mg==)
-
-[:chart_with_upwards_trend:【1/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzMjcxOTk4Mg==)
-
-[:camera_flash:【2026-12-08T19:15:43】](https://mp.weixin.qq.com/s?__biz=MzkzMjcxOTk4Mg==&mid=2247491076&idx=1&sn=051e2d1b7891bd35db14375279a76959&scene=27#wechat_redirect)
-
-团结协作共同捍卫网络安全
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_88d4d4da0983" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_cc003d3b3df5" alt="" />
 
 ---
 
@@ -2478,6 +2582,19 @@ web安全攻防、android安全、病毒分析、干货分享
 安服仔客服中心~
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_5129be836980" alt="" />
+
+---
+
+
+### [不止Security](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3OTYxNDY1NA==)
+
+[:chart_with_upwards_trend:【1/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3OTYxNDY1NA==)
+
+[:camera_flash:【2026-12-12T10:40:04】](https://mp.weixin.qq.com/s?__biz=MzU3OTYxNDY1NA==&mid=2247486487&idx=1&sn=f14a9c6a49592b8cddba47398c5e8b9e&scene=27#wechat_redirect)
+
+提供网络安全工具与网络安全资料；分享WEB安全 | APP安全 | 应急响应 | 摸鱼技巧；知识面决定攻击面
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_98c8b147f9af" alt="" />
 
 ---
 
@@ -2608,32 +2725,6 @@ Z1sec, zero one sec，欢迎各位大佬关注，日常追踪最新网络安全�
 发布网络安全技术教程、工具分享和实例教学
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_1c3f408541fe" alt="" />
-
----
-
-
-### [小八的红队梦](http://wechat.doonsec.com/wechat_echarts/?biz=MzE5MTExOTA3NA==)
-
-[:chart_with_upwards_trend:【1/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzE5MTExOTA3NA==)
-
-[:camera_flash:【2026-12-04T14:43:07】](https://mp.weixin.qq.com/s?__biz=MzE5MTExOTA3NA==&mid=2247484164&idx=1&sn=af05fecdd02525e1fabfd3af33594844&scene=27#wechat_redirect)
-
-等咱有了钱，豆浆买两碗，喝一碗倒一碗。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_ba7ba42120f4" alt="" />
-
----
-
-
-### [老李的信息化自留地](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg3MTU2NzQxNQ==)
-
-[:chart_with_upwards_trend:【1/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg3MTU2NzQxNQ==)
-
-[:camera_flash:【2026-12-07T20:20:00】](https://mp.weixin.qq.com/s?__biz=Mzg3MTU2NzQxNQ==&mid=2247484716&idx=1&sn=b185ec5e53cb613b45cdb366c5cb5931&scene=27#wechat_redirect)
-
-用最简单、最易懂的话语，描述我的专业
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_7e117c83519e" alt="" />
 
 ---
 
@@ -2781,6 +2872,19 @@ Z1sec, zero one sec，欢迎各位大佬关注，日常追踪最新网络安全�
 ---
 
 
+### [H1sec](http://wechat.doonsec.com/wechat_echarts/?biz=MzE5ODg0MTgzMA==)
+
+[:chart_with_upwards_trend:【1/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzE5ODg0MTgzMA==)
+
+[:camera_flash:【2026-12-12T22:57:16】](https://mp.weixin.qq.com/s?__biz=MzE5ODg0MTgzMA==&mid=2247484221&idx=1&sn=e277e5d00b3c057053fdb62cfb54d72c&scene=27#wechat_redirect)
+
+ctf菜狗
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_1536581657cd" alt="" />
+
+---
+
+
 ### [思而听网络科技有限公司](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5MDY3MDg2OQ==)
 
 [:chart_with_upwards_trend:【1/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5MDY3MDg2OQ==)
@@ -2816,19 +2920,6 @@ Z1sec, zero one sec，欢迎各位大佬关注，日常追踪最新网络安全�
 雪面科技 蓄势待发
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_45a8b8f19851" alt="" />
-
----
-
-
-### [APT-101](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk2NDQyNzY1MQ==)
-
-[:chart_with_upwards_trend:【1/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk2NDQyNzY1MQ==)
-
-[:camera_flash:【2026-12-04T21:48:46】](https://mp.weixin.qq.com/s?__biz=Mzk2NDQyNzY1MQ==&mid=2247485692&idx=1&sn=0645c93075a90542373c757054705444&scene=27#wechat_redirect)
-
-本公众号聚焦网络安全与AI结合，提供前沿技术解读、实用防护指南、行业动态追踪及案例分析。关注我们，掌握AI驱动的威胁检测、漏洞挖掘与自动化防御技术，获取最新安全趋势与工具推荐，守护个人与企业的数字安全。用智能科技，筑牢网络防线！
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_4b327d46607b" alt="" />
 
 ---
 
@@ -2911,6 +3002,19 @@ LingJing是一款桌面级本地网络靶场，支持在线拉取镜像、一键
 ---
 
 
+### [Hx0极客圈](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxMDc1ODMxMA==)
+
+[:chart_with_upwards_trend:【1/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxMDc1ODMxMA==)
+
+[:camera_flash:【2026-12-12T20:21:16】](https://mp.weixin.qq.com/s?__biz=MzAxMDc1ODMxMA==&mid=2652041991&idx=1&sn=ba1cd64c6e053eb2daea9e26db04dd1e&scene=27#wechat_redirect)
+
+我们致力于将 AI 赋能于安全，用极客精神重塑工具。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_87108632a600" alt="" />
+
+---
+
+
 ### [网安淬锋研习社](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxMDM4ODQ5Nw==)
 
 [:chart_with_upwards_trend:【1/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxMDM4ODQ5Nw==)
@@ -2933,19 +3037,6 @@ LingJing是一款桌面级本地网络靶场，支持在线拉取镜像、一键
 
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_36f9530c3ff4" alt="" />
-
----
-
-
-### [青龙Binary](http://wechat.doonsec.com/wechat_echarts/?biz=MzY4MjI3OTg2NA==)
-
-[:chart_with_upwards_trend:【1/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzY4MjI3OTg2NA==)
-
-[:camera_flash:【2026-12-07T21:44:29】](https://mp.weixin.qq.com/s?__biz=MzY4MjI3OTg2NA==&mid=2247484115&idx=1&sn=2e357d03f1aad8bfc5df4b2aa00650fb&scene=27#wechat_redirect)
-
-这里是专注于网络空间安全的二进制技术阵地。\n我们深入挖掘二进制世界的奥秘，专注于 PWN、RE\n每周分享：\nCTF 二进制赛题高阶 Writeup\n工具源码解读与自研脚本\n欢迎所有对底层安全感兴趣的安全从业者一起探索二进制最深处的秘密
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_fed1aac8d7c0" alt="" />
 
 ---
 
@@ -3037,19 +3128,6 @@ LingJing是一款桌面级本地网络靶场，支持在线拉取镜像、一键
 HACK学习，专注于网络安全攻防与黑客精神，分享技术干货，代码审计，安全工具开发，实战渗透，漏洞挖掘，网络安全资源分享，为广大网络安全爱好者和从业人员提供一个交流学习分享的平台
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_67c88f900352" alt="" />
-
----
-
-
-### [360威胁情报中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzUyMjk4NzExMA==)
-
-[:chart_with_upwards_trend:【0/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzUyMjk4NzExMA==)
-
-[:camera_flash:【2026-12-11T17:30:00】](https://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247509147&idx=1&sn=71e3006b35826032e1fc2a40d737593a&scene=27#wechat_redirect)
-
-360威胁情报中心是全球领先的威胁情报共享、分析和预警平台，依托360安全大脑百亿级样本，万亿级防护日志等海量安全数据，整合360漏洞挖掘、恶意代码分析、威胁情报追踪等团队的安全能力，产出高质量的安全威胁情报，驱动安全的防御、检测和响应。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_9c7238b4b65b" alt="" />
 
 ---
 
@@ -3401,6 +3479,19 @@ VenusEye威胁情报中心是由启明星辰倾力打造的集威胁情报收集
 
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_0b5f87435a83" alt="" />
+
+---
+
+
+### [沥泉科技](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg5ODg3MTQxNA==)
+
+[:chart_with_upwards_trend:【0/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg5ODg3MTQxNA==)
+
+[:camera_flash:【2026-12-12T23:36:24】](https://mp.weixin.qq.com/s?__biz=Mzg5ODg3MTQxNA==&mid=2247496294&idx=1&sn=7de7fc0df784e653f44ddc4d5c627b5d&scene=27#wechat_redirect)
+
+沥泉科技将“技术创新”视为公司核心竞争力与长期发展理念，坚持自主研发，注重实际安全价值和安全效果，致力于成为一家硬核攻防与产品力驱动的创新型网络安全公司。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_7f5dabbc09a8" alt="" />
 
 ---
 
@@ -11452,19 +11543,6 @@ Fooyii. 10年的安全从业者 在这里我会跟大家分享一些安全经技
 ---
 
 
-### [攻有道](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg5ODYwODY3OA==)
-
-[:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg5ODYwODY3OA==)
-
-[:camera_flash:【未知】](http://wechat.doonsec.com&scene=27#wechat_redirect)
-
-闻道有先后，术业有专攻
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_ecbe1afbf502" alt="" />
-
----
-
-
 ### [网安一零一](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwOTA0ODc5OA==)
 
 [:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwOTA0ODc5OA==)
@@ -11656,19 +11734,6 @@ Web安全、红蓝攻防对抗
 一步一步成为网络安全的糕手
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_09fc05c6687c" alt="" />
-
----
-
-
-### [袁哥大话安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzNDU0NTc5MA==)
-
-[:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzNDU0NTc5MA==)
-
-[:camera_flash:【未知】](http://wechat.doonsec.com&scene=27#wechat_redirect)
-
-关注安全运营,渗透测试,应急响应,安全评估,安全工具,管理安全等内容分享
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_0a6174c6a1ee" alt="" />
 
 ---
 
@@ -14819,19 +14884,6 @@ sec0nd安全公众号，专注信息安全，分享防护知识，共筑网络�
 ---
 
 
-### [红蓝对抗技战术](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzODc4NjE1OQ==)
-
-[:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzODc4NjE1OQ==)
-
-[:camera_flash:【未知】](http://wechat.doonsec.com&scene=27#wechat_redirect)
-
-攻防技术记录
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_cc003d3b3df5" alt="" />
-
----
-
-
 ### [赛博乞丐聊安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzkyNzU5OTc1NA==)
 
 [:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkyNzU5OTc1NA==)
@@ -14984,19 +15036,6 @@ sec0nd安全公众号，专注信息安全，分享防护知识，共筑网络�
 技术分享，欢迎交流。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_155b4a9418f5" alt="" />
-
----
-
-
-### [不止Security](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3OTYxNDY1NA==)
-
-[:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU3OTYxNDY1NA==)
-
-[:camera_flash:【未知】](http://wechat.doonsec.com&scene=27#wechat_redirect)
-
-提供网络安全工具与网络安全资料；分享WEB安全 | APP安全 | 应急响应 | 摸鱼技巧；知识面决定攻击面
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_98c8b147f9af" alt="" />
 
 ---
 
@@ -18303,19 +18342,6 @@ Information Security News &amp; Technology &amp; Knowledge
 ---
 
 
-### [沥泉科技](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg5ODg3MTQxNA==)
-
-[:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg5ODg3MTQxNA==)
-
-[:camera_flash:【未知】](http://wechat.doonsec.com&scene=27#wechat_redirect)
-
-沥泉科技将“技术创新”视为公司核心竞争力与长期发展理念，坚持自主研发，注重实际安全价值和安全效果，致力于成为一家硬核攻防与产品力驱动的创新型网络安全公司。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_7f5dabbc09a8" alt="" />
-
----
-
-
 ### [黎理张](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk4ODEwNjkxNg==)
 
 [:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk4ODEwNjkxNg==)
@@ -20903,19 +20929,6 @@ CyberKraken，赛博海妖
 ---
 
 
-### [H1sec](http://wechat.doonsec.com/wechat_echarts/?biz=MzE5ODg0MTgzMA==)
-
-[:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzE5ODg0MTgzMA==)
-
-[:camera_flash:【未知】](http://wechat.doonsec.com&scene=27#wechat_redirect)
-
-ctf菜狗
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_1536581657cd" alt="" />
-
----
-
-
 ### [青青喵吟悠悠网事](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxMjQzMTQxNw==)
 
 [:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxMjQzMTQxNw==)
@@ -22229,19 +22242,6 @@ A crypto PhD building the future of trust.
 ---
 
 
-### [Hx0极客圈](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxMDc1ODMxMA==)
-
-[:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxMDc1ODMxMA==)
-
-[:camera_flash:【未知】](http://wechat.doonsec.com&scene=27#wechat_redirect)
-
-我们致力于将 AI 赋能于安全，用极客精神重塑工具。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_87108632a600" alt="" />
-
----
-
-
 ### [ap0s](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4NzE2MjM0OA==)
 
 [:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4NzE2MjM0OA==)
@@ -23213,6 +23213,32 @@ Jason一无是处，是个菜狗
 让晓哥为您分享新鲜、有趣、启迪思想、传播新科技的资讯！
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_38ea668b3eee" alt="" />
+
+---
+
+
+### [凌度安全](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0NzQzMjg1Nw==)
+
+[:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0NzQzMjg1Nw==)
+
+[:camera_flash:【未知】](http://wechat.doonsec.com&scene=27#wechat_redirect)
+
+网络安全路上的垫脚石
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_535ac10a3977" alt="" />
+
+---
+
+
+### [氦启AI](http://wechat.doonsec.com/wechat_echarts/?biz=MzcwMzQxNDIzMQ==)
+
+[:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzcwMzQxNDIzMQ==)
+
+[:camera_flash:【未知】](http://wechat.doonsec.com&scene=27#wechat_redirect)
+
+专注大模型实践、AI 工具、代码开发与技术实战。\n拆解 AI 落地案例，分享前沿思路、工程方案与一手实操经验。\nHelium-CTF、Helium-Shell、Helium-Tools官方公众号
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_d1e718062be3" alt="" />
 
 ---
 

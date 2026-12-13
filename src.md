@@ -1,9 +1,9 @@
 
 ### [solar专业应急响应团队](http://wechat.doonsec.com/wechat_echarts/?biz=MzkyOTQ0MjE1NQ==)
 
-[:chart_with_upwards_trend:【7/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkyOTQ0MjE1NQ==)
+[:chart_with_upwards_trend:【8/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkyOTQ0MjE1NQ==)
 
-[:camera_flash:【2026-12-11T12:08:12】](https://mp.weixin.qq.com/s?__biz=MzkyOTQ0MjE1NQ==&mid=2247515729&idx=1&sn=4037a927c36ace34c1b2855fe915ecd5&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-12T12:06:31】](https://mp.weixin.qq.com/s?__biz=MzkyOTQ0MjE1NQ==&mid=2247515803&idx=1&sn=b6014069f088edb91d9191ce62febbe9&scene=27#wechat_redirect)
 
 7×24小时在线服务，国企背景资质保证。专业安全团队，十余年来专注数据恢复，漏洞修补，安全加固。当天完成评估、修复，不成功不收费。同时完成攻击溯源、漏洞排查、漏洞修补，保障您的服务器安全！
 
@@ -16,7 +16,7 @@
 
 [:chart_with_upwards_trend:【0/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0MjE3ODkxNg==)
 
-[:camera_flash:【2026-12-11T18:20:43】](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494512&idx=1&sn=ce92155acdf1ed2882300c582270e288&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-11T18:20:43】](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494512&idx=2&sn=dc7492960f50556b0a01ae778be53080&scene=27#wechat_redirect)
 
 绿盟科技CERT针对高危漏洞与安全事件进行快速响应，提供可落地的解决方案，协助用户提升应对威胁的能力。
 
