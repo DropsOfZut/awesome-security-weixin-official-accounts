@@ -1,9 +1,9 @@
 
 ### [IoVSecurity](http://wechat.doonsec.com/wechat_echarts/?biz=MzU2MDk1Nzg2MQ==)
 
-[:chart_with_upwards_trend:【0/24/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU2MDk1Nzg2MQ==)
+[:chart_with_upwards_trend:【0/31/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU2MDk1Nzg2MQ==)
 
-[:camera_flash:【2026-12-13T08:00:00】](https://mp.weixin.qq.com/s?__biz=MzU2MDk1Nzg2MQ==&mid=2247637048&idx=1&sn=176205addfe30ba5a8d1ee9e7c6ebb06&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-13T08:00:00】](https://mp.weixin.qq.com/s?__biz=MzU2MDk1Nzg2MQ==&mid=2247637048&idx=3&sn=2d488eead92ff8b69dccf99df20378c3&scene=27#wechat_redirect)
 
 为智能网联汽车行业专业人士提供信息和网络安全技术、产品及服务等行业发展最新咨询
 
@@ -14,9 +14,9 @@
 
 ### [IoT物联网技术](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5OTA4MzA0MA==)
 
-[:chart_with_upwards_trend:【7/7/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5OTA4MzA0MA==)
+[:chart_with_upwards_trend:【8/8/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5OTA4MzA0MA==)
 
-[:camera_flash:【2026-12-12T19:21:00】](https://mp.weixin.qq.com/s?__biz=MjM5OTA4MzA0MA==&mid=2454950916&idx=1&sn=6d2ce4228046926443cd83aa5594303a&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-13T20:10:23】](https://mp.weixin.qq.com/s?__biz=MjM5OTA4MzA0MA==&mid=2454950961&idx=1&sn=1ddf470c4e18f3ee2dc62ad2f484467b&scene=27#wechat_redirect)
 
 云计算、物联网、大模型暗中观察小分队
 
@@ -27,9 +27,9 @@
 
 ### [Gh0xE9](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwNTc5MTMyNg==)
 
-[:chart_with_upwards_trend:【0/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwNTc5MTMyNg==)
+[:chart_with_upwards_trend:【0/6/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwNTc5MTMyNg==)
 
-[:camera_flash:【2026-12-11T10:47:36】](https://mp.weixin.qq.com/s?__biz=MzAwNTc5MTMyNg==&mid=2247502029&idx=1&sn=7c33d7bf93c2c6ef16045f2a48bfd19c&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-13T21:06:01】](https://mp.weixin.qq.com/s?__biz=MzAwNTc5MTMyNg==&mid=2247502034&idx=1&sn=cd7604d2bd8c51c778d240a9813cf0f2&scene=27#wechat_redirect)
 
 做勾八安全，卷的要死
 
