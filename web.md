@@ -14,9 +14,9 @@
 
 ### [Khan安全团队](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwMjQ2NTQ4Mg==)
 
-[:chart_with_upwards_trend:【0/38/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwMjQ2NTQ4Mg==)
+[:chart_with_upwards_trend:【0/40/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAwMjQ2NTQ4Mg==)
 
-[:camera_flash:【2026-12-18T11:05:46】](https://mp.weixin.qq.com/s?__biz=MzAwMjQ2NTQ4Mg==&mid=2247511377&idx=2&sn=6d8cc0e1399d433cffe278d485031bad&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-19T12:19:43】](https://mp.weixin.qq.com/s?__biz=MzAwMjQ2NTQ4Mg==&mid=2247511383&idx=2&sn=f11588de3f860202d6ce02b00abbcc1f&scene=27#wechat_redirect)
 
 安全不是一个人，我们来自五湖四海。研究方向Web内网渗透，免杀技术，红蓝攻防对抗，CTF。
 
@@ -27,9 +27,9 @@
 
 ### [谈思实验室](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzOTc2OTAxMg==)
 
-[:chart_with_upwards_trend:【0/32/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzOTc2OTAxMg==)
+[:chart_with_upwards_trend:【0/34/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzOTc2OTAxMg==)
 
-[:camera_flash:【2026-12-18T18:02:05】](https://mp.weixin.qq.com/s?__biz=MzIzOTc2OTAxMg==&mid=2247584153&idx=2&sn=1a36c61e25d28d425217e32f38e7e7e7&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-19T17:49:18】](https://mp.weixin.qq.com/s?__biz=MzIzOTc2OTAxMg==&mid=2247584185&idx=2&sn=c86fcc3371f7bae604341a401949c2c1&scene=27#wechat_redirect)
 
 深入专注智能汽车网络安全与数据安全技术，专属汽车网络安全圈的头部学习交流平台和社区。平台定期会通过线上线下等形式进行一手干货内容输出，并依托丰富产业及专家资源，深化上下游供需对接，逐步壮大我国汽车安全文化及产业生态圈。
 
@@ -53,9 +53,9 @@
 
 ### [内生安全联盟](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4MDU0NTQ4Mw==)
 
-[:chart_with_upwards_trend:【0/27/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4MDU0NTQ4Mw==)
+[:chart_with_upwards_trend:【0/28/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4MDU0NTQ4Mw==)
 
-[:camera_flash:【2026-12-18T11:00:00】](https://mp.weixin.qq.com/s?__biz=Mzg4MDU0NTQ4Mw==&mid=2247541984&idx=1&sn=b652f43b11ef0c65937b58ca03c929db&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-19T11:00:00】](https://mp.weixin.qq.com/s?__biz=Mzg4MDU0NTQ4Mw==&mid=2247541987&idx=1&sn=6e5f8e9baba2095e4234fb9d2067b24a&scene=27#wechat_redirect)
 
 中国网络空间内生安全技术与产业联盟，简称“CCESS联盟”。CCESS联盟是在自愿、平等、互利、合作的基础上，由国内网络空间内生安全领域的相关企事业单位、社团组织、科研院所、高等院校等自愿结成的开放性行业合作组织。
 
@@ -66,9 +66,9 @@
 
 ### [网络空间内生安全大会](http://wechat.doonsec.com/wechat_echarts/?biz=MzkwOTI5NzIzMA==)
 
-[:chart_with_upwards_trend:【6/20/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkwOTI5NzIzMA==)
+[:chart_with_upwards_trend:【7/21/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkwOTI5NzIzMA==)
 
-[:camera_flash:【2026-12-18T16:26:13】](https://mp.weixin.qq.com/s?__biz=MzkwOTI5NzIzMA==&mid=2247484738&idx=2&sn=e1fe4cfb5856eb83c71f04561e5f4e68&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-19T10:00:00】](https://mp.weixin.qq.com/s?__biz=MzkwOTI5NzIzMA==&mid=2247484737&idx=1&sn=4c9b6973004af71633d2c314b88c0e6a&scene=27#wechat_redirect)
 
 网络空间内生安全发展大会是网络安全领域高规格、高标准、高关注的国家级盛会。探索发现依托我国科学家在网络空间内生安全领域取得的重大科技创新成果和应用，提升我国网络空间安全保障水平的思路与路径，为国家网络安全建设集智献策。
 
@@ -79,9 +79,9 @@
 
 ### [高等精灵实验室](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4MjkzMTcxMg==)
 
-[:chart_with_upwards_trend:【15/15/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4MjkzMTcxMg==)
+[:chart_with_upwards_trend:【16/16/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4MjkzMTcxMg==)
 
-[:camera_flash:【2026-12-18T08:14:34】](https://mp.weixin.qq.com/s?__biz=MzA4MjkzMTcxMg==&mid=2449050804&idx=1&sn=2cdddd400611ad0be475ff6525435007&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-19T08:41:06】](https://mp.weixin.qq.com/s?__biz=MzA4MjkzMTcxMg==&mid=2449050825&idx=1&sn=f180e179d3aace59ec9f8121810c482f&scene=27#wechat_redirect)
 
 高等精灵实验室（LHE）
 
@@ -105,13 +105,26 @@
 
 ### [句芒安全实验室](http://wechat.doonsec.com/wechat_echarts/?biz=MzI5ODQyMTM2Ng==)
 
-[:chart_with_upwards_trend:【11/11/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI5ODQyMTM2Ng==)
+[:chart_with_upwards_trend:【12/12/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI5ODQyMTM2Ng==)
 
-[:camera_flash:【2026-12-18T14:58:07】](https://mp.weixin.qq.com/s?__biz=MzI5ODQyMTM2Ng==&mid=2247486937&idx=1&sn=58cc9b00f3fa212fcb9aa363a56fe250&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-19T15:34:50】](https://mp.weixin.qq.com/s?__biz=MzI5ODQyMTM2Ng==&mid=2247486955&idx=1&sn=8a885fbfb16262cb654a095533a0787e&scene=27#wechat_redirect)
 
 书山有路勤为径，学海无涯苦作舟，共勉！
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_63293cff752d" alt="" />
+
+---
+
+
+### [R10Lab](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxMzQzMDY3MQ==)
+
+[:chart_with_upwards_trend:【0/12/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxMzQzMDY3MQ==)
+
+[:camera_flash:【2026-12-19T21:28:06】](https://mp.weixin.qq.com/s?__biz=MzkxMzQzMDY3MQ==&mid=2247484350&idx=1&sn=e29100ec1145878d9b94966ecde9304c&scene=27#wechat_redirect)
+
+R10Laboratory是一个网络安全的实验室，致力于研究、测试和验证网络安全的各种技术和工具、支持多种网络安全领域。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_7d47a0b645c7" alt="" />
 
 ---
 
@@ -125,19 +138,6 @@
 天融信阿尔法实验室将不定期推出技术研究新方向成果，专注安全攻防前沿技术
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_0b0b1747bf15" alt="" />
-
----
-
-
-### [R10Lab](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxMzQzMDY3MQ==)
-
-[:chart_with_upwards_trend:【0/9/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxMzQzMDY3MQ==)
-
-[:camera_flash:【2026-12-18T21:09:41】](https://mp.weixin.qq.com/s?__biz=MzkxMzQzMDY3MQ==&mid=2247484335&idx=2&sn=a616e30eef2b632d4f33dbd345fcdd39&scene=27#wechat_redirect)
-
-R10Laboratory是一个网络安全的实验室，致力于研究、测试和验证网络安全的各种技术和工具、支持多种网络安全领域。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_7d47a0b645c7" alt="" />
 
 ---
 
@@ -289,7 +289,7 @@ R10Laboratory是一个网络安全的实验室，致力于研究、测试和验�
 
 [:chart_with_upwards_trend:【3/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI4MjkxNzY1NQ==)
 
-[:camera_flash:【2026-12-11T10:27:09】](https://mp.weixin.qq.com/s?__biz=MzI4MjkxNzY1NQ==&mid=2247488084&idx=2&sn=52132ac4324d16b76f9793870797633b&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-11T10:27:09】](https://mp.weixin.qq.com/s?__biz=MzI4MjkxNzY1NQ==&mid=2247488084&idx=1&sn=396481bef3f85d06e51412fe832b1715&scene=27#wechat_redirect)
 
 宣传网络安全。分享网络技术。
 
@@ -515,6 +515,19 @@ R10Laboratory是一个网络安全的实验室，致力于研究、测试和验�
 关注区块链、智能合约安全生态，您身边的Web3安全手册
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_88095bbbf625" alt="" />
+
+---
+
+
+### [安全防范与风险评估重点实验室](http://wechat.doonsec.com/wechat_echarts/?biz=MzUyNTI4MzgyOA==)
+
+[:chart_with_upwards_trend:【0/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzUyNTI4MzgyOA==)
+
+[:camera_flash:【2026-12-19T13:36:39】](https://mp.weixin.qq.com/s?__biz=MzUyNTI4MzgyOA==&mid=2247485690&idx=1&sn=6a7ebf7b0fc561ad7155711c6aed65de&scene=27#wechat_redirect)
+
+该公众号主要介绍实验室在安防技术发展与应用、公安大数据分析、社会安全风险评估与预测预警领域的研究工作。欢迎从事相关领域的公安、院校与企业单位关注和订阅！
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_28fb70d6f0e0" alt="" />
 
 ---
 
@@ -1672,19 +1685,6 @@ SK安全实验室专注于web安全、移动安全、代码审计、漏洞分析
 杭州中尔网络科技有限公司旗下安全实验室，专注于网络安全攻防技术的研究和积累。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_47b5586b260a" alt="" />
-
----
-
-
-### [安全防范与风险评估重点实验室](http://wechat.doonsec.com/wechat_echarts/?biz=MzUyNTI4MzgyOA==)
-
-[:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzUyNTI4MzgyOA==)
-
-[:camera_flash:【未知】](http://wechat.doonsec.com&scene=27#wechat_redirect)
-
-该公众号主要介绍实验室在安防技术发展与应用、公安大数据分析、社会安全风险评估与预测预警领域的研究工作。欢迎从事相关领域的公安、院校与企业单位关注和订阅！
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_28fb70d6f0e0" alt="" />
 
 ---
 
