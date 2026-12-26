@@ -1,9 +1,9 @@
 
 ### [IoVSecurity](http://wechat.doonsec.com/wechat_echarts/?biz=MzU2MDk1Nzg2MQ==)
 
-[:chart_with_upwards_trend:【0/66/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU2MDk1Nzg2MQ==)
+[:chart_with_upwards_trend:【0/69/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU2MDk1Nzg2MQ==)
 
-[:camera_flash:【2026-12-24T10:07:48】](https://mp.weixin.qq.com/s?__biz=MzU2MDk1Nzg2MQ==&mid=2247637254&idx=3&sn=b60bab2427dfd00aa48050e4e81ade79&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-25T12:16:01】](https://mp.weixin.qq.com/s?__biz=MzU2MDk1Nzg2MQ==&mid=2247637265&idx=3&sn=99fd4dcd9175af241b26613635be57c3&scene=27#wechat_redirect)
 
 为智能网联汽车行业专业人士提供信息和网络安全技术、产品及服务等行业发展最新咨询
 
@@ -14,9 +14,9 @@
 
 ### [IoT物联网技术](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5OTA4MzA0MA==)
 
-[:chart_with_upwards_trend:【20/20/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5OTA4MzA0MA==)
+[:chart_with_upwards_trend:【21/21/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5OTA4MzA0MA==)
 
-[:camera_flash:【2026-12-24T20:08:00】](https://mp.weixin.qq.com/s?__biz=MjM5OTA4MzA0MA==&mid=2454951394&idx=1&sn=14c32e50d6bda218dd4ca1179ab20355&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-25T19:42:04】](https://mp.weixin.qq.com/s?__biz=MjM5OTA4MzA0MA==&mid=2454951451&idx=1&sn=3e7b95d705772a2562a6f2e36273c2f4&scene=27#wechat_redirect)
 
 云计算、物联网、大模型暗中观察小分队
 
@@ -53,9 +53,9 @@
 
 ### [信睿网络](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4MDA2NjExMA==)
 
-[:chart_with_upwards_trend:【2/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4MDA2NjExMA==)
+[:chart_with_upwards_trend:【3/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzg4MDA2NjExMA==)
 
-[:camera_flash:【2026-12-17T11:30:00】](https://mp.weixin.qq.com/s?__biz=Mzg4MDA2NjExMA==&mid=2247490631&idx=1&sn=a9a4c91a1a75ca96e56f2d8246f220d6&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-25T16:36:00】](https://mp.weixin.qq.com/s?__biz=Mzg4MDA2NjExMA==&mid=2247490642&idx=1&sn=be929dcac4a93d23a05b3aa794573ecf&scene=27#wechat_redirect)
 
 吉林省信睿网络官方公众号
 
