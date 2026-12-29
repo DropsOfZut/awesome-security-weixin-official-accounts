@@ -1,9 +1,9 @@
 
 ### [蓝军开源情报](http://wechat.doonsec.com/wechat_echarts/?biz=MzkyMjY1MTg1MQ==)
 
-[:chart_with_upwards_trend:【164/176/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkyMjY1MTg1MQ==)
+[:chart_with_upwards_trend:【180/193/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkyMjY1MTg1MQ==)
 
-[:camera_flash:【2026-12-25T10:33:58】](https://mp.weixin.qq.com/s?__biz=MzkyMjY1MTg1MQ==&mid=2247517439&idx=8&sn=4979b2440a84aa32c8599d0ec1d80586&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-29T06:15:00】](https://mp.weixin.qq.com/s?__biz=MzkyMjY1MTg1MQ==&mid=2247517563&idx=2&sn=c4665d0d613e1fb48213b3a1c4c75a58&scene=27#wechat_redirect)
 
 蓝军开源情报大百科数据库。
 
@@ -14,9 +14,9 @@
 
 ### [知远战略与防务研究所](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3NDMxOTQwNw==)
 
-[:chart_with_upwards_trend:【76/81/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3NDMxOTQwNw==)
+[:chart_with_upwards_trend:【82/87/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3NDMxOTQwNw==)
 
-[:camera_flash:【2026-12-25T12:06:50】](https://mp.weixin.qq.com/s?__biz=MzA3NDMxOTQwNw==&mid=2650084250&idx=1&sn=56f1805ebc2547667962893a6330b79d&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-28T12:49:28】](https://mp.weixin.qq.com/s?__biz=MzA3NDMxOTQwNw==&mid=2650084259&idx=2&sn=41cfc2c5cea02c0fc65e8cfc7efd78bb&scene=27#wechat_redirect)
 
 独立的战略和防务研究机构，立足于防务动态和学术热点的追踪分析，着眼于长远性、战略性问题的深入研究，并为国家有关机构及决策者提供独立、客观的战略与政策建议。
 
@@ -27,9 +27,9 @@
 
 ### [黑鸟](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxOTM1MDQ1NA==)
 
-[:chart_with_upwards_trend:【24/29/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxOTM1MDQ1NA==)
+[:chart_with_upwards_trend:【28/34/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxOTM1MDQ1NA==)
 
-[:camera_flash:【2026-12-25T11:33:27】](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193170&idx=1&sn=692bb96807fcd0e821ae2a563810d7a9&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-28T23:45:45】](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193237&idx=1&sn=ac10ac37cfed149cda05d9389475932c&scene=27#wechat_redirect)
 
 一介草民，深耕威胁情报领域多年，自封威胁分析师，APT狩猎者，战略忽悠分析师。 专注推送一切前沿高科技/人工智能、网络安全分析、敌我战略分析、数据挖掘、情报扩线、网络武器分析、社会工程学、一切开源情报、军事分析忽悠等。
 
@@ -40,9 +40,9 @@
 
 ### [情报分析师](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3Mjc1MTkwOA==)
 
-[:chart_with_upwards_trend:【15/24/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3Mjc1MTkwOA==)
+[:chart_with_upwards_trend:【18/27/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA3Mjc1MTkwOA==)
 
-[:camera_flash:【2026-12-25T11:11:38】](https://mp.weixin.qq.com/s?__biz=MzA3Mjc1MTkwOA==&mid=2650570637&idx=1&sn=0b88fab6b0e515c4793687941539bd98&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-29T08:15:18】](https://mp.weixin.qq.com/s?__biz=MzA3Mjc1MTkwOA==&mid=2650570725&idx=1&sn=3bfdc83da15086daebe8fdfed9f45053&scene=27#wechat_redirect)
 
 刘硕教授团队：聚焦情报与安全！关注情报动态，促进情报协作，传播情报文化，优化情报生态，共建情报分析师职业共同体。
 
@@ -53,9 +53,9 @@
 
 ### [奇安信威胁情报中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2MDc2MDA4OA==)
 
-[:chart_with_upwards_trend:【19/23/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2MDc2MDA4OA==)
+[:chart_with_upwards_trend:【19/24/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2MDc2MDA4OA==)
 
-[:camera_flash:【2026-12-25T18:37:43】](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521931&idx=2&sn=0ee808a27a3340e5e48c803668466777&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-28T14:43:34】](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521966&idx=1&sn=79678e155084432451375ae0011ac70c&scene=27#wechat_redirect)
 
 威胁情报信息共享，事件预警通报，攻击事件分析报告，恶意软件分析报告
 
@@ -66,9 +66,9 @@
 
 ### [滤镜码头](http://wechat.doonsec.com/wechat_echarts/?biz=MzYzMjM3NzQ5Mw==)
 
-[:chart_with_upwards_trend:【19/20/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzYzMjM3NzQ5Mw==)
+[:chart_with_upwards_trend:【22/23/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzYzMjM3NzQ5Mw==)
 
-[:camera_flash:【2026-12-25T20:52:52】](https://mp.weixin.qq.com/s?__biz=MzYzMjM3NzQ5Mw==&mid=2247485620&idx=1&sn=5beaa319fa3fa9bb3a47f9c95c7d231d&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-28T22:49:42】](https://mp.weixin.qq.com/s?__biz=MzYzMjM3NzQ5Mw==&mid=2247485661&idx=1&sn=93ae22c26783e8cbe9f0d207f3c73963&scene=27#wechat_redirect)
 
 我将会一往无前，还活着的请随我向前。
 
@@ -79,9 +79,9 @@
 
 ### [独眼情报](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzNDIzNDUxOQ==)
 
-[:chart_with_upwards_trend:【13/17/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzNDIzNDUxOQ==)
+[:chart_with_upwards_trend:【17/21/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkzNDIzNDUxOQ==)
 
-[:camera_flash:【2026-12-25T14:04:25】](https://mp.weixin.qq.com/s?__biz=MzkzNDIzNDUxOQ==&mid=2247510629&idx=1&sn=844d7b3dda7a9aa29ce22da8fac6d3b0&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-28T13:49:10】](https://mp.weixin.qq.com/s?__biz=MzkzNDIzNDUxOQ==&mid=2247510658&idx=1&sn=cebda8a1756f70867aa87ff7d1487a3a&scene=27#wechat_redirect)
 
 做最快最有价值的网络安全威胁情报公众号！
 
@@ -90,24 +90,11 @@
 ---
 
 
-### [夜组安全](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0ODM0NDIxNQ==)
-
-[:chart_with_upwards_trend:【0/17/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0ODM0NDIxNQ==)
-
-[:camera_flash:【2026-12-25T07:50:00】](https://mp.weixin.qq.com/s?__biz=Mzk0ODM0NDIxNQ==&mid=2247498279&idx=1&sn=c990a6733a4bfa34fda1177c8bcfab86&scene=27#wechat_redirect)
-
-&quot;恐惧就是貌似真实的伪证&quot; NightCrawler Team(简称:夜组)主攻WEB安全 | 内网渗透 | 红蓝对抗 | 代码审计 | APT攻击，致力于将每一位藏在暗处的白帽子聚集在一起，在夜空中划出一道绚丽的光线！
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_541604f9ce73" alt="" />
-
----
-
-
 ### [丁爸情报分析师的工具箱](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2MTE0NTE3Mw==)
 
-[:chart_with_upwards_trend:【16/16/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2MTE0NTE3Mw==)
+[:chart_with_upwards_trend:【20/20/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI2MTE0NTE3Mw==)
 
-[:camera_flash:【2026-12-25T23:07:15】](https://mp.weixin.qq.com/s?__biz=MzI2MTE0NTE3Mw==&mid=2651158223&idx=1&sn=04bffe28670f15897866554d73e9864d&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-28T07:00:00】](https://mp.weixin.qq.com/s?__biz=MzI2MTE0NTE3Mw==&mid=2651158249&idx=2&sn=6ae32896f202afbbe69150b095820aac&scene=27#wechat_redirect)
 
 每天为大家精选各类情报分析相关的资源、工具、技巧和资讯，努力成为情报分析师必备的工具箱。外挂机器人“小丁丁”还能陪您聊天，给您查航班、查列车、查天气、查酒店、查美食、查股票、回答您的提问等等。
 
@@ -116,11 +103,24 @@
 ---
 
 
+### [夜组安全](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0ODM0NDIxNQ==)
+
+[:chart_with_upwards_trend:【0/19/30】](http://wechat.doonsec.com/wechat_echarts/?biz=Mzk0ODM0NDIxNQ==)
+
+[:camera_flash:【2026-12-29T07:30:00】](https://mp.weixin.qq.com/s?__biz=Mzk0ODM0NDIxNQ==&mid=2247498298&idx=1&sn=7c55a7269b48a72d33be9f6a8343d1e3&scene=27#wechat_redirect)
+
+&quot;恐惧就是貌似真实的伪证&quot; NightCrawler Team(简称:夜组)主攻WEB安全 | 内网渗透 | 红蓝对抗 | 代码审计 | APT攻击，致力于将每一位藏在暗处的白帽子聚集在一起，在夜空中划出一道绚丽的光线！
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_541604f9ce73" alt="" />
+
+---
+
+
 ### [威胁猎人ThreatHunter](http://wechat.doonsec.com/wechat_echarts/?biz=MzI3NDY3NDUxNg==)
 
-[:chart_with_upwards_trend:【0/16/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI3NDY3NDUxNg==)
+[:chart_with_upwards_trend:【0/17/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI3NDY3NDUxNg==)
 
-[:camera_flash:【2026-12-24T12:02:40】](https://mp.weixin.qq.com/s?__biz=MzI3NDY3NDUxNg==&mid=2247506300&idx=1&sn=ead150e26e8b7ee9ac7acbcfb7cb2608&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-28T09:31:38】](https://mp.weixin.qq.com/s?__biz=MzI3NDY3NDUxNg==&mid=2247506379&idx=1&sn=40210831071e693554ce95585048060d&scene=27#wechat_redirect)
 
 威胁猎人（Threat Hunter）成立于2017年，专注于及时、精准、有效的反欺诈情报发现和响应。
 
@@ -131,9 +131,9 @@
 
 ### [华顺信安威胁情报中心](http://wechat.doonsec.com/wechat_echarts/?biz=MzYzNDgwMTE0NQ==)
 
-[:chart_with_upwards_trend:【0/14/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzYzNDgwMTE0NQ==)
+[:chart_with_upwards_trend:【0/16/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzYzNDgwMTE0NQ==)
 
-[:camera_flash:【2026-12-26T08:00:00】](https://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247485352&idx=1&sn=e556668f5f1e2f4971c3b4a2a00dc3cc&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-29T08:00:00】](https://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247485363&idx=1&sn=a6ac4b861d468c7ca0e2ac98353ba5f3&scene=27#wechat_redirect)
 
 华顺信安威胁情报中心，专注企业资产安全与网络威胁情报。实时追踪漏洞、分析攻击面、分享行业资讯，助力企业全面掌控网络安全风险，提升防护能力。
 
@@ -144,9 +144,9 @@
 
 ### [微步在线](http://wechat.doonsec.com/wechat_echarts/?biz=MzI5NjA0NjI5MQ==)
 
-[:chart_with_upwards_trend:【2/13/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI5NjA0NjI5MQ==)
+[:chart_with_upwards_trend:【2/14/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzI5NjA0NjI5MQ==)
 
-[:camera_flash:【2026-12-25T08:30:00】](https://mp.weixin.qq.com/s?__biz=MzI5NjA0NjI5MQ==&mid=2650189032&idx=1&sn=ec5e13b6cb6a58f1459645d4aad728cc&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-28T12:58:47】](https://mp.weixin.qq.com/s?__biz=MzI5NjA0NjI5MQ==&mid=2650189057&idx=1&sn=13745c62cf5c33f93d82de889636aee4&scene=27#wechat_redirect)
 
 数字时代网络威胁应对专家
 
@@ -157,9 +157,9 @@
 
 ### [猫头鹰OSINT](http://wechat.doonsec.com/wechat_echarts/?biz=MzYzNjEwMTkyMA==)
 
-[:chart_with_upwards_trend:【10/11/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzYzNjEwMTkyMA==)
+[:chart_with_upwards_trend:【12/13/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzYzNjEwMTkyMA==)
 
-[:camera_flash:【2026-12-18T11:28:55】](https://mp.weixin.qq.com/s?__biz=MzYzNjEwMTkyMA==&mid=2247486151&idx=1&sn=599371bd4be3907661bb5185abe60d82&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-28T17:48:03】](https://mp.weixin.qq.com/s?__biz=MzYzNjEwMTkyMA==&mid=2247486188&idx=1&sn=ddcdbf3b3896165bce2659402d6d8fad&scene=27#wechat_redirect)
 
 关注网络安全，聚焦OSINT分析，提供情报咨询。
 
@@ -181,6 +181,19 @@
 ---
 
 
+### [二道情报贩子](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5NTA3MTk5Ng==)
+
+[:chart_with_upwards_trend:【1/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5NTA3MTk5Ng==)
+
+[:camera_flash:【2026-12-28T23:16:14】](https://mp.weixin.qq.com/s?__biz=MzU5NTA3MTk5Ng==&mid=2247490148&idx=1&sn=c21cc0147d5522f04a267370cc007e1d&scene=27#wechat_redirect)
+
+二道情报贩子，专注任何情报领域。上知天文,下知地理,中晓人和,明阴阳,懂八卦,晓奇门,知遁甲,运筹帷幄之中,决胜千里之外,自比管仲乐毅之贤,抱膝危坐,笑傲风月,未出茅庐,先定三分天下。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_f0f88d5b70e3" alt="" />
+
+---
+
+
 ### [百灵猫开源情报分析师](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxMTA3MDk3NA==)
 
 [:chart_with_upwards_trend:【3/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxMTA3MDk3NA==)
@@ -194,15 +207,15 @@
 ---
 
 
-### [二道情报贩子](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5NTA3MTk5Ng==)
+### [信息时代的犯罪侦查](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxNTA4NDAwOQ==)
 
-[:chart_with_upwards_trend:【1/3/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzU5NTA3MTk5Ng==)
+[:chart_with_upwards_trend:【0/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxNTA4NDAwOQ==)
 
-[:camera_flash:【2026-12-22T10:54:56】](https://mp.weixin.qq.com/s?__biz=MzU5NTA3MTk5Ng==&mid=2247490143&idx=1&sn=d343026289e4bf49843d4ab640a25514&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-26T10:00:00】](https://mp.weixin.qq.com/s?__biz=MzAxNTA4NDAwOQ==&mid=2650737095&idx=1&sn=f257abfa07cd03eabea61025add28c31&scene=27#wechat_redirect)
 
-二道情报贩子，专注任何情报领域。上知天文,下知地理,中晓人和,明阴阳,懂八卦,晓奇门,知遁甲,运筹帷幄之中,决胜千里之外,自比管仲乐毅之贤,抱膝危坐,笑傲风月,未出茅庐,先定三分天下。
+一切行为皆有犯罪的可能性，而在信息时代，这一过程变得更加复杂或者隐晦了。本号致力于传播打击和预防犯罪的手段、方法、理念，并希望能够推动侦查犯罪的机制变革，而这需要了解方方面面的信息。
 
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_f0f88d5b70e3" alt="" />
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_fc392f1d7dc1" alt="" />
 
 ---
 
@@ -242,19 +255,6 @@
 当威胁照进棱镜，谁来狩猎光谱中的攻击？
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_f4c3fb66d66d" alt="" />
-
----
-
-
-### [信息时代的犯罪侦查](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxNTA4NDAwOQ==)
-
-[:chart_with_upwards_trend:【0/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzAxNTA4NDAwOQ==)
-
-[:camera_flash:【2026-12-25T09:31:43】](https://mp.weixin.qq.com/s?__biz=MzAxNTA4NDAwOQ==&mid=2650737094&idx=1&sn=7f788abb2af9000b6cb151a1c4b72a0c&scene=27#wechat_redirect)
-
-一切行为皆有犯罪的可能性，而在信息时代，这一过程变得更加复杂或者隐晦了。本号致力于传播打击和预防犯罪的手段、方法、理念，并希望能够推动侦查犯罪的机制变革，而这需要了解方方面面的信息。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_fc392f1d7dc1" alt="" />
 
 ---
 

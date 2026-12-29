@@ -1,9 +1,9 @@
 
 ### [看雪学苑](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5NTc2MDYxMw==)
 
-[:chart_with_upwards_trend:【2/55/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5NTc2MDYxMw==)
+[:chart_with_upwards_trend:【2/60/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MjM5NTc2MDYxMw==)
 
-[:camera_flash:【2026-12-25T18:05:23】](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625687&idx=1&sn=1126185a3930d6e584da1f2a3aaf827b&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-28T17:59:00】](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625748&idx=3&sn=933ab8b2b06dbb42c5c0a8635d2da076&scene=27#wechat_redirect)
 
 致力于移动与安全研究的开发者社区，看雪学院(kanxue.com)官方微信公众帐号。
 
@@ -14,9 +14,9 @@
 
 ### [智能汽车开发者平台](http://wechat.doonsec.com/wechat_echarts/?biz=MzkyOTMwMDQ5MQ==)
 
-[:chart_with_upwards_trend:【2/19/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkyOTMwMDQ5MQ==)
+[:chart_with_upwards_trend:【2/22/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkyOTMwMDQ5MQ==)
 
-[:camera_flash:【2026-12-25T16:07:30】](https://mp.weixin.qq.com/s?__biz=MzkyOTMwMDQ5MQ==&mid=2247525096&idx=1&sn=955a778d1620fe94f70c974d95a834cb&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-28T15:19:02】](https://mp.weixin.qq.com/s?__biz=MzkyOTMwMDQ5MQ==&mid=2247525101&idx=1&sn=082459eb3bb11cd872a02edb51efe48c&scene=27#wechat_redirect)
 
 本公众号主要分享汽车技术文章，线上直播，行业活动分享平台
 
@@ -53,9 +53,9 @@
 
 ### [逆向有你](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4MzgzNTU5MA==)
 
-[:chart_with_upwards_trend:【0/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4MzgzNTU5MA==)
+[:chart_with_upwards_trend:【0/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzA4MzgzNTU5MA==)
 
-[:camera_flash:【2026-12-23T14:17:30】](https://mp.weixin.qq.com/s?__biz=MzA4MzgzNTU5MA==&mid=2652042340&idx=1&sn=7556cd7ea8d62381dd95417c0f7b220a&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-28T11:19:25】](https://mp.weixin.qq.com/s?__biz=MzA4MzgzNTU5MA==&mid=2652042351&idx=1&sn=1726875df7444b6b9627d41bd13b4de8&scene=27#wechat_redirect)
 
 分享一些Android逆向，PC逆向及游戏辅助等相关学习笔记。。。
 
@@ -92,13 +92,26 @@
 
 ### [二进制空间安全](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxOTUyOTc0NQ==)
 
-[:chart_with_upwards_trend:【0/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxOTUyOTc0NQ==)
+[:chart_with_upwards_trend:【1/2/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzkxOTUyOTc0NQ==)
 
-[:camera_flash:【2026-12-17T08:46:30】](https://mp.weixin.qq.com/s?__biz=MzkxOTUyOTc0NQ==&mid=2247494150&idx=1&sn=894073ba772febff016110539b14860c&scene=27#wechat_redirect)
+[:camera_flash:【2026-12-28T17:06:35】](https://mp.weixin.qq.com/s?__biz=MzkxOTUyOTc0NQ==&mid=2247494702&idx=1&sn=8c1be244b8066f436c2bf8c24c7c947b&scene=27#wechat_redirect)
 
 主要专注于安全技术研究,领域包括但不限于:渗透测试、安全工具分享、软件逆向分析技术、编程技术、威胁情报。
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_9232dc837451" alt="" />
+
+---
+
+
+### [秃头的逆向痴想](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzNDE3NjI0MQ==)
+
+[:chart_with_upwards_trend:【1/1/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzNDE3NjI0MQ==)
+
+[:camera_flash:【2026-12-26T18:56:26】](https://mp.weixin.qq.com/s?__biz=MzIzNDE3NjI0MQ==&mid=2247484179&idx=1&sn=d6e74e209a177ee4a031bd5c282e2cbc&scene=27#wechat_redirect)
+
+随便逆逆，随便挖挖。
+
+<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_c08b6fb82c4b" alt="" />
 
 ---
 
@@ -242,19 +255,6 @@ good good study, day day pwn
 专注于网络安全知识分享
 
 <img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_f390850507f7" alt="" />
-
----
-
-
-### [秃头的逆向痴想](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzNDE3NjI0MQ==)
-
-[:chart_with_upwards_trend:【0/0/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIzNDE3NjI0MQ==)
-
-[:camera_flash:【未知】](http://wechat.doonsec.com&scene=27#wechat_redirect)
-
-随便逆逆，随便挖挖。
-
-<img align="top" width="180" src="http://open.weixin.qq.com/qr/code?username=gh_c08b6fb82c4b" alt="" />
 
 ---
 
