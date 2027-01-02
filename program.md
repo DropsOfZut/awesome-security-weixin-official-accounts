@@ -105,9 +105,9 @@ RapidDNS.io 是一个免费开放的DNS在线查询平台。
 
 ### [四维创智](http://wechat.doonsec.com/wechat_echarts/?biz=MzIwMzI1MDg2Mg==)
 
-[:chart_with_upwards_trend:【2/4/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIwMzI1MDg2Mg==)
+[:chart_with_upwards_trend:【2/5/30】](http://wechat.doonsec.com/wechat_echarts/?biz=MzIwMzI1MDg2Mg==)
 
-[:camera_flash:【2026-12-31T17:46:20】](https://mp.weixin.qq.com/s?__biz=MzIwMzI1MDg2Mg==&mid=2649946049&idx=1&sn=a18c387fd6e548eaaab99d15795428b3&scene=27#wechat_redirect)
+[:camera_flash:【2027-01-01T10:00:00】](https://mp.weixin.qq.com/s?__biz=MzIwMzI1MDg2Mg==&mid=2649946055&idx=1&sn=740738a80b7dd4c794d7e8cb93018a80&scene=27#wechat_redirect)
 
 主营业务涵盖应用安全、系统安全、运维安全等，包括IT资产管理、智能攻击机器人、智能防御机器人、攻防实战演练支持、安全培训、课题和安全技术研究、产品研发及服务综合解决方案提供；其中，行业解决方案又包括电力行业、金融行业、军工行业、公检法等。
 
